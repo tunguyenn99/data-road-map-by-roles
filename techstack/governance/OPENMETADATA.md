@@ -11,6 +11,7 @@ OpenMetadata là open-source data catalog & governance platform. Manage metadata
 ## Level 1: Beginner (1 tuần)
 
 ### Core Concepts
+
 - **Services**: data sources (Redshift, Airflow, dbt...)
 - **Tables/Topics/Dashboards**: cataloged assets
 - **Metadata**: descriptions, tags, owners, tier
@@ -19,6 +20,7 @@ OpenMetadata là open-source data catalog & governance platform. Manage metadata
 - **Glossary**: business term definitions
 
 ### UI Navigation
+
 1. **Explore**: search & browse all data assets
 2. **Data Quality**: test results, profiling
 3. **Lineage**: visual DAG of data flow
@@ -27,6 +29,7 @@ OpenMetadata là open-source data catalog & governance platform. Manage metadata
 6. **Settings**: services, policies, roles
 
 ### First Tasks
+
 - Browse existing tables, read descriptions
 - Search for a table by name
 - View lineage of a specific model
@@ -34,6 +37,7 @@ OpenMetadata là open-source data catalog & governance platform. Manage metadata
 - Find table owner
 
 ### Bài tập
+
 1. Search 5 tables, note their owners and descriptions
 2. Trace lineage from source → staging → golden → platinum
 3. Find all tables tagged with "PII"
@@ -41,6 +45,7 @@ OpenMetadata là open-source data catalog & governance platform. Manage metadata
 5. Identify tables without descriptions
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | OpenMetadata Docs | [docs.open-metadata.org](https://docs.open-metadata.org/) | Free |
@@ -52,6 +57,7 @@ OpenMetadata là open-source data catalog & governance platform. Manage metadata
 ## Level 2: Intermediate (2 tuần)
 
 ### Metadata Curation
+
 ```yaml
 # Add descriptions, tags, owners via UI or API
 # Table-level: description, owner, tier, tags
@@ -65,6 +71,7 @@ OpenMetadata là open-source data catalog & governance platform. Manage metadata
 ```
 
 ### API Usage (Python)
+
 ```python
 import requests
 
@@ -95,6 +102,7 @@ requests.patch(
 ```
 
 ### Lineage
+
 ```python
 # View lineage via API
 lineage = requests.get(
@@ -108,11 +116,13 @@ lineage = requests.get(
 ```
 
 ### Data Quality (via dbt integration)
+
 - dbt tests results → ingested into OpenMetadata
 - Column-level profiling: null%, unique%, distribution
 - Custom quality tests definable in UI
 
 ### Bài tập
+
 1. Use API to list all tables in golden schema
 2. Add descriptions to 10 tables via API
 3. Tag 5 columns as PII
@@ -120,6 +130,7 @@ lineage = requests.get(
 5. View lineage depth 3 upstream/downstream
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | OpenMetadata API Reference | [docs.open-metadata.org/swagger](https://docs.open-metadata.org/swagger.html) | Free |
@@ -131,6 +142,7 @@ lineage = requests.get(
 ## Level 3: Advanced (3 tuần)
 
 ### Service Configuration
+
 ```yaml
 # Register Redshift service
 service_config:
@@ -143,6 +155,7 @@ service_config:
 ```
 
 ### Roles & Policies
+
 ```python
 # Custom roles example:
 # - DataSteward: manage tags, descriptions, ownership
@@ -154,6 +167,7 @@ service_config:
 ```
 
 ### Automated Ingestion
+
 ```yaml
 # Ingestion pipeline configs:
 # 1. Metadata: table schemas, columns, constraints
@@ -166,6 +180,7 @@ service_config:
 ```
 
 ### Custom Classification & Automation
+
 ```python
 # Auto-classify PII columns by pattern
 PII_PATTERNS = {
@@ -184,7 +199,8 @@ for table in tables:
 ```
 
 ### Data Governance Framework
-```
+
+```text
 OpenMetadata enables:
 ├── Discovery: search, browse, lineage
 ├── Classification: PII tags, sensitivity levels
@@ -195,6 +211,7 @@ OpenMetadata enables:
 ```
 
 ### Bài tập
+
 1. Configure Redshift service ingestion
 2. Set up automated PII classification script
 3. Create custom roles & policies
@@ -202,12 +219,14 @@ OpenMetadata enables:
 5. Design governance dashboard (completeness metrics)
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | OpenMetadata Deployment | [docs.open-metadata.org/deployment](https://docs.open-metadata.org/deployment) | Free |
 | OpenMetadata Connectors | [docs.open-metadata.org/connectors](https://docs.open-metadata.org/connectors) | Free |
 
 ---
+
 ## Alternatives & Công cụ tương đương
 
 | Tool | Type | vs OpenMetadata |
@@ -221,6 +240,7 @@ OpenMetadata enables:
 | **dbt Docs** | Free (built-in) | Basic catalog, lineage from dbt |
 
 ### Khi nào chọn gì?
+
 - **OpenMetadata** → Open-source, growing fast, good all-rounder
 - **Atlan** → Budget available, want polished UX
 - **Collibra** → Large enterprise, heavy compliance needs

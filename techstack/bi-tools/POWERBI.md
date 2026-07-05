@@ -12,12 +12,14 @@ Microsoft Power BI là BI platform phổ biến nhất tại VN (đặc biệt b
 ## Level 1: Beginner (2 tuần)
 
 ### Core Concepts
+
 - Dataset, Report, Dashboard, Workspace
 - Power Query (ETL) vs DAX (calculations)
 - Import mode vs DirectQuery
 - Visual types: bar, line, pie, card, table, matrix, map
 
 ### First Dashboard
+
 1. **Get Data**: connect to Excel/CSV/SQL
 2. **Transform**: Power Query Editor (clean, rename, filter)
 3. **Model**: create relationships between tables
@@ -25,6 +27,7 @@ Microsoft Power BI là BI platform phổ biến nhất tại VN (đặc biệt b
 5. **Publish**: upload to Power BI Service
 
 ### Basic DAX
+
 ```dax
 // Measures (always create measures, not calculated columns)
 Total Revenue = SUM(Sales[Amount])
@@ -36,6 +39,7 @@ YTD Revenue = TOTALYTD([Total Revenue], Calendar[Date])
 ```
 
 ### Bài tập
+
 1. Connect to sample Excel file, build 3 visuals
 2. Create relationships between 2 tables
 3. Write 5 basic measures (SUM, COUNT, AVERAGE)
@@ -43,6 +47,7 @@ YTD Revenue = TOTALYTD([Total Revenue], Calendar[Date])
 5. Publish to Power BI Service
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Power BI Guided Learning | [Microsoft Learn](https://learn.microsoft.com/en-us/power-bi/guided-learning/) | Free |
@@ -55,12 +60,14 @@ YTD Revenue = TOTALYTD([Total Revenue], Calendar[Date])
 ## Level 2: Intermediate (4 tuần)
 
 ### Data Modeling (Star Schema)
+
 - Fact tables: transactional data (sales, orders)
 - Dimension tables: descriptive data (customers, products, dates)
 - Relationships: one-to-many, active/inactive
 - Role-playing dimensions (e.g., order_date vs ship_date)
 
 ### DAX Intermediate
+
 ```dax
 // Filter context
 Revenue by Category = 
@@ -89,7 +96,8 @@ SUMX(Products, Products[Price] * Products[Quantity]) / SUM(Products[Quantity])
 ```
 
 ### Power Query (M Language)
-```
+
+```text
 // Custom column
 = Table.AddColumn(Source, "FullName", each [FirstName] & " " & [LastName])
 
@@ -104,6 +112,7 @@ SUMX(Products, Products[Price] * Products[Quantity]) / SUM(Products[Quantity])
 ```
 
 ### Row-Level Security (RLS)
+
 ```dax
 // Define RLS role: Branch Manager
 [BranchCode] = USERPRINCIPALNAME()
@@ -113,6 +122,7 @@ CONTAINS(SecurityTable, SecurityTable[Email], USERPRINCIPALNAME(), SecurityTable
 ```
 
 ### Bài tập
+
 1. Build star schema: 1 fact + 4 dimensions
 2. Create time intelligence measures (YTD, MoM, QoQ)
 3. Implement RLS for 3 roles
@@ -120,6 +130,7 @@ CONTAINS(SecurityTable, SecurityTable[Email], USERPRINCIPALNAME(), SecurityTable
 5. Create multi-page report with drill-through
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | DAX Patterns (SQLBI) | [daxpatterns.com](https://www.daxpatterns.com/) | Free |
@@ -132,6 +143,7 @@ CONTAINS(SecurityTable, SecurityTable[Email], USERPRINCIPALNAME(), SecurityTable
 ## Level 3: Advanced (4 tuần)
 
 ### Performance Optimization
+
 ```dax
 // Use variables to avoid repeated calculations
 Revenue Growth = 
@@ -148,13 +160,15 @@ CALCULATE([Revenue], Products[Price] > 100)
 ```
 
 ### Composite Models & DirectQuery
+
 - Import: fast but refresh needed
 - DirectQuery: real-time but slower queries
 - Composite: mix both (import dims + DQ facts)
 - Aggregations: pre-aggregated tables for speed
 
 ### Deployment & Governance
-```
+
+```text
 Workspaces:
 ├── DEV (build & test)
 ├── UAT (business review)
@@ -165,6 +179,7 @@ Git integration: .pbip files in version control
 ```
 
 ### Advanced Visuals
+
 - Custom visuals (Charticulator, Deneb/Vega-Lite)
 - Bookmarks + page navigation
 - What-if parameters
@@ -172,6 +187,7 @@ Git integration: .pbip files in version control
 - Paginated reports (RDL)
 
 ### Power BI Embedded
+
 ```javascript
 // Embed in web app
 var embedConfig = {
@@ -184,6 +200,7 @@ powerbi.embed(container, embedConfig);
 ```
 
 ### Bài tập
+
 1. Optimize slow report: reduce from 30s to <5s
 2. Set up deployment pipeline (3 workspaces)
 3. Create composite model (Import + DirectQuery)
@@ -191,6 +208,7 @@ powerbi.embed(container, embedConfig);
 5. PL-300 mock exam: score ≥80%
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | DAX Studio | [daxstudio.org](https://daxstudio.org/) | Free |
@@ -200,6 +218,7 @@ powerbi.embed(container, embedConfig);
 | The Definitive Guide to DAX (book) | Marco Russo & Alberto Ferrari | Paid |
 
 ---
+
 ## Alternatives & Công cụ tương đương
 
 | Tool | Description | vs Power BI |
@@ -213,6 +232,7 @@ powerbi.embed(container, embedConfig);
 | **Lightdash** | Open-source, dbt-native | Built for dbt users |
 
 ### Khi nào chọn gì?
+
 - **Power BI** → Microsoft ecosystem, banking/enterprise VN
 - **Tableau** → MNCs, need best-in-class visualization
 - **Looker** → GCP stack, code-first governance

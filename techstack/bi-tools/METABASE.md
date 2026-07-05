@@ -5,6 +5,7 @@
 **Metabase** là open-source BI tool nổi tiếng với minimal setup và UX thân thiện. Cho phép business users tự tạo reports mà không cần SQL, đồng thời power users vẫn có SQL editor mạnh mẽ.
 
 **Use cases:**
+
 - Self-service analytics cho non-technical users
 - Internal dashboards & reporting
 - Embedded analytics trong SaaS products
@@ -76,7 +77,7 @@ volumes:
 
 ### Ask Questions (GUI Mode)
 
-```
+```text
 GUI Query Builder (không cần SQL):
 1. New > Question
 2. Pick your data: chọn table
@@ -129,14 +130,13 @@ WHERE country = {{country}}
 - 💻 [Metabase GitHub](https://github.com/metabase/metabase)
 - 🎬 [Metabase YouTube](https://www.youtube.com/@metaborase)
 
-
 ---
 
 ## Level 2: Intermediate (2–4 tuần)
 
 ### Models
 
-```
+```text
 Models = curated, reusable datasets (like dbt models in BI):
 
 1. Save SQL question as Model:
@@ -175,7 +175,7 @@ GROUP BY c.id, c.name, c.email, c.country, c.signup_date
 
 ### Custom Columns & Expressions
 
-```
+```text
 Dashboard Filter + Custom Column:
 
 Custom columns (in GUI query builder):
@@ -188,7 +188,7 @@ Custom columns (in GUI query builder):
 
 ### Dashboard Filters & Subscriptions
 
-```
+```text
 Advanced Filters:
 1. Dashboard > Edit > Add Filter
 2. Types:

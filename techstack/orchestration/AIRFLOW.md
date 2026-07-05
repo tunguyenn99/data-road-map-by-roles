@@ -11,6 +11,7 @@ Apache Airflow là orchestration platform. Schedule, monitor, và quản lý dat
 ## Level 1: Beginner (2 tuần)
 
 ### Core Concepts
+
 - **DAG** (Directed Acyclic Graph): workflow definition
 - **Task**: single unit of work
 - **Operator**: predefined task template (BashOperator, PythonOperator, etc.)
@@ -19,6 +20,7 @@ Apache Airflow là orchestration platform. Schedule, monitor, và quản lý dat
 - **Connection**: stored credentials
 
 ### First DAG
+
 ```python
 from __future__ import annotations
 from datetime import datetime, timedelta
@@ -60,7 +62,8 @@ with DAG(
 ```
 
 ### Cron Schedules
-```
+
+```text
 ┌─── minute (0-59)
 │ ┌─── hour (0-23)
 │ │ ┌─── day of month (1-31)
@@ -74,6 +77,7 @@ with DAG(
 ```
 
 ### Bài tập
+
 1. Create DAG with 3 tasks (sequential)
 2. Create DAG with parallel tasks
 3. Use PythonOperator to read file
@@ -81,6 +85,7 @@ with DAG(
 5. Use Airflow UI: trigger, view logs, clear task
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Astronomer Academy | [academy.astronomer.io](https://academy.astronomer.io/) | Free |
@@ -92,6 +97,7 @@ with DAG(
 ## Level 2: Intermediate (3 tuần)
 
 ### Task Dependencies & Branching
+
 ```python
 from airflow.operators.python import BranchPythonOperator
 from airflow.operators.empty import EmptyOperator
@@ -115,6 +121,7 @@ branch >> [weekday, weekend] >> join
 ```
 
 ### Connections & Variables
+
 ```python
 # Connection (stored in Airflow, not in code!)
 from airflow.hooks.base import BaseHook
@@ -130,6 +137,7 @@ env = Variable.get("environment", default_var="sit")
 ```
 
 ### TaskGroups
+
 ```python
 from airflow.utils.task_group import TaskGroup
 
@@ -142,6 +150,7 @@ extract >> transform_group >> load
 ```
 
 ### Sensors (wait for conditions)
+
 ```python
 from airflow.sensors.filesystem import FileSensor
 from airflow.sensors.external_task import ExternalTaskSensor
@@ -163,6 +172,7 @@ wait_upstream = ExternalTaskSensor(
 ```
 
 ### Bài tập
+
 1. Create DAG with branching logic
 2. Use Connections to read from database
 3. Implement retry + alerting (email on failure)
@@ -170,6 +180,7 @@ wait_upstream = ExternalTaskSensor(
 5. Use sensor to wait for upstream DAG
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Astronomer Guides | [docs.astronomer.io/learn](https://docs.astronomer.io/learn) | Free |
@@ -180,6 +191,7 @@ wait_upstream = ExternalTaskSensor(
 ## Level 3: Advanced (4 tuần)
 
 ### Dynamic DAGs
+
 ```python
 # Generate tasks dynamically from config
 import yaml
@@ -194,6 +206,7 @@ for dag_config in config["dags"]:
 ```
 
 ### Astronomer Cosmos (dbt + Airflow)
+
 ```python
 # Cosmos integration
 from cosmos import DbtTaskGroup, ProjectConfig, ProfileConfig, RenderConfig
@@ -219,6 +232,7 @@ dbt_project = DbtTaskGroup(
 ```
 
 ### SLA & Alerting
+
 ```python
 from airflow.exceptions import AirflowSensorTimeout
 
@@ -235,6 +249,7 @@ with DAG(
 ```
 
 ### Custom Operators
+
 ```python
 from airflow.models import BaseOperator
 
@@ -253,6 +268,7 @@ class DataQualityOperator(BaseOperator):
 ```
 
 ### Production Patterns
+
 ```python
 # Idempotent DAGs (re-runnable safely)
 # Backfill support
@@ -268,6 +284,7 @@ task = BashOperator(
 ```
 
 ### Bài tập
+
 1. Implement Cosmos DbtTaskGroup with dbt project
 2. Create dynamic DAG from YAML config
 3. Build custom operator for data quality
@@ -275,6 +292,7 @@ task = BashOperator(
 5. Configure pools for Redshift connection limits
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Astronomer Cosmos docs | [astronomer.github.io/astronomer-cosmos](https://astronomer.github.io/astronomer-cosmos/) | Free |
@@ -282,6 +300,7 @@ task = BashOperator(
 | Astronomer Certification | [academy.astronomer.io](https://academy.astronomer.io/) | Free/Paid |
 
 ---
+
 ## Alternatives & Công cụ tương đương
 
 | Tool | Description | vs Airflow |
@@ -295,6 +314,7 @@ task = BashOperator(
 | **MWAA** | AWS Managed Airflow | Same Airflow, managed by AWS |
 
 ### Khi nào chọn gì?
+
 - **Airflow** → Industry standard, most jobs, largest ecosystem
 - **Dagster** → Greenfield project, want modern DX
 - **Prefect** → Simpler orchestration needs, Python-heavy

@@ -11,6 +11,7 @@ Amazon Redshift là cloud data warehouse (columnar, MPP). Optimized cho analytic
 ## Level 1: Beginner (1 tuần)
 
 ### Core Concepts
+
 - **Columnar storage**: data lưu theo cột (tốt cho analytics)
 - **MPP** (Massively Parallel Processing): queries chạy trên nhiều nodes
 - **Leader node + Compute nodes**: leader parse/plan, compute execute
@@ -18,6 +19,7 @@ Amazon Redshift là cloud data warehouse (columnar, MPP). Optimized cho analytic
 - **Sort key**: cách data sắp xếp trên disk
 
 ### Basic Querying
+
 ```sql
 -- Connect via DBeaver/SQL Workbench
 -- Same syntax as PostgreSQL (mostly)
@@ -39,12 +41,14 @@ LIMIT 10;
 ```
 
 ### Bài tập
+
 1. Connect to Redshift via DBeaver
 2. Explore schemas: list tables, column types
 3. Write 5 basic queries on golden layer tables
 4. Check table sizes with svv_table_info
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Redshift Getting Started | [AWS Docs](https://docs.aws.amazon.com/redshift/latest/gsg/getting-started.html) | Free |
@@ -55,6 +59,7 @@ LIMIT 10;
 ## Level 2: Intermediate (3 tuần)
 
 ### Distribution Styles
+
 ```sql
 -- EVEN: spread equally (default, good for small dims)
 CREATE TABLE dim_region (...) DISTSTYLE EVEN;
@@ -73,6 +78,7 @@ CREATE TABLE my_table (...) DISTSTYLE AUTO;
 ```
 
 ### Sort Keys
+
 ```sql
 -- Compound sort key (filter by leading columns)
 CREATE TABLE fact_transactions (...)
@@ -84,6 +90,7 @@ INTERLEAVED SORTKEY (event_date, user_id, event_type);
 ```
 
 ### Query Performance
+
 ```sql
 -- EXPLAIN to check query plan
 EXPLAIN
@@ -110,6 +117,7 @@ VACUUM golden.customer;
 ```
 
 ### RBAC (Access Control)
+
 ```sql
 -- Example: 12 roles defined
 -- View current grants
@@ -127,6 +135,7 @@ USING (branch_code = current_setting('app.branch_code'));
 ```
 
 ### Bài tập
+
 1. Check distribution style of 5 tables
 2. Write EXPLAIN for 3 complex queries, identify bottlenecks
 3. Design dist/sort keys for a new fact table
@@ -134,6 +143,7 @@ USING (branch_code = current_setting('app.branch_code'));
 5. Query system tables for performance insights
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Redshift Table Design | [AWS Docs](https://docs.aws.amazon.com/redshift/latest/dg/c_designing-tables-best-practices.html) | Free |
@@ -145,6 +155,7 @@ USING (branch_code = current_setting('app.branch_code'));
 ## Level 3: Advanced (4 tuần)
 
 ### Workload Management (WLM)
+
 ```sql
 -- Check WLM queues
 SELECT * FROM stv_wlm_query_state;
@@ -159,6 +170,7 @@ RESET query_group;
 ```
 
 ### Advanced Features
+
 ```sql
 -- Materialized Views
 CREATE MATERIALIZED VIEW mv_daily_revenue AS
@@ -187,6 +199,7 @@ SECRET_ARN 'arn:aws:secretsmanager::...';
 ```
 
 ### Cost Optimization
+
 ```sql
 -- Check storage usage
 SELECT "table", size AS mb, pct_used
@@ -205,6 +218,7 @@ ANALYZE COMPRESSION golden.fact_transactions;
 ```
 
 ### Monitoring & Observability
+
 ```sql
 -- Query execution details
 SELECT query, segment, step, label, rows, bytes
@@ -222,6 +236,7 @@ SELECT * FROM svv_transactions WHERE lock_mode IS NOT NULL;
 ```
 
 ### Bài tập
+
 1. Create materialized view + refresh strategy
 2. Analyze compression types for 5 columns
 3. Design WLM queue configuration for mixed workload
@@ -229,6 +244,7 @@ SELECT * FROM svv_transactions WHERE lock_mode IS NOT NULL;
 5. Build monitoring query dashboard
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Redshift Advanced Queries | [AWS re:Post](https://repost.aws/tags/TAkLB6lFupRCi2NnrI9GJRzg/amazon-redshift) | Free |
@@ -236,6 +252,7 @@ SELECT * FROM svv_transactions WHERE lock_mode IS NOT NULL;
 | Redshift System Tables Reference | [AWS Docs](https://docs.aws.amazon.com/redshift/latest/dg/cm_chap_system-tables.html) | Free |
 
 ---
+
 ## Alternatives & Công cụ tương đương
 
 | Tool | Description | vs Redshift |
@@ -248,6 +265,7 @@ SELECT * FROM svv_transactions WHERE lock_mode IS NOT NULL;
 | **DuckDB** | Embedded, local analytics | Single-machine, no infra needed |
 
 ### Khi nào chọn gì?
+
 - **Redshift** → AWS-heavy org, banking/enterprise
 - **Snowflake** → Multi-cloud, need auto-scaling
 - **BigQuery** → GCP org, want serverless

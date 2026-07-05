@@ -12,6 +12,7 @@ Terraform là Infrastructure as Code (IaC) tool. Quản lý cloud resources (Red
 ## Level 1: Beginner (1 tuần)
 
 ### Core Concepts
+
 - **Provider**: cloud platform (AWS, GCP, Azure)
 - **Resource**: infrastructure component (EC2, S3, Redshift)
 - **State**: current infrastructure status (terraform.tfstate)
@@ -20,6 +21,7 @@ Terraform là Infrastructure as Code (IaC) tool. Quản lý cloud resources (Red
 - **Destroy**: tear down resources
 
 ### First Configuration
+
 ```hcl
 # main.tf
 terraform {
@@ -59,6 +61,7 @@ resource "aws_iam_role" "redshift_role" {
 ```
 
 ### Essential Commands
+
 ```bash
 terraform init      # Initialize, download providers
 terraform plan      # Preview changes (dry-run)
@@ -70,6 +73,7 @@ terraform state list  # List managed resources
 ```
 
 ### Bài tập
+
 1. Install Terraform, create S3 bucket
 2. Modify bucket (add tags), run plan → apply
 3. Destroy bucket
@@ -77,6 +81,7 @@ terraform state list  # List managed resources
 5. Use `terraform state list` to inspect state
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Terraform Get Started (AWS) | [developer.hashicorp.com/terraform/tutorials/aws-get-started](https://developer.hashicorp.com/terraform/tutorials/aws-get-started) | Free |
@@ -88,6 +93,7 @@ terraform state list  # List managed resources
 ## Level 2: Intermediate (3 tuần)
 
 ### Variables & Outputs
+
 ```hcl
 # variables.tf
 variable "environment" {
@@ -116,6 +122,7 @@ output "redshift_endpoint" {
 ```
 
 ### Modules (reusable components)
+
 ```hcl
 # modules/redshift/main.tf
 resource "aws_redshift_cluster" "this" {
@@ -139,6 +146,7 @@ module "redshift_prod" {
 ```
 
 ### Data Sources & Dependencies
+
 ```hcl
 # Reference existing resources
 data "aws_vpc" "existing" {
@@ -155,6 +163,7 @@ resource "aws_redshift_subnet_group" "main" {
 ```
 
 ### Remote State
+
 ```hcl
 # Store state in S3 (team collaboration)
 terraform {
@@ -169,6 +178,7 @@ terraform {
 ```
 
 ### Bài tập
+
 1. Parameterize config with variables (dev vs prod)
 2. Create module for Redshift cluster
 3. Use remote state (S3 backend)
@@ -176,6 +186,7 @@ terraform {
 5. Use data sources to reference existing VPC
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Terraform Modules | [developer.hashicorp.com/terraform/tutorials/modules](https://developer.hashicorp.com/terraform/tutorials/modules) | Free |
@@ -186,6 +197,7 @@ terraform {
 ## Level 3: Advanced (4 tuần)
 
 ### Workspaces (multi-environment)
+
 ```bash
 terraform workspace new dev
 terraform workspace new prod
@@ -200,6 +212,7 @@ resource "aws_redshift_cluster" "main" {
 ```
 
 ### CI/CD for Terraform
+
 ```yaml
 # .gitlab-ci.yml
 stages:
@@ -228,6 +241,7 @@ apply:
 ```
 
 ### Advanced Patterns
+
 ```hcl
 # for_each (create multiple similar resources)
 variable "schemas" {
@@ -258,6 +272,7 @@ resource "null_resource" "db_setup" {
 ```
 
 ### Terragrunt (DRY Terraform)
+
 ```hcl
 # terragrunt.hcl (wrapper for multi-env)
 include "root" {
@@ -275,6 +290,7 @@ inputs = {
 ```
 
 ### Bài tập
+
 1. Set up CI/CD pipeline for Terraform (plan on PR, apply on merge)
 2. Use `for_each` to create RBAC roles/grants
 3. Implement workspaces for dev/uat/prod
@@ -282,6 +298,7 @@ inputs = {
 5. Import existing Redshift cluster into Terraform management
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Terraform Associate Cert | [developer.hashicorp.com/certifications](https://developer.hashicorp.com/certifications/infrastructure-automation) | Paid |
@@ -290,6 +307,7 @@ inputs = {
 | Spacelift Blog | [spacelift.io/blog](https://spacelift.io/blog) | Free |
 
 ---
+
 ## Alternatives & Công cụ tương đương
 
 | Tool | Description | vs Terraform |
@@ -303,6 +321,7 @@ inputs = {
 | **Terragrunt** | Terraform wrapper (DRY) | Multi-env, keep Terraform DRY |
 
 ### Khi nào chọn gì?
+
 - **Terraform/OpenTofu** → Multi-cloud, industry standard
 - **Pulumi** → Prefer real programming languages over HCL
 - **CloudFormation/CDK** → All-in on AWS

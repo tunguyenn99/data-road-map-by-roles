@@ -3,6 +3,7 @@
 ## Tổng quan
 
 Guide này gồm 2 phần:
+
 1. **Google Analytics 4 (GA4):** Web/app analytics platform — track user behavior, conversions, engagement
 2. **Web Scraping (Selenium + BeautifulSoup):** Extract data từ websites programmatically
 
@@ -10,7 +11,7 @@ Guide này gồm 2 phần:
 
 ---
 
-# Part 1: Google Analytics 4 (GA4)
+## Part 1: Google Analytics 4 (GA4)
 
 ## GA4 Overview
 
@@ -21,6 +22,7 @@ GA4 là thế hệ mới của Google Analytics. Mọi thứ đều là events (
 ## Level 1: Beginner (1 tuần)
 
 ### Core Concepts
+
 - **Events:** Mọi interaction = event (page_view, scroll, click, purchase...)
 - **Parameters:** Metadata của event (page_title, currency, value...)
 - **Users:** Identified by Client ID hoặc User ID
@@ -28,7 +30,8 @@ GA4 là thế hệ mới của Google Analytics. Mọi thứ đều là events (
 - **Conversions:** Events quan trọng (purchase, sign_up, lead)
 
 ### Key Metrics
-```
+
+```text
 ┌────────────────────────────────────────────────────────┐
 │ Metric              │ Ý nghĩa                          │
 ├─────────────────────┼──────────────────────────────────┤
@@ -47,7 +50,8 @@ Dimensions vs Metrics:
 ```
 
 ### GA4 Interface
-```
+
+```text
 Reports section:
 ├── Realtime — live data (last 30 min)
 ├── Life cycle
@@ -62,6 +66,7 @@ Reports section:
 ```
 
 ### Bài tập
+
 1. Explore GA4 Demo Account (Google cung cấp free)
 2. Navigate: Acquisition → Engagement → Retention reports
 3. Identify top traffic sources, top pages, conversion events
@@ -69,6 +74,7 @@ Reports section:
 5. Create custom report (dimensions + metrics combo)
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | GA4 Demo Account | [analytics.google.com/analytics/web/demoAccount](https://support.google.com/analytics/answer/6367342) | Free |
@@ -80,6 +86,7 @@ Reports section:
 ## Level 2: Intermediate (2 tuần)
 
 ### Custom Events & Parameters
+
 ```javascript
 // Google Tag Manager (GTM) — track custom events
 // Example: Track button click
@@ -104,7 +111,8 @@ gtag('event', 'purchase', {
 ```
 
 ### Explorations (Advanced Analysis)
-```
+
+```text
 Exploration types:
 ├── Free-form — custom pivot tables
 ├── Funnel — conversion funnel analysis
@@ -122,7 +130,8 @@ Step 4: purchase
 ```
 
 ### UTM Parameters & Attribution
-```
+
+```text
 UTM structure:
 https://example.com/landing?
   utm_source=facebook
@@ -139,7 +148,8 @@ Attribution models in GA4:
 ```
 
 ### BigQuery Export (Game changer!)
-```
+
+```text
 Setup: GA4 Admin → BigQuery Links → Link
 
 Export types:
@@ -162,6 +172,7 @@ Schema: events_* table structure
 ```
 
 ### Bài tập
+
 1. Setup custom event tracking (GTM hoặc gtag)
 2. Build funnel exploration: product → cart → checkout → purchase
 3. Analyze UTM performance by source/medium
@@ -173,6 +184,7 @@ Schema: events_* table structure
 ## Level 3: Advanced (3 tuần)
 
 ### BigQuery GA4 Queries
+
 ```sql
 -- Basic: Page views by page
 SELECT
@@ -232,6 +244,7 @@ FROM sessions;
 ```
 
 ### Measurement Protocol (Server-side)
+
 ```python
 # Send events server-side (bypass ad blockers)
 import requests
@@ -270,6 +283,7 @@ send_event(
 ```
 
 ### GA4 Data API (Programmatic Access)
+
 ```python
 # pip install google-analytics-data
 
@@ -305,6 +319,7 @@ for row in response.rows:
 ```
 
 ### Resources (GA4)
+
 | Resource | Link | Type |
 |---|---|---|
 | GA4 BigQuery Cookbook | [developers.google.com/analytics/bigquery](https://developers.google.com/analytics/bigquery) | Free |
@@ -312,6 +327,7 @@ for row in response.rows:
 | GA4 Data API | [developers.google.com/analytics/devguides/reporting/data/v1](https://developers.google.com/analytics/devguides/reporting/data/v1) | Free |
 
 ### GA4 Alternatives
+
 | Tool | Type | Strengths | Weaknesses |
 |---|---|---|---|
 | **GA4** | Free (Google) | Free, BigQuery export, ecosystem | Learning curve, privacy concerns |
@@ -323,7 +339,7 @@ for row in response.rows:
 
 ---
 
-# Part 2: Web Scraping (Selenium + BeautifulSoup4)
+## Part 2: Web Scraping (Selenium + BeautifulSoup4)
 
 ## Web Scraping Overview
 
@@ -334,6 +350,7 @@ Web scraping = extract data từ websites programmatically. BeautifulSoup cho st
 ## Level 1: Beginner (1 tuần) — BeautifulSoup4
 
 ### Core Concepts
+
 - **HTML Parsing:** Đọc và navigate HTML structure
 - **CSS Selectors:** Target specific elements (class, id, tag)
 - **requests:** Fetch HTML content từ URL
@@ -341,6 +358,7 @@ Web scraping = extract data từ websites programmatically. BeautifulSoup cho st
 - **robots.txt:** Rules website set cho crawlers
 
 ### First Scraper
+
 ```python
 import requests
 from bs4 import BeautifulSoup
@@ -364,6 +382,7 @@ for quote in quotes:
 ```
 
 ### Finding Elements
+
 ```python
 # By tag
 soup.find("h1")                          # First <h1>
@@ -394,6 +413,7 @@ html = str(element)                      # Raw HTML
 ```
 
 ### Practical Example: Scrape Product List
+
 ```python
 import requests
 from bs4 import BeautifulSoup
@@ -441,6 +461,7 @@ print(f"Total: {len(df)} products scraped")
 ```
 
 ### Bài tập
+
 1. Scrape quotes.toscrape.com (all pages)
 2. Scrape product listing (name, price, rating) → CSV
 3. Practice CSS selectors: find nested elements
@@ -452,7 +473,8 @@ print(f"Total: {len(df)} products scraped")
 ## Level 2: Intermediate (2 tuần) — Selenium
 
 ### Why Selenium?
-```
+
+```text
 BeautifulSoup limitations:
 - Only works with static HTML (server-rendered)
 - Can't handle JavaScript-rendered content
@@ -466,6 +488,7 @@ Selenium solves:
 ```
 
 ### Selenium Setup & Basics
+
 ```python
 # pip install selenium webdriver-manager
 
@@ -511,6 +534,7 @@ driver.quit()
 ```
 
 ### Interactions
+
 ```python
 from selenium.webdriver.common.keys import Keys
 import time
@@ -546,6 +570,7 @@ while True:
 ```
 
 ### Selenium + BeautifulSoup (Best Combo)
+
 ```python
 from selenium import webdriver
 from selenium.webdriver.support.ui import WebDriverWait
@@ -595,6 +620,7 @@ df = scrape_dynamic_site("https://example.com/shop")
 ```
 
 ### Bài tập
+
 1. Scrape JavaScript-rendered page (SPA)
 2. Implement infinite scroll scraping
 3. Fill form + submit + scrape results
@@ -606,6 +632,7 @@ df = scrape_dynamic_site("https://example.com/shop")
 ## Level 3: Advanced (3 tuần) — Scale & Production
 
 ### Anti-bot Bypass Techniques
+
 ```python
 import random
 import time
@@ -645,6 +672,7 @@ driver.get("https://protected-site.com")
 ```
 
 ### Scrapy Framework (Large-scale)
+
 ```python
 # pip install scrapy
 # scrapy startproject myproject
@@ -687,6 +715,7 @@ scrapy crawl products -s CONCURRENT_REQUESTS=16 -o data.json
 ```
 
 ### Playwright (Modern Alternative)
+
 ```python
 # pip install playwright
 # playwright install
@@ -741,6 +770,7 @@ async def scrape_multiple(urls):
 ```
 
 ### Storing & Scheduling
+
 ```python
 # Store to database
 import pandas as pd
@@ -788,7 +818,8 @@ scraping_pipeline()
 ```
 
 ### Legal & Ethical Considerations
-```
+
+```text
 ✅ OK to scrape:
 - Public data (no login required)
 - robots.txt allows it
@@ -819,6 +850,7 @@ Best practices:
 ```
 
 ### Bài tập
+
 1. Build Scrapy spider với pagination
 2. Implement proxy rotation (free proxy list)
 3. Scrape with Playwright (async, multiple pages)
@@ -826,6 +858,7 @@ Best practices:
 5. Schedule scraping job (cron hoặc Airflow)
 
 ### Resources (Web Scraping)
+
 | Resource | Link | Type |
 |---|---|---|
 | BeautifulSoup Docs | [crummy.com/software/BeautifulSoup/bs4/doc](https://www.crummy.com/software/BeautifulSoup/bs4/doc/) | Free |
@@ -835,6 +868,7 @@ Best practices:
 | quotes.toscrape.com | [quotes.toscrape.com](https://quotes.toscrape.com/) | Free (practice) |
 
 ### Web Scraping Alternatives
+
 | Tool | Type | Strengths | Weaknesses |
 |---|---|---|---|
 | **BeautifulSoup** | Python library | Simple, fast parsing | Static only |

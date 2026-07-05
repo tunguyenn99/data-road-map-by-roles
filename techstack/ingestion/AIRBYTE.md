@@ -5,6 +5,7 @@
 **Airbyte** là open-source EL(T) platform cho data integration. Với 300+ pre-built connectors, Airbyte giúp replicate data từ sources (APIs, DBs, SaaS) sang destinations (warehouses, lakes) mà không cần viết custom code.
 
 **Use cases:**
+
 - Data replication từ production DBs → data warehouse
 - SaaS data ingestion (Stripe, Salesforce, HubSpot → warehouse)
 - CDC (Change Data Capture) cho real-time sync
@@ -52,7 +53,7 @@ abctl local install
 
 ### First Connection (PostgreSQL → Warehouse)
 
-```
+```text
 Step 1: Add Source
   - Type: PostgreSQL
   - Host: your-db-host
@@ -81,7 +82,7 @@ Step 3: Create Connection
 
 ### Sync Modes Explained
 
-```
+```text
 Full Refresh | Overwrite:
   Source: [A, B, C, D]
   Destination after sync: [A, B, C, D]  (replaced entirely)
@@ -115,14 +116,13 @@ Incremental | Deduped:
 - 💻 [Airbyte GitHub](https://github.com/airbytehq/airbyte)
 - 📖 [Connector Catalog](https://docs.airbyte.com/integrations/)
 
-
 ---
 
 ## Level 2: Intermediate (2–4 tuần)
 
 ### CDC (Change Data Capture)
 
-```
+```text
 CDC dùng database's WAL (Write-Ahead Log) để capture real-time changes:
 
 PostgreSQL CDC setup:

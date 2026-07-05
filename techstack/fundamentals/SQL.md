@@ -11,12 +11,14 @@ SQL (Structured Query Language) là ngôn ngữ nền tảng cho mọi data role
 ## Level 1: Beginner (2 tuần)
 
 ### Concepts cần nắm
+
 - Database, table, row, column
 - Data types: INT, VARCHAR, DATE, BOOLEAN, NUMERIC
 - NULL handling
 - Primary key, Foreign key
 
 ### Syntax cơ bản
+
 ```sql
 -- Select & Filter
 SELECT column1, column2 FROM table WHERE condition;
@@ -41,6 +43,7 @@ LIMIT 10 OFFSET 20;
 ```
 
 ### Bài tập (20 bài)
+
 1. Select tất cả customers ở HCM
 2. Count số orders theo tháng
 3. Tìm top 5 products by revenue
@@ -48,6 +51,7 @@ LIMIT 10 OFFSET 20;
 5. Average order value theo region
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | SQLBolt (interactive) | [sqlbolt.com](https://sqlbolt.com/) | Free |
@@ -60,6 +64,7 @@ LIMIT 10 OFFSET 20;
 ## Level 2: Intermediate (4 tuần)
 
 ### Concepts
+
 - JOINs: INNER, LEFT, RIGHT, FULL OUTER, CROSS
 - Subqueries (correlated & non-correlated)
 - Common Table Expressions (CTEs)
@@ -68,6 +73,7 @@ LIMIT 10 OFFSET 20;
 - Date functions
 
 ### Key Patterns
+
 ```sql
 -- JOINs
 SELECT c.name, o.total
@@ -100,6 +106,7 @@ FROM customers;
 ```
 
 ### Window Functions (quan trọng!)
+
 ```sql
 -- ROW_NUMBER, RANK, DENSE_RANK
 SELECT name, department, salary,
@@ -123,11 +130,13 @@ FROM monthly_revenue;
 ```
 
 ### Bài tập (30 bài)
+
 - StrataScratch: 20 Medium problems
 - LeetCode Database: 10 Medium problems
 - Focus: window functions, CTEs, complex JOINs
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | StrataScratch | [stratascratch.com](https://www.stratascratch.com/) | Free/Paid |
@@ -140,6 +149,7 @@ FROM monthly_revenue;
 ## Level 3: Advanced (4 tuần)
 
 ### Concepts
+
 - Query optimization & EXPLAIN plans
 - Indexing strategies
 - Materialized views
@@ -148,6 +158,7 @@ FROM monthly_revenue;
 - Database-specific features (Redshift, BigQuery, Snowflake)
 
 ### Performance Optimization
+
 ```sql
 -- EXPLAIN plan
 EXPLAIN ANALYZE
@@ -171,6 +182,7 @@ WHERE schema = 'golden';
 ```
 
 ### Advanced Patterns
+
 ```sql
 -- Recursive CTE (org hierarchy)
 WITH RECURSIVE org_tree AS (
@@ -197,6 +209,7 @@ WHERE updated_at > (SELECT MAX(updated_at) FROM target_table);
 ```
 
 ### Redshift-specific
+
 ```sql
 -- Distribution styles
 CREATE TABLE fact_transactions (
@@ -220,12 +233,14 @@ VACUUM table_name;
 ```
 
 ### Bài tập
+
 - Optimize 5 slow queries (use EXPLAIN)
 - Write recursive CTE cho tree structure
 - Design distribution keys cho 3 fact tables
 - Benchmark: same query with different approaches
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Use The Index, Luke | [use-the-index-luke.com](https://use-the-index-luke.com/) | Free |
@@ -234,6 +249,7 @@ VACUUM table_name;
 | SQL Performance Explained (book) | Markus Winand | Paid |
 
 ---
+
 ## Alternatives & Công cụ tương đương
 
 | Approach | Tools | When to use |

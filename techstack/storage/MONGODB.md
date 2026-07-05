@@ -5,6 +5,7 @@
 **MongoDB** là NoSQL document database phổ biến nhất thế giới. Thay vì rows & columns (RDBMS), MongoDB lưu data dạng flexible JSON-like documents (BSON). Phù hợp cho applications cần schema flexibility, horizontal scaling, và rapid development.
 
 **Use cases:**
+
 - Web/Mobile application backends
 - Content management systems
 - Real-time analytics
@@ -148,7 +149,6 @@ db.orders.countDocuments({ status: "completed" })
 - 📖 [Atlas Getting Started](https://www.mongodb.com/docs/atlas/getting-started/)
 - 💻 [MongoDB GitHub](https://github.com/mongodb/mongo)
 - 📖 [PyMongo Docs](https://pymongo.readthedocs.io/)
-
 
 ---
 

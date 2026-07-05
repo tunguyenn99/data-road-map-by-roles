@@ -5,6 +5,7 @@
 **Data Quality** là tập hợp tools & frameworks đảm bảo data đáp ứng tiêu chuẩn chất lượng trước khi sử dụng. Bao gồm: dbt tests, Great Expectations, Soda, Elementary, và data contracts.
 
 **6 Dimensions of Data Quality:**
+
 - **Accuracy** — Data phản ánh đúng thực tế
 - **Completeness** — Không thiếu data quan trọng
 - **Freshness** — Data được update đúng thời hạn
@@ -162,7 +163,6 @@ sources:
 - 📖 [dbt-utils Tests](https://github.com/dbt-labs/dbt-utils#generic-tests)
 - 📖 [Source Freshness](https://docs.getdbt.com/docs/build/sources#source-data-freshness)
 - 📖 [Data Quality Fundamentals (O'Reilly)](https://www.oreilly.com/library/view/data-quality-fundamentals/9781098112035/)
-
 
 ---
 

@@ -5,6 +5,7 @@
 **dlt** là Python-first ELT library — chỉ cần `pip install dlt` là có thể build data pipelines. Không cần infrastructure riêng, không cần UI phức tạp. dlt tự động handle schema evolution, typing, và incremental loading.
 
 **Use cases:**
+
 - API data ingestion (REST APIs → warehouse/lake)
 - Database replication (lightweight alternative to Airbyte)
 - Custom ETL scripts có cấu trúc
@@ -117,7 +118,6 @@ with pipeline.sql_client() as client:
 - 💻 [dlt GitHub](https://github.com/dlt-hub/dlt)
 - 📖 [Verified Sources](https://dlthub.com/docs/dlt-ecosystem/verified-sources)
 - 🎬 [dlt Blog & Tutorials](https://dlthub.com/docs/blog)
-
 
 ---
 
