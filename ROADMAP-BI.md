@@ -7,6 +7,7 @@
 **BI Analyst/Developer** thiết kế và xây dựng hệ thống reporting, dashboard, và data visualization giúp tổ chức theo dõi hiệu quả hoạt động kinh doanh. BI chuyên sâu hơn DA về mặt xây dựng hệ thống báo cáo quy mô lớn và data modeling cho visualization.
 
 ### Responsibilities chính
+
 - Thiết kế & phát triển interactive dashboards và reports
 - Xây dựng data model (star/snowflake schema) cho reporting
 - Tạo KPI tracking systems cho management
@@ -171,24 +172,28 @@
 > Portfolio BI là visual — hãy cho người ta "thấy" trước khi đọc. Publish dashboard lên Power BI Service hoặc Tableau Public, kèm write-up giải thích data model phía sau. Một dashboard đẹp + performant + có RLS = 90% cơ hội pass technical round. Nhà tuyển dụng BI muốn "xem" — không chỉ "đọc."
 
 ### Intern/Fresher Level
+
 1. **Sales Performance Dashboard** — Doanh thu, GP, top products (Power BI)
 2. **HR Headcount Report** — Employee demographics, turnover (Tableau)
 3. **Financial Snapshot** — P&L, balance sheet visualization (Excel → Power BI migration)
 
 ### Junior Level
-4. **Multi-source Executive Dashboard** — Kết hợp CRM + ERP + GA data
-5. **Customer 360 Report** — Profile, transactions, segments, lifetime value
-6. **Operational Monitoring** — Real-time metrics, alerts, SLA tracking
+
+1. **Multi-source Executive Dashboard** — Kết hợp CRM + ERP + GA data
+2. **Customer 360 Report** — Profile, transactions, segments, lifetime value
+3. **Operational Monitoring** — Real-time metrics, alerts, SLA tracking
 
 ### Mid Level
-7. **Self-service Analytics Platform** — Template dashboards, governed datasets, training
-8. **Embedded Analytics** — Dashboard trong product/app (Power BI Embedded / Tableau Embedded)
-9. **Data Model Migration** — Legacy reports → modern semantic model
+
+1. **Self-service Analytics Platform** — Template dashboards, governed datasets, training
+2. **Embedded Analytics** — Dashboard trong product/app (Power BI Embedded / Tableau Embedded)
+3. **Data Model Migration** — Legacy reports → modern semantic model
 
 ### Senior Level
-10. **Enterprise BI Governance** — Standards, lifecycle, access control, audit
-11. **AI-Powered Insights** — Natural language queries, anomaly detection
-12. **BI Center of Excellence** — Framework, team, processes, tools selection
+
+1. **Enterprise BI Governance** — Standards, lifecycle, access control, audit
+2. **AI-Powered Insights** — Natural language queries, anomaly detection
+3. **BI Center of Excellence** — Framework, team, processes, tools selection
 
 ---
 
@@ -199,24 +204,28 @@
 ### Technical Questions (by level)
 
 **Fresher/Junior:**
+
 - Star schema vs snowflake schema — when to use which?
 - Giải thích filter context trong DAX
 - Khi nào dùng Import mode vs DirectQuery?
 - Thiết kế dashboard cho CFO muốn track revenue — bạn hỏi gì?
 
 **Mid:**
+
 - Performance: dashboard load chậm 30s, troubleshoot thế nào?
 - Design RLS cho org 500 người, 5 departments, cross-department managers
 - Composite model: khi nào combine Import + DirectQuery?
 - Incremental refresh strategy cho bảng 100M rows
 
 **Senior:**
+
 - BI platform migration: Tableau → Power BI, plan migration cho 200 users
 - Self-service vs centralized BI — khi nào áp dụng mô hình nào?
 - Data mesh impact lên BI architecture
 - AI/ML integration trong BI roadmap: realistic vs hype
 
 ### Case Study Format
+
 1. **Understand** — Requirements, users, frequency, data sources
 2. **Design** — Data model, visualizations, interactions
 3. **Implement** — Tool selection, performance considerations
@@ -246,14 +255,13 @@
 
 > BI là ngã tư có nhiều lối rẽ hấp dẫn. Nếu thích kỹ thuật sâu hơn → BI Engineer. Nếu thích manage → Head of BI. Nếu thích architecture → Solutions Architect. Đừng nghĩ BI chỉ là "kéo dashboard" — đó là bước đầu, không phải đích đến.
 
-```
+```text
 BI Senior ─┬─→ BI Manager → Head of BI/Analytics
            ├─→ BI Engineer (technical depth, xem ROADMAP-BI-ENGINEER.md)
            ├─→ Data Engineer
            ├─→ Analytics Engineer
            └─→ Solutions Architect (BI/Data Platform)
 ```
-
 
 ---
 
@@ -319,7 +327,7 @@ BI Senior ─┬─→ BI Manager → Head of BI/Analytics
 
 ### Top Companies tuyển BI tại VN
 
-| Tier | Companies | Stack | 
+| Tier | Companies | Stack |
 |---|---|---|
 | Banking | VPBank, Techcombank, MBBank, VIB, ACB | Power BI + Redshift/Oracle |
 | Fintech | MoMo, VNPay, ZaloPay | Looker/Metabase + BigQuery |
@@ -330,7 +338,7 @@ BI Senior ─┬─→ BI Manager → Head of BI/Analytics
 
 ### JD mẫu — Mid BI Developer (Banking)
 
-```
+```text
 Yêu cầu:
 - 2-4 năm kinh nghiệm Power BI / Tableau
 - Expert DAX, data modeling (star schema)
@@ -390,6 +398,7 @@ Lương: 30-45 triệu + bonus 2-4 tháng
 | 11-12 | PL-300 exam prep: practice tests | Mock exam ≥80% |
 
 **Daily schedule (weekday):**
+
 | Slot | Activity |
 |---|---|
 | 20:00-20:30 | Review yesterday + read theory |
@@ -411,7 +420,7 @@ Lương: 30-45 triệu + bonus 2-4 tháng
 
 ### Progress Tracking
 
-```
+```text
 | Week | Course % | DAX exercises | Dashboards built | PL-300 mock score |
 |------|----------|---------------|------------------|-------------------|
 | W1   | 15%      | 5             | 1 (basic)        | -                 |

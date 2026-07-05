@@ -18,6 +18,7 @@
 | Users served | Business | BI team + Business | Data team + downstream |
 
 ### Responsibilities chính
+
 - Thiết kế & maintain data warehouse schema (Kimball/Data Vault)
 - Xây dựng & optimize ETL/ELT pipelines feeding BI layer
 - Quản lý semantic layer (dbt metrics, LookML, Cube.js)
@@ -175,24 +176,28 @@
 > Portfolio BI Engineer cần show "end-to-end pipeline thinking" — không phải chỉ 1 dashboard, mà cả flow: source → dbt → warehouse → BI tool → monitoring. Nếu bạn publish 1 repo có Airflow + dbt + dbt docs + CI/CD + performance benchmark — bạn sẽ nổi bật hơn 90% candidates. Đó là bằng chứng bạn "nghĩ hệ thống."
 
 ### Intern/Fresher Level
+
 1. **Star Schema Design** — Thiết kế + load dimensional model từ normalized source
 2. **SQL Performance Lab** — Benchmark queries, explain plans, optimize
 3. **Git Workflow for SQL** — Version control cho SQL scripts
 
 ### Junior Level
-4. **dbt Project End-to-End** — Sources → staging → marts → docs → tests
-5. **Automated Data Pipeline** — Airflow + dbt + data quality checks
-6. **BI Dataset Optimization** — Redesign dataset cho Power BI DirectQuery performance
+
+1. **dbt Project End-to-End** — Sources → staging → marts → docs → tests
+2. **Automated Data Pipeline** — Airflow + dbt + data quality checks
+3. **BI Dataset Optimization** — Redesign dataset cho Power BI DirectQuery performance
 
 ### Mid Level
-7. **Semantic Layer Implementation** — dbt metrics / MetricFlow + downstream consumption
-8. **Data Catalog Setup** — OpenMetadata / Atlan integration với dbt
-9. **CI/CD for Analytics** — GitHub Actions + dbt Cloud + slim CI + deployment
+
+1. **Semantic Layer Implementation** — dbt metrics / MetricFlow + downstream consumption
+2. **Data Catalog Setup** — OpenMetadata / Atlan integration với dbt
+3. **CI/CD for Analytics** — GitHub Actions + dbt Cloud + slim CI + deployment
 
 ### Senior Level
-10. **Data Platform Blueprint** — Full architecture: ingestion → warehouse → BI → governance
-11. **Real-time BI Pipeline** — CDC + streaming → materialized views → live dashboard
-12. **Cost Optimization Project** — Analyze warehouse spend, implement efficiency measures
+
+1. **Data Platform Blueprint** — Full architecture: ingestion → warehouse → BI → governance
+2. **Real-time BI Pipeline** — CDC + streaming → materialized views → live dashboard
+3. **Cost Optimization Project** — Analyze warehouse spend, implement efficiency measures
 
 ---
 
@@ -203,24 +208,28 @@
 ### Technical Questions (by level)
 
 **Fresher/Junior:**
+
 - SCD Type 1 vs Type 2 — giải thích và SQL implementation
 - dbt: source freshness là gì? Khi nào cần?
 - Star schema: fact table vs dimension table
 - Incremental model: append vs merge vs delete+insert
 
 **Mid:**
+
 - Design data model cho hệ thống banking transactions (billions rows)
 - dbt project đang mất 2h để chạy — optimize thế nào?
 - Airflow DAG dependency management cho 200+ dbt models
 - Data quality incident: downstream dashboard sai — incident response?
 
 **Senior:**
+
 - Data mesh: domain-oriented ownership impact lên BI infrastructure
 - Migrate from legacy ETL (SSIS/Informatica) sang modern stack — plan?
 - Real-time vs batch BI — khi nào cần real-time? Trade-offs?
 - BI platform selection: Power BI vs Tableau vs Looker — evaluation framework
 
 ### System Design Questions
+
 1. **Design a metric layer** — Multi-tool consumption, consistent definitions
 2. **Design data freshness monitoring** — SLA tracking, alerting, incident response
 3. **Design BI deployment pipeline** — Dev → UAT → Prod, rollback strategy
@@ -248,14 +257,13 @@
 
 > BI Engineer senior tự nhiên sẽ trở thành platform thinker. Từ đây, bạn có thể chọn đi sâu vào Data Platform (Spark, Kafka), đi rộng sang Solutions Architect, hoặc lead team. Overlap với Analytics Engineer rất lớn — nhiều người switch qua lại giữa 2 roles tùy context.
 
-```
+```text
 BI Engineer Senior ─┬─→ Staff/Principal BI Engineer
                     ├─→ Data Platform Engineer
                     ├─→ Analytics Engineer (overlap lớn)
                     ├─→ Engineering Manager (Data)
                     └─→ Solutions Architect
 ```
-
 
 ---
 
@@ -319,7 +327,7 @@ BI Engineer Senior ─┬─→ Staff/Principal BI Engineer
 
 ### JD mẫu — Middle Analytics/BI Engineer
 
-```
+```text
 (Ref: Infinite Lambda Vietnam, Holistics)
 
 Yêu cầu:
@@ -387,7 +395,7 @@ Remote: Nhiều positions hybrid/full-remote
 
 ### Weekly tracking template
 
-```
+```text
 | Week | dbt models written | Tests added | PRs merged | Concepts mastered |
 |------|-------------------|-------------|------------|-------------------|
 | W1   | 0 (setup)         | 0           | 0          | Git, CLI          |

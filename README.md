@@ -8,6 +8,7 @@ Bộ 6 Career Roadmaps cho các vai trò trong Data team, thiết kế với 5 l
 **Intern → Fresher → Junior → Mid → Senior**
 
 Mỗi roadmap bao gồm:
+
 - Tổng quan vai trò & responsibilities
 - Skill matrix theo level (Technical + Soft skills)
 - Learning path chi tiết theo phase
@@ -43,12 +44,12 @@ Hãy tưởng tượng data team như một nhà hàng: DA là người nếm th
 
 ### Technical Focus
 
-```
+```text
                     Business ◄─────────────────────────────► Engineering
                          │                                       │
-               DA ───────┼──── BI ──── DG ──── AE ──── BI Eng ──┤
+               DA ───────┼──── BI ──── DG ──── BI Eng ──── AE ───┤
                          │                                       │
-            Insight      │    Report   Policy  Transform  Infra  │
+            Insight      │    Report   Policy   Infra   Transform│
 ```
 
 ### Skill Overlap
@@ -84,7 +85,7 @@ Nếu bạn đang phân vân — đừng lo, đó là bình thường. Không ai
 
 ### Flowchart quyết định
 
-```
+```text
 Bạn thích gì nhất?
 │
 ├── "Tìm insight, kể story bằng data"

@@ -7,6 +7,7 @@
 **Data Analyst** là người biến dữ liệu thô thành insight hành động. DA thu thập, làm sạch, phân tích dữ liệu và trình bày kết quả cho stakeholder để hỗ trợ ra quyết định kinh doanh.
 
 ### Responsibilities chính
+
 - Thu thập & làm sạch dữ liệu từ nhiều nguồn
 - Xây dựng báo cáo, dashboard cho business
 - Phân tích xu hướng, pattern trong dữ liệu
@@ -15,6 +16,7 @@
 - Tự động hóa quy trình báo cáo
 
 ### Typical Day
+
 | Thời gian | Hoạt động |
 |---|---|
 | 8:30 - 9:30 | Check metrics, data quality alerts |
@@ -168,24 +170,28 @@
 > Portfolio là bằng chứng bạn "làm được" chứ không chỉ "biết." Nhà tuyển dụng đọc CV 30 giây, nhưng xem portfolio 5 phút. Một project có GitHub link, có README sạch, có insight thực tế — đáng giá hơn 10 dòng bullet point trên CV. Hãy chọn 2-3 projects phù hợp level và làm cho tử tế.
 
 ### Intern/Fresher Level
+
 1. **Sales Dashboard** — Phân tích doanh thu theo thời gian, khu vực (Excel + Power BI)
 2. **Customer Survey Analysis** — Làm sạch survey data, tìm insight (Python + Pandas)
 3. **Web Scraping + EDA** — Thu thập data từ web, exploratory analysis
 
 ### Junior Level
-4. **E-commerce Funnel Analysis** — Conversion rate, drop-off analysis (SQL + Python)
-5. **HR Attrition Analysis** — Tìm factors ảnh hưởng turnover (Statistical analysis)
-6. **Marketing Campaign Performance** — ROI analysis, channel comparison
+
+1. **E-commerce Funnel Analysis** — Conversion rate, drop-off analysis (SQL + Python)
+2. **HR Attrition Analysis** — Tìm factors ảnh hưởng turnover (Statistical analysis)
+3. **Marketing Campaign Performance** — ROI analysis, channel comparison
 
 ### Mid Level
-7. **A/B Test Design & Analysis** — Design experiment, power calculation, interpretation
-8. **Customer Segmentation** — RFM analysis, clustering (Python/R)
-9. **Automated Reporting Pipeline** — Scheduled reports, alerting (Python + Airflow)
+
+1. **A/B Test Design & Analysis** — Design experiment, power calculation, interpretation
+2. **Customer Segmentation** — RFM analysis, clustering (Python/R)
+3. **Automated Reporting Pipeline** — Scheduled reports, alerting (Python + Airflow)
 
 ### Senior Level
-10. **Metric Framework Design** — Define KPI tree cho product/company
-11. **Experimentation Platform** — Build internal A/B testing framework
-12. **Self-serve Analytics** — Data modeling + semantic layer cho business users
+
+1. **Metric Framework Design** — Define KPI tree cho product/company
+2. **Experimentation Platform** — Build internal A/B testing framework
+3. **Self-serve Analytics** — Data modeling + semantic layer cho business users
 
 ---
 
@@ -196,24 +202,28 @@
 ### Technical Questions (by level)
 
 **Fresher/Junior:**
+
 - Viết SQL query: top 5 customers by revenue last month
 - Window functions: running total, rank within group
 - Giải thích sự khác nhau giữa INNER JOIN vs LEFT JOIN
 - Khi nào dùng WHERE vs HAVING?
 
 **Mid:**
+
 - Design metrics cho feature mới (e.g., notification system)
 - Detect data anomaly: revenue đột ngột tăng 50%, investigate gì?
 - A/B test: sample size calculation, khi nào dừng test?
 - Explain p-value cho non-technical stakeholder
 
 **Senior:**
+
 - Thiết kế metric framework cho product mới
 - Trade-off giữa accuracy vs speed trong reporting
 - Khi insight mâu thuẫn với gut feeling của leadership, xử lý thế nào?
 - Build analytics team from scratch: hiring, process, tools
 
 ### Case Study Format
+
 1. **Clarify** — Hỏi lại requirements, scope
 2. **Structure** — Break down thành components
 3. **Analyze** — Identify data sources, methodology
@@ -243,14 +253,13 @@
 
 > DA không phải ngõ cụt. Đây là ngã tư — và bạn có nhiều con đường phía trước hơn bạn nghĩ. Có người chọn đi sâu thành Senior DA, có người chuyển sang Analytics Engineer, có người nhảy sang Product. Quan trọng là bạn hiểu options để chọn con đường phù hợp nhất với mình.
 
-```
+```text
 DA Senior ─┬─→ Analytics Manager → Head of Analytics
            ├─→ Analytics Engineer (xem ROADMAP-SWITCH-DA-TO-AE.md)
            ├─→ Data Scientist
            ├─→ Product Manager (Data-driven PM)
            └─→ BI Engineer
 ```
-
 
 ---
 
@@ -346,7 +355,7 @@ DA Senior ─┬─→ Analytics Manager → Head of Analytics
 
 ### JD mẫu — Junior Data Analyst (Banking)
 
-```
+```text
 Yêu cầu:
 - 1-2 năm kinh nghiệm phân tích dữ liệu
 - Thành thạo SQL (JOIN, subquery, window functions)
@@ -418,7 +427,7 @@ Quyền lợi:
 
 ### Progress Tracking Template (Notion/Spreadsheet)
 
-```
+```text
 | Tuần | Chủ đề | Course progress | Practice problems | Project milestone | Confidence (1-5) |
 |------|---------|----------------|-------------------|-------------------|-------------------|
 | W1   | SQL basics | 30% Google cert | 10 LeetCode Easy | Setup environment | 2 |
