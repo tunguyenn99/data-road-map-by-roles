@@ -5,7 +5,6 @@
   <a href="../roadmap_viet/README.md"><img src="https://img.shields.io/badge/Ngôn_ngữ-Tiếng_Việt-blue?style=for-the-badge" alt="Tiếng Việt"></a>
 </p>
 
-
 > *If you are reading this page, you might be at one of these crossroads: a recent graduate wondering "where does a data career start?", a current DA looking for stronger growth, or transitioning from another field after hearing "data is the new oil" one too many times. Wherever you are — you've come to the right place. This set of roadmaps is not just empty theory — it is a practical guide written from the perspective of someone who has walked the path and is walking it with you.*
 
 ## Overview
@@ -14,6 +13,7 @@ A set of 6 Career Roadmaps for key roles in a Data team, designed across 5 level
 **Intern → Fresher → Junior → Mid → Senior**
 
 Each roadmap includes:
+
 - Role overview & responsibilities
 - Skill matrix by level (Technical + Soft skills)
 - Detailed learning path by phase
@@ -49,7 +49,7 @@ Imagine the data team as a restaurant: the DA is the one tasting and reviewing t
 
 ### Technical Focus
 
-```
+```text
                     Business ◄─────────────────────────────► Engineering
                          │                                       │
                DA ───────┼──── BI ──── DG ──── AE ──── BI Eng ──┤
@@ -90,7 +90,7 @@ If you are hesitant — don't worry, that's completely normal. No one starts the
 
 ### Decision Flowchart
 
-```
+```text
 What do you enjoy the most?
 │
 ├── "Finding insights, telling stories with data"

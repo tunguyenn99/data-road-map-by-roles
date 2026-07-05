@@ -7,6 +7,7 @@
 **Data Analyst** is the person who turns raw data into actionable insight. A DA collects, cleans, and analyzes data and presents the results to stakeholders to support business decision-making.
 
 ### Core Responsibilities
+
 - Collect & clean data from multiple sources
 - Build reports and dashboards for the business
 - Analyze trends and patterns in data
@@ -15,6 +16,7 @@
 - Automate reporting processes
 
 ### Typical Day
+
 | Time | Activity |
 |---|---|
 | 8:30 - 9:30 | Check metrics, data quality alerts |
@@ -168,24 +170,28 @@
 > A portfolio is proof that you "can do it," not just that you "know it." Recruiters read a CV for 30 seconds, but look at a portfolio for 5 minutes. A project with a GitHub link, a clean README, and real insight is worth more than 10 bullet points on a CV. Pick 2-3 projects that fit your level and do them properly.
 
 ### Intern/Fresher Level
+
 1. **Sales Dashboard** — Analyze revenue over time and by region (Excel + Power BI)
 2. **Customer Survey Analysis** — Clean survey data, find insights (Python + Pandas)
 3. **Web Scraping + EDA** — Collect data from the web, exploratory analysis
 
 ### Junior Level
-4. **E-commerce Funnel Analysis** — Conversion rate, drop-off analysis (SQL + Python)
-5. **HR Attrition Analysis** — Find factors affecting turnover (Statistical analysis)
-6. **Marketing Campaign Performance** — ROI analysis, channel comparison
+
+1. **E-commerce Funnel Analysis** — Conversion rate, drop-off analysis (SQL + Python)
+2. **HR Attrition Analysis** — Find factors affecting turnover (Statistical analysis)
+3. **Marketing Campaign Performance** — ROI analysis, channel comparison
 
 ### Mid Level
-7. **A/B Test Design & Analysis** — Design experiment, power calculation, interpretation
-8. **Customer Segmentation** — RFM analysis, clustering (Python/R)
-9. **Automated Reporting Pipeline** — Scheduled reports, alerting (Python + Airflow)
+
+1. **A/B Test Design & Analysis** — Design experiment, power calculation, interpretation
+2. **Customer Segmentation** — RFM analysis, clustering (Python/R)
+3. **Automated Reporting Pipeline** — Scheduled reports, alerting (Python + Airflow)
 
 ### Senior Level
-10. **Metric Framework Design** — Define a KPI tree for a product/company
-11. **Experimentation Platform** — Build an internal A/B testing framework
-12. **Self-serve Analytics** — Data modeling + semantic layer for business users
+
+1. **Metric Framework Design** — Define a KPI tree for a product/company
+2. **Experimentation Platform** — Build an internal A/B testing framework
+3. **Self-serve Analytics** — Data modeling + semantic layer for business users
 
 ---
 
@@ -196,24 +202,28 @@
 ### Technical Questions (by level)
 
 **Fresher/Junior:**
+
 - Write a SQL query: top 5 customers by revenue last month
 - Window functions: running total, rank within group
 - Explain the difference between INNER JOIN vs LEFT JOIN
 - When do you use WHERE vs HAVING?
 
 **Mid:**
+
 - Design metrics for a new feature (e.g., notification system)
 - Detect a data anomaly: revenue suddenly jumps 50%, what do you investigate?
 - A/B test: sample size calculation, when do you stop the test?
 - Explain p-value to a non-technical stakeholder
 
 **Senior:**
+
 - Design a metric framework for a new product
 - Trade-off between accuracy vs speed in reporting
 - When an insight contradicts leadership's gut feeling, how do you handle it?
 - Build an analytics team from scratch: hiring, process, tools
 
 ### Case Study Format
+
 1. **Clarify** — Ask clarifying questions about requirements, scope
 2. **Structure** — Break down into components
 3. **Analyze** — Identify data sources, methodology
@@ -243,14 +253,13 @@
 
 > DA is not a dead end. It's a crossroads — and you have more paths ahead of you than you think. Some choose to go deep and become a Senior DA, some move into Analytics Engineering, some jump over to Product. The important thing is that you understand your options so you can choose the path that fits you best.
 
-```
+```text
 DA Senior ─┬─→ Analytics Manager → Head of Analytics
            ├─→ Analytics Engineer (see ROADMAP-SWITCH-DA-TO-AE.md)
            ├─→ Data Scientist
            ├─→ Product Manager (Data-driven PM)
            └─→ BI Engineer
 ```
-
 
 ---
 
@@ -346,7 +355,7 @@ DA Senior ─┬─→ Analytics Manager → Head of Analytics
 
 ### Sample JD — Junior Data Analyst (Banking)
 
-```
+```text
 Requirements:
 - 1-2 years of data analysis experience
 - Proficient in SQL (JOIN, subquery, window functions)
@@ -418,7 +427,7 @@ Benefits:
 
 ### Progress Tracking Template (Notion/Spreadsheet)
 
-```
+```text
 | Week | Topic | Course progress | Practice problems | Project milestone | Confidence (1-5) |
 |------|---------|----------------|-------------------|-------------------|-------------------|
 | W1   | SQL basics | 30% Google cert | 10 LeetCode Easy | Setup environment | 2 |

@@ -276,7 +276,7 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 
 > A senior AE is not the peak — it's a launchpad. From here you can choose to go deeper into platform engineering, pivot into data architecture, or lead a whole team. AE is a role for people who love building — and when the system gets complex enough, you'll naturally become an architect.
 
-```
+```text
 AE Senior ─┬─→ Staff/Principal AE
            ├─→ Data Platform Engineer
            ├─→ Head of Analytics Engineering
@@ -400,7 +400,7 @@ According to the [dbt Labs State of Analytics Engineering 2025-2026](https://www
 
 ### Sample JD — Analytics Engineer (Remote, global)
 
-```
+```text
 (Ref: Infinite Lambda, Analytics Engineering openings for VN)
 
 Requirements:
@@ -468,7 +468,7 @@ Compensation: $2,000-4,000 USD/month (remote for global client)
 
 ### Tracking spreadsheet
 
-```
+```text
 | Week | Models written | Tests | PRs | dbt commands mastered | Cert prep % |
 |------|---------------|-------|-----|----------------------|-------------|
 | W1   | 0             | 0     | 0   | run, test            | 0%          |

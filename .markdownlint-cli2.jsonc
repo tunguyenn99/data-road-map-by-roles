@@ -18,7 +18,10 @@
     // Table cell spacing style is not worth enforcing across the docs.
     "MD060": false,
     // Generic link text ("link", "here") is acceptable in resource tables.
-    "MD059": false
+    "MD059": false,
+
+    // READMEs use centered <p>/<img> badge blocks for language switching.
+    "MD033": false
   },
   "globs": [
     "**/*.md"

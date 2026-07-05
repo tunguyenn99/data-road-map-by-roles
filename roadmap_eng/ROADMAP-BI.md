@@ -7,6 +7,7 @@
 **BI Analyst/Developer** designs and builds reporting systems, dashboards, and data visualizations that help an organization track business performance. BI goes deeper than DA when it comes to building large-scale reporting systems and data modeling for visualization.
 
 ### Key Responsibilities
+
 - Design & develop interactive dashboards and reports
 - Build data models (star/snowflake schema) for reporting
 - Create KPI tracking systems for management
@@ -171,24 +172,28 @@
 > A BI portfolio is visual — let people "see" it before they read it. Publish your dashboard to Power BI Service or Tableau Public, along with a write-up explaining the data model behind it. A beautiful + performant + RLS-enabled dashboard = a 90% chance of passing the technical round. BI recruiters want to "watch" — not just "read."
 
 ### Intern/Fresher Level
+
 1. **Sales Performance Dashboard** — Revenue, GP, top products (Power BI)
 2. **HR Headcount Report** — Employee demographics, turnover (Tableau)
 3. **Financial Snapshot** — P&L, balance sheet visualization (Excel → Power BI migration)
 
 ### Junior Level
-4. **Multi-source Executive Dashboard** — Combining CRM + ERP + GA data
-5. **Customer 360 Report** — Profile, transactions, segments, lifetime value
-6. **Operational Monitoring** — Real-time metrics, alerts, SLA tracking
+
+1. **Multi-source Executive Dashboard** — Combining CRM + ERP + GA data
+2. **Customer 360 Report** — Profile, transactions, segments, lifetime value
+3. **Operational Monitoring** — Real-time metrics, alerts, SLA tracking
 
 ### Mid Level
-7. **Self-service Analytics Platform** — Template dashboards, governed datasets, training
-8. **Embedded Analytics** — Dashboard inside a product/app (Power BI Embedded / Tableau Embedded)
-9. **Data Model Migration** — Legacy reports → modern semantic model
+
+1. **Self-service Analytics Platform** — Template dashboards, governed datasets, training
+2. **Embedded Analytics** — Dashboard inside a product/app (Power BI Embedded / Tableau Embedded)
+3. **Data Model Migration** — Legacy reports → modern semantic model
 
 ### Senior Level
-10. **Enterprise BI Governance** — Standards, lifecycle, access control, audit
-11. **AI-Powered Insights** — Natural language queries, anomaly detection
-12. **BI Center of Excellence** — Framework, team, processes, tools selection
+
+1. **Enterprise BI Governance** — Standards, lifecycle, access control, audit
+2. **AI-Powered Insights** — Natural language queries, anomaly detection
+3. **BI Center of Excellence** — Framework, team, processes, tools selection
 
 ---
 
@@ -199,24 +204,28 @@
 ### Technical Questions (by level)
 
 **Fresher/Junior:**
+
 - Star schema vs snowflake schema — when to use which?
 - Explain filter context in DAX
 - When do you use Import mode vs DirectQuery?
 - Designing a dashboard for a CFO who wants to track revenue — what do you ask?
 
 **Mid:**
+
 - Performance: a dashboard takes 30s to load, how do you troubleshoot?
 - Design RLS for an org of 500 people, 5 departments, cross-department managers
 - Composite model: when do you combine Import + DirectQuery?
 - Incremental refresh strategy for a 100M-row table
 
 **Senior:**
+
 - BI platform migration: Tableau → Power BI, plan the migration for 200 users
 - Self-service vs centralized BI — when do you apply which model?
 - Data mesh impact on BI architecture
 - AI/ML integration in the BI roadmap: realistic vs hype
 
 ### Case Study Format
+
 1. **Understand** — Requirements, users, frequency, data sources
 2. **Design** — Data model, visualizations, interactions
 3. **Implement** — Tool selection, performance considerations
@@ -246,14 +255,13 @@
 
 > BI is a crossroads with many appealing turns. If you like deeper technical work → BI Engineer. If you like managing → Head of BI. If you like architecture → Solutions Architect. Don't think of BI as just "dragging dashboards" — that's the first step, not the destination.
 
-```
+```text
 BI Senior ─┬─→ BI Manager → Head of BI/Analytics
            ├─→ BI Engineer (technical depth, see ROADMAP-BI-ENGINEER.md)
            ├─→ Data Engineer
            ├─→ Analytics Engineer
            └─→ Solutions Architect (BI/Data Platform)
 ```
-
 
 ---
 
@@ -319,7 +327,7 @@ BI Senior ─┬─→ BI Manager → Head of BI/Analytics
 
 ### Top Companies Hiring BI in VN
 
-| Tier | Companies | Stack | 
+| Tier | Companies | Stack |
 |---|---|---|
 | Banking | VPBank, Techcombank, MBBank, VIB, ACB | Power BI + Redshift/Oracle |
 | Fintech | MoMo, VNPay, ZaloPay | Looker/Metabase + BigQuery |
@@ -330,7 +338,7 @@ BI Senior ─┬─→ BI Manager → Head of BI/Analytics
 
 ### Sample JD — Mid BI Developer (Banking)
 
-```
+```text
 Requirements:
 - 2-4 years of Power BI / Tableau experience
 - Expert DAX, data modeling (star schema)
@@ -390,6 +398,7 @@ Salary: 30-45 million + 2-4 months bonus
 | 11-12 | PL-300 exam prep: practice tests | Mock exam ≥80% |
 
 **Daily schedule (weekday):**
+
 | Slot | Activity |
 |---|---|
 | 20:00-20:30 | Review yesterday + read theory |
@@ -411,7 +420,7 @@ Salary: 30-45 million + 2-4 months bonus
 
 ### Progress Tracking
 
-```
+```text
 | Week | Course % | DAX exercises | Dashboards built | PL-300 mock score |
 |------|----------|---------------|------------------|-------------------|
 | W1   | 15%      | 5             | 1 (basic)        | -                 |
