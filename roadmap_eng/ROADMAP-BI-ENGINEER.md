@@ -1,0 +1,397 @@
+# ⚙️ BI Engineer — Career Roadmap
+
+> *If the BI Developer is the one who builds a beautiful house, then the BI Engineer is the one who lays the foundation, runs the wiring and plumbing, and makes sure the house stands strong through the storms. Nobody praises the BI Engineer when the pipeline runs smoothly — but everyone comes looking for you when the dashboard takes 30 seconds to load, when this morning's data didn't refresh, when yesterday's metric came out wrong. You are the person "behind the stage" — when the CEO sees a dashboard load in 2 seconds with fresh data every morning, they have no idea that behind it someone is optimizing distribution keys, tuning incremental refresh, and setting up CI/CD for Power BI deployments. If you love building the systems that others rely on every day, if you feel satisfied when infrastructure runs invisible yet reliable — BI Engineer is your path.*
+
+## 1. Role Overview
+
+**BI Engineer** is a hybrid between Data Engineer and BI Developer. This role focuses on building and optimizing the data infrastructure behind the BI system — including ETL pipelines, data warehouse modeling, semantic layers, and CI/CD for the analytics platform.
+
+### Distinguishing BI Engineer vs BI Developer vs Data Engineer
+
+| Criteria | BI Developer | BI Engineer | Data Engineer |
+|---|---|---|---|
+| Focus | Visualization & reports | BI infrastructure & pipelines | General data platform |
+| Primary output | Dashboards | Optimized data layer for BI | Data pipelines & platform |
+| Core tools | Power BI, Tableau | dbt + Warehouse + BI tool | Spark, Airflow, Kafka |
+| Data modeling | Semantic/report model | Physical + semantic model | Physical model |
+| Code depth | DAX/LookML | SQL + Python + IaC | Python + Scala/Java |
+| Users served | Business | BI team + Business | Data team + downstream |
+
+### Core Responsibilities
+- Design & maintain the data warehouse schema (Kimball/Data Vault)
+- Build & optimize ETL/ELT pipelines feeding the BI layer
+- Manage the semantic layer (dbt metrics, LookML, Cube.js)
+- Implement data quality checks & monitoring
+- CI/CD pipelines for BI deployments (Power BI / Tableau / Looker)
+- Performance tuning: query optimization, materialization strategy
+- Data governance: lineage, catalog, access control
+- Bridge between the Data Engineering team and the BI/Analytics team
+
+---
+
+## 2. Skill Matrix by Level
+
+> A BI Engineer needs a broader skill set than a BI Developer: you don't just know DAX — you also need to know Python, Airflow, CI/CD, and cloud infrastructure. Sounds like a lot? Don't worry. Nobody is great at everything from the start. The table below helps you know what to prioritize at each level — don't try to learn everything at once, build one layer at a time.
+
+### Technical Skills
+
+| Skill | Intern | Fresher | Junior | Mid | Senior |
+|---|:---:|:---:|:---:|:---:|:---:|
+| SQL | Basic queries | Complex JOINs, CTEs | Window fn, optimization | Query plan analysis | Architecture design |
+| Python | Basics | Scripting, Pandas | ETL scripts, APIs | Frameworks, testing | System design |
+| Data Warehouse | Concept | Star schema | SCD, bridge tables | Data Vault, modeling patterns | Enterprise architecture |
+| dbt | - | Project structure | Models, tests, docs | Macros, packages, incremental | Framework design |
+| Cloud DW (Redshift/BQ/Snowflake) | - | Basic queries | Distribution, sort keys | Cost optimization | Multi-cluster strategy |
+| ETL/Orchestration | - | Understand concepts | Airflow DAGs | Complex orchestration | Platform design |
+| BI Tool (Power BI/Tableau) | - | Basic usage | Dataflows, datasets | Deployment pipelines | Governance & DevOps |
+| CI/CD & DevOps | - | Git basics | PR workflow | Pipeline automation | Full GitOps |
+| Data Quality | - | - | Basic tests | Framework design | Observability platform |
+| IaC (Terraform/CloudFormation) | - | - | - | Basic resources | Full infrastructure |
+
+### Soft Skills
+
+| Skill | Intern | Fresher | Junior | Mid | Senior |
+|---|:---:|:---:|:---:|:---:|:---:|
+| Cross-team Communication | - | Respond | Proactive | Lead discussions | Architecture decisions |
+| Documentation | Note-taking | READMEs | Technical guides | ADRs, runbooks | Standards & frameworks |
+| Problem Decomposition | Follow steps | Defined problems | Break into subtasks | Design solutions | Define approach |
+| Project Management | - | - | Task tracking | Sprint planning | Roadmap ownership |
+| Mentoring | - | - | - | Guide juniors | Build team capability |
+
+---
+
+## 3. Detailed Learning Path
+
+> Unlike the BI Developer who learns the tools first, the BI Engineer learns the infrastructure first. SQL + Data Warehouse are the foundation, dbt is the main weapon, then Airflow + CI/CD are what turn you from "someone who writes queries" into "someone who operates the platform." Be patient — every layer you build up has a purpose. Just like building a house: foundation first, walls next, roof last.
+
+### Phase 1: Foundation (Intern → Fresher) — 0-6 months
+
+**Goal:** SQL fluency, understanding data warehouse concepts
+
+| Week | Topic | Output |
+|---|---|---|
+| 1-3 | SQL mastery: complex joins, aggregations, CTEs | Query portfolio |
+| 4-6 | Python scripting: file processing, APIs, Pandas | ETL scripts |
+| 7-9 | Data warehouse concepts: Kimball methodology, star schema | Model diagrams |
+| 10-12 | Cloud basics: AWS/GCP fundamentals, Redshift/BigQuery intro | Cloud lab setup |
+| 13-16 | Version control: Git workflow, branching strategy | Collaborative project |
+| 17-20 | BI tool deep-dive: data layer (datasets, dataflows) | Data model in BI tool |
+| 21-24 | Mini project: design + load star schema from raw data | Portfolio piece #1 |
+
+### Phase 2: Core Competency (Fresher → Junior) — 6-12 months
+
+**Goal:** Build data pipelines feeding BI, dbt proficiency
+
+| Week | Topic | Output |
+|---|---|---|
+| 1-4 | dbt fundamentals: models, sources, tests, docs | dbt project |
+| 5-8 | dbt advanced: incremental models, macros, packages | Production patterns |
+| 9-12 | Airflow basics: DAGs, operators, scheduling | Orchestrated pipeline |
+| 13-16 | Data quality: dbt tests, great expectations, monitoring | Quality framework |
+| 17-20 | CI/CD for analytics: GitHub Actions, pre-commit, sqlfluff | Automated pipeline |
+| 21-24 | Project: full ELT pipeline → dbt → BI dashboard | Portfolio piece #2 |
+
+### Phase 3: Advanced (Junior → Mid) — 12-24 months
+
+**Goal:** Architect the BI platform, optimize at scale
+
+| Month | Topic | Output |
+|---|---|---|
+| 1-2 | Advanced warehouse: distribution styles, sort keys, workload mgmt | Optimization report |
+| 3-4 | Semantic layer: dbt metrics, MetricFlow, Cube.js | Metrics platform |
+| 5-6 | Data governance: lineage, catalog (OpenMetadata, Atlan) | Governance setup |
+| 7-8 | Advanced orchestration: dynamic DAGs, SLA, alerting | Production Airflow |
+| 9-10 | BI DevOps: Power BI Git integration, Tableau migration | CI/CD for BI |
+| 11-12 | Performance at scale: materialized views, caching, query patterns | Performance playbook |
+
+### Phase 4: Expert (Mid → Senior) — 24+ months
+
+**Goal:** Platform vision, cross-org influence
+
+| Month | Topic | Output |
+|---|---|---|
+| 1-3 | Data platform architecture: lakehouse, data mesh principles | Architecture blueprint |
+| 4-6 | Cost engineering: compute optimization, storage tiering | Cost reduction plan |
+| 7-9 | Real-time BI: streaming, CDC, near-real-time refresh | Real-time architecture |
+| 10-12 | AI-enhanced BI: automated insights, NLQ, vector search | AI integration strategy |
+| Ongoing | Technical leadership, vendor evaluation, hiring | Platform & team growth |
+
+---
+
+## 4. Resources
+
+> BI Engineering sits at the intersection of many domains — so the resources are diverse too: from the Kimball book (data modeling) to Astronomer Academy (Airflow) to the dbt docs (transformation). Don't try to read everything — pick according to the phase you're in. Each phase has 2-3 "must-read" resources, the rest are "nice-to-have."
+
+### Courses (Verified ✓)
+
+| Course | Platform | Level | Link |
+|---|---|---|---|
+| dbt Fundamentals | dbt Learn | Beginner | [Link](https://courses.getdbt.com/courses/fundamentals) |
+| dbt Advanced Materializations | dbt Learn | Mid | [Link](https://courses.getdbt.com/courses/advanced-materializations) |
+| Analytics Engineering with dbt | DataCamp | Mid | [Link](https://www.datacamp.com/courses/introduction-to-dbt) |
+| Data Warehouse Concepts (Kimball) | Udemy | Beginner-Mid | [Link](https://www.udemy.com/course/data-warehouse-fundamentals-for-beginners/) |
+| AWS Data Analytics Specialty | AWS Training | Mid-Senior | [Link](https://aws.amazon.com/certification/certified-data-analytics-specialty/) |
+| Snowflake SnowPro Core | Snowflake | Mid | [Link](https://www.snowflake.com/certifications/) |
+| Apache Airflow Fundamentals | Astronomer | Mid | [Link](https://academy.astronomer.io/) |
+| Data Engineering Zoomcamp | DataTalks.Club | All (Free) | [Link](https://github.com/DataTalksClub/data-engineering-zoomcamp) |
+
+### Books
+
+| Book | Author | Level |
+|---|---|---|
+| The Data Warehouse Toolkit (3rd Ed) | Ralph Kimball | ⭐ Must-read |
+| Fundamentals of Data Engineering | Joe Reis & Matt Housley | Mid |
+| Data Pipelines Pocket Reference | James Densmore | Mid |
+| Building a Scalable Data Warehouse with Data Vault 2.0 | Daniel Linstedt | Senior |
+| Designing Data-Intensive Applications | Martin Kleppmann | Senior |
+| Analytics Engineering with SQL and dbt | Rui Machado & Hélder Russa | Mid |
+
+### Certifications
+
+| Cert | Organization | Value |
+|---|---|---|
+| dbt Analytics Engineering Certification | dbt Labs | ⭐ Core identity |
+| AWS Data Analytics Specialty | AWS | Cloud + data |
+| Snowflake SnowPro Core | Snowflake | Modern warehouse |
+| Google Professional Data Engineer | GCP | Comprehensive |
+| Microsoft DP-203 (Data Engineering) | Microsoft | Azure ecosystem |
+| Astronomer Certification for Apache Airflow | Astronomer | Orchestration |
+
+### Communities & Practice
+
+| Resource | Link |
+|---|---|
+| dbt Community (Slack + Discourse) | [community.getdbt.com](https://community.getdbt.com/) |
+| DataTalks.Club | [datatalks.club](https://datatalks.club/) |
+| r/dataengineering | [reddit.com/r/dataengineering](https://www.reddit.com/r/dataengineering/) |
+| Seattle Data Guy (blog) | [seattledataguy.substack.com](https://seattledataguy.substack.com/) |
+| Modern Data Stack Blog | [moderndatastack.xyz](https://www.moderndatastack.xyz/) |
+| Locally Optimistic (analytics community) | [locallyoptimistic.com](https://locallyoptimistic.com/) |
+
+---
+
+## 5. Suggested Portfolio Projects
+
+> A BI Engineer portfolio needs to show "end-to-end pipeline thinking" — not just a single dashboard, but the whole flow: source → dbt → warehouse → BI tool → monitoring. If you publish a repo with Airflow + dbt + dbt docs + CI/CD + a performance benchmark — you'll stand out above 90% of candidates. That's the proof you "think in systems."
+
+### Intern/Fresher Level
+1. **Star Schema Design** — Design + load a dimensional model from a normalized source
+2. **SQL Performance Lab** — Benchmark queries, explain plans, optimize
+3. **Git Workflow for SQL** — Version control for SQL scripts
+
+### Junior Level
+4. **dbt Project End-to-End** — Sources → staging → marts → docs → tests
+5. **Automated Data Pipeline** — Airflow + dbt + data quality checks
+6. **BI Dataset Optimization** — Redesign a dataset for Power BI DirectQuery performance
+
+### Mid Level
+7. **Semantic Layer Implementation** — dbt metrics / MetricFlow + downstream consumption
+8. **Data Catalog Setup** — OpenMetadata / Atlan integration with dbt
+9. **CI/CD for Analytics** — GitHub Actions + dbt Cloud + slim CI + deployment
+
+### Senior Level
+10. **Data Platform Blueprint** — Full architecture: ingestion → warehouse → BI → governance
+11. **Real-time BI Pipeline** — CDC + streaming → materialized views → live dashboard
+12. **Cost Optimization Project** — Analyze warehouse spend, implement efficiency measures
+
+---
+
+## 6. Interview Prep
+
+> BI Engineer interviews usually combine data modeling questions + system design. They want to know that you don't just "write a dbt model that runs correctly" but also "design a pipeline that scales for the organization." Be ready to draw an architecture diagram on the whiteboard — that's the moment you shine. And remember: always explain the "why," not just the "what."
+
+### Technical Questions (by level)
+
+**Fresher/Junior:**
+- SCD Type 1 vs Type 2 — explain and provide the SQL implementation
+- dbt: what is source freshness? When do you need it?
+- Star schema: fact table vs dimension table
+- Incremental model: append vs merge vs delete+insert
+
+**Mid:**
+- Design a data model for a banking transactions system (billions of rows)
+- A dbt project is taking 2h to run — how do you optimize it?
+- Airflow DAG dependency management for 200+ dbt models
+- Data quality incident: a downstream dashboard is wrong — incident response?
+
+**Senior:**
+- Data mesh: the impact of domain-oriented ownership on BI infrastructure
+- Migrate from legacy ETL (SSIS/Informatica) to a modern stack — what's the plan?
+- Real-time vs batch BI — when do you need real-time? Trade-offs?
+- BI platform selection: Power BI vs Tableau vs Looker — evaluation framework
+
+### System Design Questions
+1. **Design a metric layer** — Multi-tool consumption, consistent definitions
+2. **Design data freshness monitoring** — SLA tracking, alerting, incident response
+3. **Design a BI deployment pipeline** — Dev → UAT → Prod, rollback strategy
+
+---
+
+## 7. Salary Benchmark (VN Market 2025-2026)
+
+> BI Engineer is the "sweet spot" for salary — higher technical depth than a BI Developer, but without needing the deep Spark/Kafka of a Data Engineer. The dbt skill is the biggest differentiator in Vietnam. The banking sector is paying a premium for anyone with the "dbt + Redshift + Airflow" combo. If you have all three, your LinkedIn inbox will never be quiet.
+
+| Level | YoE | Salary Range (VND/month) | Note |
+|---|---|---|---|
+| Intern | 0 | 4-8 million | Lab + learning |
+| Fresher | 0-1 | 10-18 million | SQL + basic tools |
+| Junior | 1-2 | 15-28 million | dbt + pipeline |
+| Mid | 2-4 | 25-50 million | Architecture |
+| Senior | 4-7+ | 45-85 million | Platform ownership |
+| Lead/Principal | 7+ | 60-120+ million | Strategy + team |
+
+> *BI Engineer demand is rising sharply in Vietnam (banking, fintech, e-commerce). The dbt skill is the biggest differentiator. Salary is ~20-30% higher than a BI Developer due to the technical depth.*
+
+---
+
+## 8. Career Progression Paths from BI Engineer
+
+> A senior BI Engineer naturally becomes a platform thinker. From here, you can choose to go deep into Data Platform (Spark, Kafka), go broad into Solutions Architect, or lead a team. The overlap with Analytics Engineer is very large — many people switch back and forth between the two roles depending on context.
+
+```
+BI Engineer Senior ─┬─→ Staff/Principal BI Engineer
+                    ├─→ Data Platform Engineer
+                    ├─→ Analytics Engineer (large overlap)
+                    ├─→ Engineering Manager (Data)
+                    └─→ Solutions Architect
+```
+
+
+---
+
+## 9. Day-in-the-Life Stories
+
+> Want to know how a BI Engineer differs from a BI Developer? Look at the daily routine: the BI Dev opens Power BI Desktop, the BI Engineer opens the terminal + VS Code + Airflow UI. Both serve the business — but at different layers. If you feel more excited debugging a query plan than picking chart colors — welcome aboard.
+
+### Junior BI Engineer — Fintech
+
+| Time | Activity | Tools |
+|---|---|---|
+| 8:30 | Check dbt run results: 2 tests failed | dbt Cloud, Slack |
+| 9:00 | Debug: `unique` test fails on customer_dim → duplicate keys | DBeaver, SQL |
+| 9:30 | Fix: add deduplication logic in the staging model | VS Code, dbt |
+| 10:00 | Standup: report blocker, ask AE about source data | Teams |
+| 10:30 | Write a new staging model for payment transactions | VS Code, SQL |
+| 11:30 | Add schema tests: not_null, unique, accepted_values | YAML |
+| 13:00 | Create PR, run CI checks (sqlfluff + dbt test) | GitHub, GitHub Actions |
+| 14:00 | PR review from senior: "Add incremental logic" | GitHub |
+| 14:30 | Implement incremental: append strategy + partition | VS Code, dbt |
+| 15:30 | Local test: `dbt run -s +model_name --target dev` | Terminal |
+| 16:00 | Update documentation: model description, column docs | dbt docs |
+| 16:30 | Self-study: Kimball book chapter 5 (SCD) | Book |
+
+> **Reflection:** "Daily workflow = code + test + PR + learn. dbt is life."
+
+### Senior BI Engineer — Banking
+
+| Time | Activity | Tools |
+|---|---|---|
+| 8:00 | Review overnight Airflow DAGs, check SLA compliance | Airflow UI |
+| 8:30 | Investigate: golden model took 45min (usually 10min) | Redshift Query History |
+| 9:00 | Root cause: distribution key mismatch → broadcast join | EXPLAIN |
+| 9:30 | Fix: change distribution style, test on dev | dbt, Redshift |
+| 10:00 | Architecture review: new source integration plan | Miro, Teams |
+| 11:00 | Design a data model for a new loan product | dbdiagram.io |
+| 13:00 | Code review: junior's PR (3 models + tests) | GitHub |
+| 13:30 | Mentor session: explain incremental strategies | Whiteboard |
+| 14:30 | Semantic layer: MetricFlow metric definitions | dbt, YAML |
+| 15:30 | OpenMetadata lineage integration | Python, API |
+| 16:30 | Write ADR: "Why append over merge for transactions" | Confluence |
+| 17:00 | Sprint planning prep | Jira |
+
+> **Reflection:** "Mix of deep technical + architecture + mentoring. Own the platform, not just the models."
+
+---
+
+## 10. Vietnam Job Market Analysis
+
+> "BI Engineer" in Vietnam often hides under many titles: "Analytics Engineer", "Data Engineer (BI)", or simply "BI Developer" but with a JD demanding dbt + Airflow. Read the JD carefully, don't just look at the title. If you see "dbt + warehouse + CI/CD" — that's a BI Engineer job.
+
+### Top Companies Hiring BI Engineers in Vietnam
+
+| Tier | Companies | Stack |
+|---|---|---|
+| Banking | VPBank, Techcombank, MBBank, VIB | dbt + Redshift + Airflow |
+| Fintech | MoMo, ZaloPay, Timo | dbt + BigQuery + Airflow |
+| E-commerce | Shopee, Lazada, Tiki | dbt/Spark + BigQuery |
+| Tech | VNG, Grab, Gojek | dbt + Snowflake/BigQuery |
+| Outsource/Consulting | Infinite Lambda, Holistics, NAB (VN) | dbt + various DW |
+
+### Sample JD — Middle Analytics/BI Engineer
+
+```
+(Ref: Infinite Lambda Vietnam, Holistics)
+
+Requirements:
+- 2+ years of experience with dbt + SQL
+- Cloud data warehouse (Redshift/BigQuery/Snowflake)
+- Data modeling: Kimball dimensional modeling
+- CI/CD: Git, GitHub Actions / GitLab CI
+- Testing: dbt tests, data quality frameworks
+- Nice-to-have: Airflow, Python, LookML
+
+Description:
+- Design & build automated analytics pipelines
+- Model, transform, test, document data using dbt
+- Collaborate with engineers and client teams
+- Performance optimization on cloud DW
+- CI/CD pipeline maintenance
+
+Salary: 25-50 million (depending on level + company)
+Remote: Many hybrid/full-remote positions
+```
+
+### Hiring Trends
+
+| Trend | Impact |
+|---|---|
+| dbt adoption rising sharply (banking + fintech) | dbt cert = instant interview |
+| Remote work from VN for global companies | Higher salary range (USD-based) |
+| Infinite Lambda, Indicium, etc. hiring in VN | Outsource AE/BI Eng growing |
+| Modern data stack becoming standard | Snowflake/BQ + dbt + Airflow = golden combo |
+| DataOps culture | CI/CD skills a differentiator |
+
+---
+
+## 11. Learning Schedule Templates
+
+> Transitioning to BI Engineer requires more patience than BI Developer because the scope is broader. 16 weeks part-time or 8 weeks full-time — enough to get a basic portfolio. But truly "production-ready" takes another 3-6 months on the job. Don't wait for perfection to apply — apply when you have the foundation, then keep learning on the job.
+
+### Template A: Part-time (2h/day) — DA/BI → BI Engineer transition
+
+**16-week plan**
+
+| Week | Focus (2h/day) | Weekend project |
+|---|---|---|
+| 1-2 | Git workflow: branch, PR, merge | Setup personal repo |
+| 3-4 | dbt Fundamentals course | Jaffle Shop project |
+| 5-6 | dbt testing + docs | Add tests to project |
+| 7-8 | Incremental models | Convert 3 models to incremental |
+| 9-10 | Airflow basics | Simple DAG triggering dbt |
+| 11-12 | CI/CD: GitHub Actions | Automated pipeline |
+| 13-14 | Cloud DW deep-dive (Redshift/BQ) | Query optimization lab |
+| 15-16 | Portfolio project: end-to-end pipeline | Deploy + document |
+
+### Template B: Full-time intensive (8 weeks)
+
+| Week | Morning (3h) | Afternoon (3h) | Output |
+|---|---|---|---|
+| 1 | SQL advanced + DW concepts | Git + terminal | Query portfolio |
+| 2 | dbt Fundamentals | Hands-on: first project | dbt cert prep |
+| 3 | dbt Advanced: incremental, macros | Build staging layer | 10 models |
+| 4 | dbt testing + packages | Quality framework | Test suite |
+| 5 | Airflow fundamentals | dbt + Airflow integration | Running DAG |
+| 6 | CI/CD: Actions + sqlfluff | Automated pipeline | Full CI/CD |
+| 7 | Cloud DW: Redshift optimization | Performance tuning | Playbook |
+| 8 | Portfolio polish + docs | Interview prep | Ready! |
+
+### Weekly tracking template
+
+```
+| Week | dbt models written | Tests added | PRs merged | Concepts mastered |
+|------|-------------------|-------------|------------|-------------------|
+| W1   | 0 (setup)         | 0           | 0          | Git, CLI          |
+| W2   | 3 staging         | 5           | 1          | dbt refs, sources |
+| W3   | 5 staging + 2 mart| 12          | 2          | Incremental       |
+| ...  | ...               | ...         | ...        | ...               |
+```
