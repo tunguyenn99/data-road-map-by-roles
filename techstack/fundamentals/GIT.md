@@ -11,11 +11,13 @@ Git là version control system cho code. Bắt buộc cho mọi role muốn làm
 ## Level 1: Beginner (1 tuần)
 
 ### Core Concepts
+
 - Repository (repo), commit, branch
 - Working directory → Staging area → Repository
 - Remote vs Local
 
 ### Essential Commands
+
 ```bash
 # Setup
 git init                          # Tạo repo mới
@@ -38,7 +40,8 @@ git diff --staged                 # Xem changes đã stage
 ```
 
 ### Commit Message Convention
-```
+
+```text
 feat: add new feature
 fix: fix a bug
 docs: documentation only
@@ -48,12 +51,14 @@ chore: maintenance tasks
 ```
 
 ### Bài tập
+
 1. Tạo repo, add files, commit 5 lần
 2. Clone repo, make changes, push
 3. View log, diff between commits
 4. Practice `.gitignore` patterns
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Git - The Simple Guide | [rogerdudler.github.io/git-guide](https://rogerdudler.github.io/git-guide/) | Free |
@@ -66,6 +71,7 @@ chore: maintenance tasks
 ## Level 2: Intermediate (2 tuần)
 
 ### Branching & Merging
+
 ```bash
 # Branch workflow
 git branch feature/add-customer-model   # Create branch
@@ -85,6 +91,7 @@ git branch -d feature/done-branch
 ```
 
 ### Pull Request (PR) Workflow
+
 ```bash
 # 1. Create branch from main
 git checkout main && git pull
@@ -103,6 +110,7 @@ git push -u origin feature/stg-payment
 ```
 
 ### Conflict Resolution
+
 ```bash
 # When merge has conflicts
 git merge main
@@ -112,6 +120,7 @@ git commit -m "resolve: merge conflict in customer model"
 ```
 
 ### Stash (tạm cất changes)
+
 ```bash
 git stash                    # Cất changes tạm
 git stash list               # List stashes
@@ -120,12 +129,14 @@ git stash drop               # Xóa stash
 ```
 
 ### Bài tập
+
 1. Tạo 3 branches, merge vào main
 2. Tạo conflict cố ý, resolve
 3. Practice PR workflow: branch → commit → push → PR → merge
 4. Use stash: switch branch mid-work
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Atlassian Git Tutorials | [atlassian.com/git](https://www.atlassian.com/git) | Free |
@@ -137,6 +148,7 @@ git stash drop               # Xóa stash
 ## Level 3: Advanced (2 tuần)
 
 ### Git for Teams
+
 ```bash
 # Rebase interactive (clean up commits before PR)
 git rebase -i HEAD~3
@@ -156,6 +168,7 @@ git blame models/golden/dim_customer.sql
 ```
 
 ### Git Hooks & Automation
+
 ```bash
 # Pre-commit hooks (quality gates)
 # .pre-commit-config.yaml
@@ -171,6 +184,7 @@ repos:
 ```
 
 ### CI/CD Integration
+
 ```yaml
 # .gitlab-ci.yml
 stages:
@@ -197,6 +211,7 @@ deploy:
 ```
 
 ### Advanced Workflows
+
 ```bash
 # Git flow
 main → develop → feature/* → PR → develop → release/* → main
@@ -210,12 +225,14 @@ git clone --filter=blob:none <url>
 ```
 
 ### Bài tập
+
 1. Set up pre-commit hooks (sqlfluff + yaml lint)
 2. Practice interactive rebase: squash 5 commits into 2
 3. Write CI pipeline (.gitlab-ci.yml) for dbt project
 4. Set up branch protection rules
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Pre-commit framework | [pre-commit.com](https://pre-commit.com/) | Free |
@@ -224,6 +241,7 @@ git clone --filter=blob:none <url>
 | Conventional Commits | [conventionalcommits.org](https://www.conventionalcommits.org/) | Free |
 
 ---
+
 ## Alternatives & Công cụ tương đương
 
 | Tool | Description | When to use |

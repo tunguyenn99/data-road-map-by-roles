@@ -7,6 +7,7 @@
 ### Tại sao DA → AE là natural path?
 
 Analytics Engineer là evolution tự nhiên của DA vì:
+
 - DA đã có SQL strong → AE cần SQL deeper
 - DA hiểu business context → AE translate business logic vào code
 - DA biết end-user cần gì → AE build models phục vụ đúng nhu cầu
@@ -26,7 +27,7 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 
 ### Skill Gap Analysis: DA → AE
 
-```
+```text
 ✅ Đã có (từ DA):                    🔲 Cần học thêm:
 ├── SQL (SELECT, JOIN, Window)        ├── dbt (core identity)
 ├── Business logic understanding      ├── Git workflow (branching, PR)
@@ -57,6 +58,7 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 | 7-8 | Terminal/CLI basics, environment setup | Comfortable with command line |
 
 **Resources:**
+
 - [Git for Data People (free)](https://github.com/DataTalksClub/data-engineering-zoomcamp)
 - [Oh Shit, Git!?!](https://ohshitgit.com/)
 - [sqlfluff docs](https://docs.sqlfluff.com/)
@@ -75,6 +77,7 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 **Key shift:** Thay vì viết query chạy 1 lần → viết model deploy nhiều lần
 
 **Resources:**
+
 - [dbt Fundamentals (free course)](https://courses.getdbt.com/courses/fundamentals)
 - [dbt Best Practices](https://docs.getdbt.com/best-practices)
 - [Jaffle Shop tutorial](https://github.com/dbt-labs/jaffle_shop)
@@ -93,6 +96,7 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 **Key shift:** Thay vì "query cho đúng kết quả" → "design model cho reusable, performant, trustworthy"
 
 **Resources:**
+
 - Kimball's Data Warehouse Toolkit (chapters 1-4)
 - [dbt Modeling Guide](https://docs.getdbt.com/best-practices/how-we-structure/1-guide-overview)
 - [Analytics Engineering with SQL and dbt (book)](https://www.oreilly.com/library/view/analytics-engineering-with/9781098142377/)
@@ -111,6 +115,7 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 **Key shift:** DA finds data issues after the fact → AE prevents data issues before they reach consumers
 
 **Resources:**
+
 - [dbt-expectations package](https://github.com/calogica/dbt-expectations)
 - [dbt testing best practices](https://docs.getdbt.com/docs/build/tests)
 
@@ -128,6 +133,7 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 **Key shift:** DA manually runs queries → AE has automated, reliable deployment
 
 **Resources:**
+
 - [GitHub Actions docs](https://docs.github.com/en/actions)
 - [dbt Cloud CI docs](https://docs.getdbt.com/docs/deploy/continuous-integration)
 - [Pre-commit for dbt](https://github.com/dbt-checkpoint/dbt-checkpoint)
@@ -144,6 +150,7 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 | 7-8 | Semantic layer intro: metrics, definitions | MetricFlow exploration |
 
 **Resources:**
+
 - [Astronomer Academy (free)](https://academy.astronomer.io/)
 - [Cosmos: dbt + Airflow](https://github.com/astronomer/astronomer-cosmos)
 
@@ -221,20 +228,23 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 ### Must-have portfolio items:
 
 1. **dbt Project trên GitHub** (public)
- - Ít nhất 15-20 models (staging + marts)
- - Tests coverage > 80%
- - Full documentation (auto-generated + custom)
- - CI pipeline (GitHub Actions)
- - README giải thích architecture decisions
 
-2. **Blog post / Write-up**
- - "How I transitioned from DA to AE"
- - Technical post về modeling decision
- - dbt tip/trick bạn discovered
+- Ít nhất 15-20 models (staging + marts)
+- Tests coverage > 80%
+- Full documentation (auto-generated + custom)
+- CI pipeline (GitHub Actions)
+- README giải thích architecture decisions
 
-3. **dbt Certification**
- - [dbt Analytics Engineering Certification](https://www.getdbt.com/certifications/analytics-engineer-certification)
- - Strongest signal cho role transition
+1. **Blog post / Write-up**
+
+- "How I transitioned from DA to AE"
+- Technical post về modeling decision
+- dbt tip/trick bạn discovered
+
+1. **dbt Certification**
+
+- [dbt Analytics Engineering Certification](https://www.getdbt.com/certifications/analytics-engineer-certification)
+- Strongest signal cho role transition
 
 ---
 
@@ -245,11 +255,13 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 ### Câu hỏi thường gặp:
 
 **Về transition:**
+
 - "Tại sao muốn chuyển từ DA sang AE?" → Focus vào systematic thinking, scalability
 - "DA experience giúp gì cho AE role?" → Business context, user empathy, data intuition
 - "Bạn thiếu gì so với traditional AE?" → Acknowledge, show learning plan
 
 **Technical:**
+
 - Design dbt project structure cho use case cụ thể
 - Viết incremental model với late-arriving data handling
 - Debug failed dbt run (common errors)
@@ -257,10 +269,12 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 - SCD Type 2 implementation
 
 **Behavioral:**
+
 - "Khi có data quality issue, bạn xử lý thế nào?" → Show systematic approach
 - "Khi DA team request new model, process thế nào?" → Requirements → design → implement → test → deploy
 
 ### Red flags to avoid:
+
 - ❌ "Tôi muốn chuyển vì chán DA" → ✅ "Tôi muốn build systems, không chỉ consume"
 - ❌ "dbt dễ, chỉ là SQL" → ✅ "dbt discipline changes how I think about data"
 - ❌ Không mention testing/quality → ✅ Testing first mindset
@@ -343,6 +357,7 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 | 16:30 | Gửi output, done | Email |
 
 **Pain points:**
+
 - ❌ Query logic scattered across files, không version control
 - ❌ Cùng 1 metric nhưng 3 người query khác nhau → inconsistent
 - ❌ Data quality issue phát hiện muộn (từ business user)
@@ -364,6 +379,7 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 | 16:30 | Update docs, close Jira ticket | dbt docs, Jira |
 
 **Gains:**
+
 - ✅ Single source of truth → mọi người dùng cùng 1 metric
 - ✅ Tests chạy mỗi ngày → issue caught sớm
 - ✅ Version control → biết ai thay đổi gì, khi nào

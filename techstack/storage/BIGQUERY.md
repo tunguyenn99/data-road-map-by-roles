@@ -5,6 +5,7 @@
 **Google BigQuery** là serverless data warehouse trên Google Cloud Platform. Bạn không cần quản lý infrastructure — chỉ cần write SQL và trả tiền theo data scanned (on-demand) hoặc reserved slots.
 
 **Use cases:**
+
 - Analytics data warehouse (petabyte-scale)
 - Ad-hoc analysis trên large datasets
 - ML training trực tiếp bằng SQL (BigQuery ML)
@@ -114,7 +115,6 @@ LIMIT 20;
 - 📖 [BigQuery Sandbox](https://cloud.google.com/bigquery/docs/sandbox)
 - 📖 [Public Datasets](https://cloud.google.com/bigquery/public-data)
 - 🎬 [Google Cloud Skills Boost — BigQuery](https://www.cloudskillsboost.google/paths/12)
-
 
 ---
 

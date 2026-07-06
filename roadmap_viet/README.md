@@ -5,7 +5,6 @@
   <a href="../roadmap_eng/README.md"><img src="https://img.shields.io/badge/Language-English-red?style=for-the-badge" alt="English"></a>
 </p>
 
-
 > *Nếu bạn đang đọc trang này, có thể bạn đang ở một trong những ngã rẽ sau: vừa tốt nghiệp và tự hỏi "data career bắt đầu từ đâu?", đang làm DA nhưng muốn growth mạnh hơn, hoặc đang ở ngành khác mà nghe nói "data is the new oil" quá nhiều lần. Dù bạn ở đâu — bạn đến đúng chỗ rồi. Bộ roadmaps này không phải lý thuyết suông — mà là bản đồ thực tế, viết từ góc nhìn của người đã đi qua và đang đi cùng bạn.*
 
 ## Tổng quan
@@ -14,6 +13,7 @@ Bộ 6 Career Roadmaps cho các vai trò trong Data team, thiết kế với 5 l
 **Intern → Fresher → Junior → Mid → Senior**
 
 Mỗi roadmap bao gồm:
+
 - Tổng quan vai trò & responsibilities
 - Skill matrix theo level (Technical + Soft skills)
 - Learning path chi tiết theo phase
@@ -49,7 +49,7 @@ Hãy tưởng tượng data team như một nhà hàng: DA là người nếm th
 
 ### Technical Focus
 
-```
+```text
                     Business ◄─────────────────────────────► Engineering
                          │                                       │
                DA ───────┼──── BI ──── DG ──── AE ──── BI Eng ──┤
@@ -90,7 +90,7 @@ Nếu bạn đang phân vân — đừng lo, đó là bình thường. Không ai
 
 ### Flowchart quyết định
 
-```
+```text
 Bạn thích gì nhất?
 │
 ├── "Tìm insight, kể story bằng data"

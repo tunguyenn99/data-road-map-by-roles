@@ -183,19 +183,19 @@
 
 ### Junior Level
 
-4. **dbt Project End-to-End** — Sources → staging → marts → docs → tests
+1. **dbt Project End-to-End** — Sources → staging → marts → docs → tests
 2. **Automated Data Pipeline** — Airflow + dbt + data quality checks
 3. **BI Dataset Optimization** — Redesign dataset cho Power BI DirectQuery performance
 
 ### Mid Level
 
-7. **Semantic Layer Implementation** — dbt metrics / MetricFlow + downstream consumption
+1. **Semantic Layer Implementation** — dbt metrics / MetricFlow + downstream consumption
 2. **Data Catalog Setup** — OpenMetadata / Atlan integration với dbt
 3. **CI/CD for Analytics** — GitHub Actions + dbt Cloud + slim CI + deployment
 
 ### Senior Level
 
-10. **Data Platform Blueprint** — Full architecture: ingestion → warehouse → BI → governance
+1. **Data Platform Blueprint** — Full architecture: ingestion → warehouse → BI → governance
 2. **Real-time BI Pipeline** — CDC + streaming → materialized views → live dashboard
 3. **Cost Optimization Project** — Analyze warehouse spend, implement efficiency measures
 
@@ -257,7 +257,7 @@
 
 > BI Engineer senior tự nhiên sẽ trở thành platform thinker. Từ đây, bạn có thể chọn đi sâu vào Data Platform (Spark, Kafka), đi rộng sang Solutions Architect, hoặc lead team. Overlap với Analytics Engineer rất lớn — nhiều người switch qua lại giữa 2 roles tùy context.
 
-```
+```text
 BI Engineer Senior ─┬─→ Staff/Principal BI Engineer
                     ├─→ Data Platform Engineer
                     ├─→ Analytics Engineer (overlap lớn)
@@ -327,7 +327,7 @@ BI Engineer Senior ─┬─→ Staff/Principal BI Engineer
 
 ### JD mẫu — Middle Analytics/BI Engineer
 
-```
+```text
 (Ref: Infinite Lambda Vietnam, Holistics)
 
 Yêu cầu:
@@ -395,7 +395,7 @@ Remote: Nhiều positions hybrid/full-remote
 
 ### Weekly tracking template
 
-```
+```text
 | Week | dbt models written | Tests added | PRs merged | Concepts mastered |
 |------|-------------------|-------------|------------|-------------------|
 | W1   | 0 (setup)         | 0           | 0          | Git, CLI          |

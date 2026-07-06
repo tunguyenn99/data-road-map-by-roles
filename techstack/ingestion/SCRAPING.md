@@ -5,6 +5,7 @@
 **Web Scraping** là kỹ thuật extract data từ websites tự động. Kết hợp **BeautifulSoup4** (parse HTML tĩnh) và **Selenium** (browser automation cho dynamic pages) để scrape mọi loại website.
 
 **Use cases:**
+
 - Price monitoring & comparison
 - Data collection cho analytics/ML
 - Content aggregation
@@ -146,7 +147,6 @@ children = element.find_all(recursive=False)  # direct children only
 - 💻 [Practice site: quotes.toscrape.com](https://quotes.toscrape.com/)
 - 💻 [Practice site: books.toscrape.com](https://books.toscrape.com/)
 - 📖 [CSS Selectors Reference (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Selectors)
-
 
 ---
 

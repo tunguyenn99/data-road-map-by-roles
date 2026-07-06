@@ -11,6 +11,7 @@ dbt là transformation framework cho analytics. Biến raw data → trusted mode
 ## Level 1: Beginner (2 tuần)
 
 ### Core Concepts
+
 - Model = SQL SELECT statement → materialized thành table/view
 - `ref()` = reference between models (builds DAG)
 - `source()` = reference raw data
@@ -18,7 +19,8 @@ dbt là transformation framework cho analytics. Biến raw data → trusted mode
 - Project structure: models/, tests/, macros/, seeds/
 
 ### Project Structure
-```
+
+```text
 dbt_project/
 ├── dbt_project.yml          # Project config
 ├── profiles.yml             # Connection config
@@ -37,6 +39,7 @@ dbt_project/
 ```
 
 ### First Models
+
 ```sql
 -- models/staging/stg_customers.sql
 WITH source AS (
@@ -76,6 +79,7 @@ SELECT * FROM final
 ```
 
 ### Essential Commands
+
 ```bash
 dbt run                          # Run all models
 dbt run -s stg_customers         # Run specific model
@@ -87,6 +91,7 @@ dbt compile                      # Compile SQL (no execute)
 ```
 
 ### Bài tập
+
 1. Setup dbt project (use dbt init)
 2. Create 3 staging models from source
 3. Create 1 mart model using ref()
@@ -94,6 +99,7 @@ dbt compile                      # Compile SQL (no execute)
 5. Run `dbt docs generate` and explore DAG
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | dbt Fundamentals (official) | [courses.getdbt.com](https://courses.getdbt.com/courses/fundamentals) | Free |
@@ -106,6 +112,7 @@ dbt compile                      # Compile SQL (no execute)
 ## Level 2: Intermediate (4 tuần)
 
 ### Testing
+
 ```yaml
 # _schema.yml
 version: 2
@@ -127,6 +134,7 @@ models:
 ```
 
 ### Incremental Models
+
 ```sql
 -- models/golden/ev_transactions__fa.sql
 {{
@@ -151,6 +159,7 @@ WHERE transaction_date > (SELECT MAX(transaction_date) FROM {{ this }})
 ```
 
 ### Sources & Freshness
+
 ```yaml
 # models/staging/_sources.yml
 version: 2
@@ -169,6 +178,7 @@ sources:
 ```
 
 ### Macros (Jinja)
+
 ```sql
 -- macros/generate_schema_name.sql
 {% macro generate_schema_name(custom_schema_name, node) %}
@@ -185,6 +195,7 @@ SELECT {{ cents_to_dollars('amount_cents') }} AS amount
 ```
 
 ### dbt Packages
+
 ```yaml
 # packages.yml
 packages:
@@ -195,6 +206,7 @@ packages:
 ```
 
 ### Bài tập
+
 1. Convert 3 models to incremental (append strategy)
 2. Write 20+ tests across project
 3. Create 2 custom macros
@@ -202,6 +214,7 @@ packages:
 5. Implement source freshness checks
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | dbt Advanced Materializations | [courses.getdbt.com](https://courses.getdbt.com/courses/advanced-materializations) | Free |
@@ -214,6 +227,7 @@ packages:
 ## Level 3: Advanced (6 tuần)
 
 ### Custom Materializations
+
 ```sql
 -- macros/materializations/incremental_append.sql
 {% materialization incremental_append, adapter='redshift' %}
@@ -222,6 +236,7 @@ packages:
 ```
 
 ### Slim CI / Deferred Runs
+
 ```bash
 # Only run/test modified models + downstream
 dbt run -s state:modified+ --defer --state ./prod-manifest
@@ -232,6 +247,7 @@ dbt run -s model --target dev --defer --favor-state --state uat
 ```
 
 ### MetricFlow / Semantic Layer
+
 ```yaml
 # models/metrics/revenue.yml
 semantic_models:
@@ -259,6 +275,7 @@ metrics:
 ```
 
 ### Advanced Patterns
+
 ```sql
 -- SCD Type 2 with snapshots
 -- snapshots/customer_snapshot.sql
@@ -279,6 +296,7 @@ SELECT * FROM {{ source('raw', 'customers') }}
 ```
 
 ### Orchestration Integration (Airflow + Cosmos)
+
 ```python
 # Cosmos integration
 from cosmos import DbtTaskGroup, ProjectConfig, ProfileConfig
@@ -294,6 +312,7 @@ dbt_tasks = DbtTaskGroup(
 ```
 
 ### Data Contracts
+
 ```yaml
 # models/contracts/customer_contract.yml
 models:
@@ -312,6 +331,7 @@ models:
 ```
 
 ### Bài tập
+
 1. Implement slim CI pipeline (GitHub Actions / GitLab CI)
 2. Create MetricFlow semantic model
 3. Build snapshot (SCD2) for customer dimension
@@ -319,6 +339,7 @@ models:
 5. Write custom materialization
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | dbt Certification prep | [getdbt.com/certifications](https://www.getdbt.com/certifications/) | Paid |
@@ -328,6 +349,7 @@ models:
 | dbt Community Slack | [community.getdbt.com](https://community.getdbt.com/) | Free |
 
 ---
+
 ## Alternatives & Công cụ tương đương
 
 | Tool | Description | Comparison with dbt |
@@ -340,6 +362,7 @@ models:
 | **stored procedures** | Traditional approach | No version control, testing, docs |
 
 ### Khi nào chọn gì?
+
 - **dbt** → Industry standard, largest community, most jobs
 - **SQLMesh** → Want better CI/CD built-in, column lineage
 - **Dataform** → All-in on Google Cloud / BigQuery

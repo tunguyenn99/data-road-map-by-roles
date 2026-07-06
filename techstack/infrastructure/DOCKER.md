@@ -12,6 +12,7 @@ Docker là containerization platform. Đóng gói ứng dụng + dependencies v�
 ## Level 1: Beginner (1 tuần)
 
 ### Core Concepts
+
 - **Image**: blueprint (read-only template)
 - **Container**: running instance of image
 - **Dockerfile**: instructions to build image
@@ -20,6 +21,7 @@ Docker là containerization platform. Đóng gói ứng dụng + dependencies v�
 - **Network**: container communication
 
 ### Essential Commands
+
 ```bash
 # Images
 docker pull python:3.11-slim       # Download image
@@ -41,6 +43,7 @@ docker system prune                   # Remove unused resources
 ```
 
 ### First Dockerfile
+
 ```dockerfile
 # Dockerfile for Python data script
 FROM python:3.11-slim
@@ -62,6 +65,7 @@ docker run my-data-app
 ```
 
 ### Bài tập
+
 1. Pull and run Python container interactively
 2. Write Dockerfile for simple Python script
 3. Build image, run container
@@ -69,6 +73,7 @@ docker run my-data-app
 5. Run PostgreSQL container with persistent volume
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Docker Get Started | [docs.docker.com/get-started](https://docs.docker.com/get-started/) | Free |
@@ -80,6 +85,7 @@ docker run my-data-app
 ## Level 2: Intermediate (2 tuần)
 
 ### Docker Compose (multi-container)
+
 ```yaml
 # docker-compose.yml — Airflow local dev
 version: '3.8'
@@ -126,6 +132,7 @@ docker compose down -v        # Stop + remove + volumes
 ```
 
 ### Multi-stage Builds
+
 ```dockerfile
 # Stage 1: Build
 FROM python:3.11 AS builder
@@ -142,6 +149,7 @@ CMD ["python", "main.py"]
 ```
 
 ### Networking
+
 ```bash
 # Create network
 docker network create data-network
@@ -153,6 +161,7 @@ docker run -d --network data-network --name app my-app
 ```
 
 ### Bài tập
+
 1. Create docker-compose for Airflow (webserver + scheduler + DB)
 2. Multi-stage build for dbt project
 3. Set up local OpenMetadata with Docker
@@ -160,6 +169,7 @@ docker run -d --network data-network --name app my-app
 5. Volume mounts: persist dbt target/ between runs
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Docker Compose docs | [docs.docker.com/compose](https://docs.docker.com/compose/) | Free |
@@ -170,6 +180,7 @@ docker run -d --network data-network --name app my-app
 ## Level 3: Advanced (3 tuần)
 
 ### CI/CD with Docker
+
 ```yaml
 # .gitlab-ci.yml
 stages:
@@ -197,6 +208,7 @@ deploy:
 ```
 
 ### Docker for Development
+
 ```dockerfile
 # Dev container for dbt
 FROM python:3.11-slim
@@ -215,6 +227,7 @@ docker run -v $(pwd):/dbt -e DBT_PROFILES_DIR=/dbt/profiles dbt-dev run -s my_mo
 ```
 
 ### Security Best Practices
+
 - Use non-root user in Dockerfile
 - Scan images for vulnerabilities (Trivy, Snyk)
 - Use `.dockerignore` (exclude .env, .git, venv)
@@ -222,6 +235,7 @@ docker run -v $(pwd):/dbt -e DBT_PROFILES_DIR=/dbt/profiles dbt-dev run -s my_mo
 - Use secrets (not ENV for passwords)
 
 ### Bài tập
+
 1. Create CI/CD pipeline with Docker build + push
 2. Build dev container for dbt project
 3. Security scan existing Dockerfiles
@@ -229,6 +243,7 @@ docker run -v $(pwd):/dbt -e DBT_PROFILES_DIR=/dbt/profiles dbt-dev run -s my_mo
 5. Set up local data stack: Postgres + Airflow + dbt + Metabase
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Docker Security Best Practices | [docs.docker.com/security](https://docs.docker.com/develop/security-best-practices/) | Free |
@@ -236,6 +251,7 @@ docker run -v $(pwd):/dbt -e DBT_PROFILES_DIR=/dbt/profiles dbt-dev run -s my_mo
 | Docker for Data Engineering | DataTalks.Club Zoomcamp | Free |
 
 ---
+
 ## Alternatives & Công cụ tương đương
 
 | Tool | Description | vs Docker |
@@ -249,6 +265,7 @@ docker run -v $(pwd):/dbt -e DBT_PROFILES_DIR=/dbt/profiles dbt-dev run -s my_mo
 | **DevContainers** | VS Code dev environments | IDE-integrated containers |
 
 ### Khi nào chọn gì?
+
 - **Docker + Compose** → Local dev, CI/CD, small deployments
 - **Kubernetes** → Production, multi-service, scaling
 - **Podman** → Security-conscious, rootless needed

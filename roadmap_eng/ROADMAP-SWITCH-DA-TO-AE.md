@@ -7,6 +7,7 @@
 ### Why is DA → AE a natural path?
 
 Analytics Engineer is the natural evolution of DA because:
+
 - DA already has strong SQL → AE needs deeper SQL
 - DA understands business context → AE translates business logic into code
 - DA knows what end-users need → AE builds models that serve those exact needs
@@ -26,7 +27,7 @@ Analytics Engineer is the natural evolution of DA because:
 
 ### Skill Gap Analysis: DA → AE
 
-```
+```text
 ✅ Already have (from DA):            🔲 Need to learn:
 ├── SQL (SELECT, JOIN, Window)        ├── dbt (core identity)
 ├── Business logic understanding      ├── Git workflow (branching, PR)
@@ -57,6 +58,7 @@ Analytics Engineer is the natural evolution of DA because:
 | 7-8 | Terminal/CLI basics, environment setup | Comfortable with command line |
 
 **Resources:**
+
 - [Git for Data People (free)](https://github.com/DataTalksClub/data-engineering-zoomcamp)
 - [Oh Shit, Git!?!](https://ohshitgit.com/)
 - [sqlfluff docs](https://docs.sqlfluff.com/)
@@ -75,6 +77,7 @@ Analytics Engineer is the natural evolution of DA because:
 **Key shift:** Instead of writing a query that runs once → write a model that deploys many times
 
 **Resources:**
+
 - [dbt Fundamentals (free course)](https://courses.getdbt.com/courses/fundamentals)
 - [dbt Best Practices](https://docs.getdbt.com/best-practices)
 - [Jaffle Shop tutorial](https://github.com/dbt-labs/jaffle_shop)
@@ -93,6 +96,7 @@ Analytics Engineer is the natural evolution of DA because:
 **Key shift:** Instead of "query for the right result" → "design a model that is reusable, performant, trustworthy"
 
 **Resources:**
+
 - Kimball's Data Warehouse Toolkit (chapters 1-4)
 - [dbt Modeling Guide](https://docs.getdbt.com/best-practices/how-we-structure/1-guide-overview)
 - [Analytics Engineering with SQL and dbt (book)](https://www.oreilly.com/library/view/analytics-engineering-with/9781098142377/)
@@ -111,6 +115,7 @@ Analytics Engineer is the natural evolution of DA because:
 **Key shift:** DA finds data issues after the fact → AE prevents data issues before they reach consumers
 
 **Resources:**
+
 - [dbt-expectations package](https://github.com/calogica/dbt-expectations)
 - [dbt testing best practices](https://docs.getdbt.com/docs/build/tests)
 
@@ -128,6 +133,7 @@ Analytics Engineer is the natural evolution of DA because:
 **Key shift:** DA manually runs queries → AE has automated, reliable deployment
 
 **Resources:**
+
 - [GitHub Actions docs](https://docs.github.com/en/actions)
 - [dbt Cloud CI docs](https://docs.getdbt.com/docs/deploy/continuous-integration)
 - [Pre-commit for dbt](https://github.com/dbt-checkpoint/dbt-checkpoint)
@@ -144,6 +150,7 @@ Analytics Engineer is the natural evolution of DA because:
 | 7-8 | Semantic layer intro: metrics, definitions | MetricFlow exploration |
 
 **Resources:**
+
 - [Astronomer Academy (free)](https://academy.astronomer.io/)
 - [Cosmos: dbt + Airflow](https://github.com/astronomer/astronomer-cosmos)
 
@@ -221,20 +228,23 @@ Analytics Engineer is the natural evolution of DA because:
 ### Must-have portfolio items:
 
 1. **dbt Project on GitHub** (public)
- - At least 15-20 models (staging + marts)
- - Tests coverage > 80%
- - Full documentation (auto-generated + custom)
- - CI pipeline (GitHub Actions)
- - README explaining architecture decisions
 
-2. **Blog post / Write-up**
- - "How I transitioned from DA to AE"
- - Technical post about a modeling decision
- - A dbt tip/trick you discovered
+- At least 15-20 models (staging + marts)
+- Tests coverage > 80%
+- Full documentation (auto-generated + custom)
+- CI pipeline (GitHub Actions)
+- README explaining architecture decisions
 
-3. **dbt Certification**
- - [dbt Analytics Engineering Certification](https://www.getdbt.com/certifications/analytics-engineer-certification)
- - Strongest signal for a role transition
+1. **Blog post / Write-up**
+
+- "How I transitioned from DA to AE"
+- Technical post about a modeling decision
+- A dbt tip/trick you discovered
+
+1. **dbt Certification**
+
+- [dbt Analytics Engineering Certification](https://www.getdbt.com/certifications/analytics-engineer-certification)
+- Strongest signal for a role transition
 
 ---
 
@@ -245,11 +255,13 @@ Analytics Engineer is the natural evolution of DA because:
 ### Common questions:
 
 **About the transition:**
+
 - "Why do you want to switch from DA to AE?" → Focus on systematic thinking, scalability
 - "How does DA experience help in an AE role?" → Business context, user empathy, data intuition
 - "What are you missing compared to a traditional AE?" → Acknowledge, show a learning plan
 
 **Technical:**
+
 - Design a dbt project structure for a specific use case
 - Write an incremental model with late-arriving data handling
 - Debug a failed dbt run (common errors)
@@ -257,10 +269,12 @@ Analytics Engineer is the natural evolution of DA because:
 - SCD Type 2 implementation
 
 **Behavioral:**
+
 - "When there's a data quality issue, how do you handle it?" → Show a systematic approach
 - "When the DA team requests a new model, what's the process?" → Requirements → design → implement → test → deploy
 
 ### Red flags to avoid:
+
 - ❌ "I want to switch because I'm bored of DA" → ✅ "I want to build systems, not just consume"
 - ❌ "dbt is easy, it's just SQL" → ✅ "dbt discipline changes how I think about data"
 - ❌ Not mentioning testing/quality → ✅ Testing first mindset
@@ -343,6 +357,7 @@ Analytics Engineer is the natural evolution of DA because:
 | 16:30 | Send output, done | Email |
 
 **Pain points:**
+
 - ❌ Query logic scattered across files, no version control
 - ❌ The same metric, but 3 people query it differently → inconsistent
 - ❌ Data quality issues discovered late (from business users)
@@ -364,6 +379,7 @@ Analytics Engineer is the natural evolution of DA because:
 | 16:30 | Update docs, close Jira ticket | dbt docs, Jira |
 
 **Gains:**
+
 - ✅ Single source of truth → everyone uses the same metric
 - ✅ Tests run every day → issues caught early
 - ✅ Version control → know who changed what, when

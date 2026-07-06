@@ -12,6 +12,7 @@ Tableau là BI/visualization platform mạnh, nổi tiếng về khả năng t�
 ## Level 1: Beginner (2 tuần)
 
 ### Core Concepts
+
 - Worksheets, Dashboards, Stories
 - Dimensions (categorical) vs Measures (numerical)
 - Discrete (blue) vs Continuous (green)
@@ -19,6 +20,7 @@ Tableau là BI/visualization platform mạnh, nổi tiếng về khả năng t�
 - Show Me panel: auto-suggest chart types
 
 ### First Visualization
+
 1. Connect to data source (Excel, CSV, database)
 2. Drag dimension to Columns, measure to Rows
 3. Choose chart type (Show Me or manual)
@@ -26,7 +28,8 @@ Tableau là BI/visualization platform mạnh, nổi tiếng về khả năng t�
 5. Create dashboard: combine worksheets
 
 ### Basic Calculations
-```
+
+```text
 // Calculated fields
 Profit Ratio = SUM([Profit]) / SUM([Sales])
 Order Year = YEAR([Order Date])
@@ -34,6 +37,7 @@ Customer Segment = IF [Revenue] > 10000 THEN "High" ELSE "Low" END
 ```
 
 ### Bài tập
+
 1. Connect CSV, create bar chart (revenue by region)
 2. Create line chart (monthly trend)
 3. Build scatter plot (correlation)
@@ -41,6 +45,7 @@ Customer Segment = IF [Revenue] > 10000 THEN "High" ELSE "Low" END
 5. Publish to Tableau Public
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Tableau Free Training | [tableau.com/learn](https://www.tableau.com/learn/training) | Free |
@@ -52,7 +57,8 @@ Customer Segment = IF [Revenue] > 10000 THEN "High" ELSE "Low" END
 ## Level 2: Intermediate (3 tuần)
 
 ### Table Calculations
-```
+
+```text
 // Running total
 RUNNING_SUM(SUM([Sales]))
 
@@ -67,7 +73,8 @@ WINDOW_AVG(SUM([Sales]), -6, 0)
 ```
 
 ### LOD Expressions (Level of Detail)
-```
+
+```text
 // FIXED: compute at specific granularity
 { FIXED [Customer ID] : SUM([Sales]) }  // Customer lifetime value
 
@@ -79,7 +86,8 @@ WINDOW_AVG(SUM([Sales]), -6, 0)
 ```
 
 ### Parameters & Sets
-```
+
+```text
 // Parameter: user-selectable value
 // Create parameter "Top N" (integer, range 1-20)
 // Use in filter: RANK(SUM([Sales])) <= [Top N Parameter]
@@ -90,6 +98,7 @@ WINDOW_AVG(SUM([Sales]), -6, 0)
 ```
 
 ### Dashboard Design
+
 - Layout containers (horizontal, vertical)
 - Device-specific layouts (desktop, tablet, mobile)
 - Actions: filter, highlight, URL, parameter, set
@@ -97,6 +106,7 @@ WINDOW_AVG(SUM([Sales]), -6, 0)
 - Navigation buttons
 
 ### Bài tập
+
 1. Create LOD: customer-level metrics on order-level data
 2. Build parameter-driven dashboard (dynamic top N)
 3. Implement drill-down: region → city → store
@@ -104,6 +114,7 @@ WINDOW_AVG(SUM([Sales]), -6, 0)
 5. Publish to Tableau Public with 3 interacting views
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Workout Wednesday | [workout-wednesday.com](https://workout-wednesday.com/) | Free |
@@ -116,7 +127,8 @@ WINDOW_AVG(SUM([Sales]), -6, 0)
 ## Level 3: Advanced (4 tuần)
 
 ### Advanced Analytics
-```
+
+```text
 // R/Python integration
 SCRIPT_REAL("
 import numpy as np
@@ -131,6 +143,7 @@ return np.polyfit(_arg1, _arg2, 1)[0]
 ```
 
 ### Performance Optimization
+
 - Extract vs Live connection
 - Data source filters (reduce data early)
 - Context filters (force evaluation order)
@@ -139,6 +152,7 @@ return np.polyfit(_arg1, _arg2, 1)[0]
 - Use FIXED LOD instead of INCLUDE (faster)
 
 ### Tableau Server / Cloud
+
 - Publishing: workbooks, data sources
 - Permissions: project → workbook → view
 - Schedules: extract refresh, subscriptions
@@ -146,7 +160,8 @@ return np.polyfit(_arg1, _arg2, 1)[0]
 - Embedded analytics: Tableau Embedding API v3
 
 ### Tableau Prep
-```
+
+```text
 ETL in Tableau:
 1. Input (connect to data)
 2. Clean (rename, filter, split, merge)
@@ -157,6 +172,7 @@ ETL in Tableau:
 ```
 
 ### Bài tập
+
 1. Build performance-optimized dashboard (<3s load)
 2. Create embedded Tableau viz in web page
 3. Build Tableau Prep flow: 3 sources → clean → join → output
@@ -164,6 +180,7 @@ ETL in Tableau:
 5. Tableau Certified Data Analyst practice exam
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Tableau Server Admin | [help.tableau.com](https://help.tableau.com/current/server/en-us/admin.htm) | Free |
@@ -172,6 +189,7 @@ ETL in Tableau:
 | Information Dashboard Design | Stephen Few | Paid |
 
 ---
+
 ## Alternatives & Công cụ tương đương
 
 | Tool | vs Tableau | Best for |
@@ -184,6 +202,7 @@ ETL in Tableau:
 | **Hex** | Notebook + BI hybrid | Modern data teams |
 
 ### Khi nào chọn gì?
+
 - **Tableau** → Beautiful viz, exploration, MNCs
 - **Power BI** → Cost-effective enterprise, Microsoft stack
 - **Looker** → Governance-first, GCP

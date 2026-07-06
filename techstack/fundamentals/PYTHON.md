@@ -11,6 +11,7 @@ Python là ngôn ngữ lập trình phổ biến nhất trong data. Dùng cho: d
 ## Level 1: Beginner (3 tuần)
 
 ### Core Concepts
+
 - Variables, data types (str, int, float, bool, list, dict, tuple, set)
 - Control flow: if/elif/else, for, while
 - Functions: def, parameters, return
@@ -20,6 +21,7 @@ Python là ngôn ngữ lập trình phổ biến nhất trong data. Dùng cho: d
 - Error handling: try/except
 
 ### Code Examples
+
 ```python
 # Variables & types
 name = "DataCompany"
@@ -50,6 +52,7 @@ except ZeroDivisionError:
 ```
 
 ### Bài tập (15 bài)
+
 1. Read CSV, calculate average of a column
 2. Filter list of dicts by condition
 3. Write function to clean phone numbers
@@ -57,6 +60,7 @@ except ZeroDivisionError:
 5. Simple CLI tool: input → process → output
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Python.org Tutorial | [docs.python.org/3/tutorial](https://docs.python.org/3/tutorial/) | Free |
@@ -70,6 +74,7 @@ except ZeroDivisionError:
 ## Level 2: Intermediate (6 tuần)
 
 ### Data Analysis Stack
+
 ```python
 # Pandas — Data manipulation
 import pandas as pd
@@ -102,6 +107,7 @@ pivot = df.pivot_table(
 ```
 
 ### Visualization
+
 ```python
 # Matplotlib + Seaborn
 import matplotlib.pyplot as plt
@@ -119,6 +125,7 @@ fig.show()
 ```
 
 ### API & Database Connection
+
 ```python
 # Database connection (Redshift)
 import sqlalchemy
@@ -136,12 +143,14 @@ data = response.json()
 ```
 
 ### Bài tập
+
 1. EDA notebook: load dataset, clean, visualize, write findings
 2. Automate daily report: query DB → process → export Excel
 3. Build simple ETL: API → transform → CSV
 4. Create reusable data validation functions
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Python for Data Analysis (book) | Wes McKinney (3rd Ed) | Paid |
@@ -155,6 +164,7 @@ data = response.json()
 ## Level 3: Advanced (6 tuần)
 
 ### Software Engineering Practices
+
 ```python
 # Type hints
 from typing import Optional
@@ -184,6 +194,7 @@ class QueryResult:
 ```
 
 ### Testing
+
 ```python
 # pytest
 import pytest
@@ -204,6 +215,7 @@ def test_total(sample_df):
 ```
 
 ### Automation & Scripting
+
 ```python
 # Scheduling with cron (conceptual)
 # Or with Python schedule library
@@ -227,6 +239,7 @@ args = parser.parse_args()
 ```
 
 ### Packages for Data Engineering
+
 ```python
 # Great Expectations (data quality)
 import great_expectations as gx
@@ -251,12 +264,14 @@ sql = template.render(schema="golden", table="customer")
 ```
 
 ### Bài tập
+
 1. Build CLI tool: data quality checker for Redshift tables
 2. Write pytest suite for data transformation functions
 3. Create Python package with proper structure (src/, tests/, pyproject.toml)
 4. Automation: scheduled Slack alerts for data freshness
 
 ### Resources
+
 | Resource | Link | Type |
 |---|---|---|
 | Fluent Python (book) | Luciano Ramalho | Paid |
@@ -266,6 +281,7 @@ sql = template.render(schema="golden", table="customer")
 | Python Packaging Guide | [packaging.python.org](https://packaging.python.org/) | Free |
 
 ---
+
 ## Alternatives & Công cụ tương đương
 
 | Category | Python | Alternatives |

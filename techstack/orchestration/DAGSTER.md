@@ -5,6 +5,7 @@
 **Dagster** là một modern data orchestrator theo hướng **asset-oriented** — thay vì nghĩ về "tasks chạy theo thứ tự" (như Airflow), bạn nghĩ về "data assets cần được tạo ra". Dagster giúp bạn định nghĩa, test, và monitor toàn bộ data pipeline một cách declarative.
 
 **Use cases:**
+
 - Orchestrate ETL/ELT pipelines
 - dbt integration (dagster-dbt)
 - ML pipelines (feature engineering → training → serving)

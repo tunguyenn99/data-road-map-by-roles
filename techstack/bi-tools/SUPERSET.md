@@ -5,6 +5,7 @@
 **Apache Superset** là open-source modern BI platform, hỗ trợ explore data qua SQL Lab, tạo charts & dashboards interactive. Superset kết nối hầu hết databases qua SQLAlchemy và có thể deploy on-premise hoặc cloud.
 
 **Use cases:**
+
 - Self-service BI dashboards
 - SQL exploration (SQL Lab)
 - Embedded analytics trong products
@@ -79,7 +80,7 @@ duckdb:///path/to/database.db
 
 ### First Chart + Dashboard
 
-```
+```text
 1. Settings > Database Connections > + Database
 2. Add connection string, test connection
 3. Datasets > + Dataset > chọn table
@@ -106,7 +107,6 @@ duckdb:///path/to/database.db
 - 📖 [Installation Guide](https://superset.apache.org/docs/installation/docker-compose)
 - 💻 [Superset GitHub](https://github.com/apache/superset)
 - 🎬 [Superset Tutorial — Preset](https://preset.io/blog/apache-superset-tutorial/)
-
 
 ---
 
@@ -172,7 +172,7 @@ GROUP BY 1
 
 ### Cross-Filters & Dashboard Interactions
 
-```
+```text
 Cross-filter configuration:
 1. Dashboard > Edit > Settings
 2. Enable "Cross-filtering"
@@ -186,7 +186,7 @@ Ví dụ:
 
 ### Alerts & Reports
 
-```
+```text
 Settings > Alerts & Reports:
 
 Alert:

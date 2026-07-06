@@ -18,6 +18,7 @@
 | Users served | Business | BI team + Business | Data team + downstream |
 
 ### Core Responsibilities
+
 - Design & maintain the data warehouse schema (Kimball/Data Vault)
 - Build & optimize ETL/ELT pipelines feeding the BI layer
 - Manage the semantic layer (dbt metrics, LookML, Cube.js)
@@ -175,24 +176,28 @@
 > A BI Engineer portfolio needs to show "end-to-end pipeline thinking" — not just a single dashboard, but the whole flow: source → dbt → warehouse → BI tool → monitoring. If you publish a repo with Airflow + dbt + dbt docs + CI/CD + a performance benchmark — you'll stand out above 90% of candidates. That's the proof you "think in systems."
 
 ### Intern/Fresher Level
+
 1. **Star Schema Design** — Design + load a dimensional model from a normalized source
 2. **SQL Performance Lab** — Benchmark queries, explain plans, optimize
 3. **Git Workflow for SQL** — Version control for SQL scripts
 
 ### Junior Level
-4. **dbt Project End-to-End** — Sources → staging → marts → docs → tests
-5. **Automated Data Pipeline** — Airflow + dbt + data quality checks
-6. **BI Dataset Optimization** — Redesign a dataset for Power BI DirectQuery performance
+
+1. **dbt Project End-to-End** — Sources → staging → marts → docs → tests
+2. **Automated Data Pipeline** — Airflow + dbt + data quality checks
+3. **BI Dataset Optimization** — Redesign a dataset for Power BI DirectQuery performance
 
 ### Mid Level
-7. **Semantic Layer Implementation** — dbt metrics / MetricFlow + downstream consumption
-8. **Data Catalog Setup** — OpenMetadata / Atlan integration with dbt
-9. **CI/CD for Analytics** — GitHub Actions + dbt Cloud + slim CI + deployment
+
+1. **Semantic Layer Implementation** — dbt metrics / MetricFlow + downstream consumption
+2. **Data Catalog Setup** — OpenMetadata / Atlan integration with dbt
+3. **CI/CD for Analytics** — GitHub Actions + dbt Cloud + slim CI + deployment
 
 ### Senior Level
-10. **Data Platform Blueprint** — Full architecture: ingestion → warehouse → BI → governance
-11. **Real-time BI Pipeline** — CDC + streaming → materialized views → live dashboard
-12. **Cost Optimization Project** — Analyze warehouse spend, implement efficiency measures
+
+1. **Data Platform Blueprint** — Full architecture: ingestion → warehouse → BI → governance
+2. **Real-time BI Pipeline** — CDC + streaming → materialized views → live dashboard
+3. **Cost Optimization Project** — Analyze warehouse spend, implement efficiency measures
 
 ---
 
@@ -203,24 +208,28 @@
 ### Technical Questions (by level)
 
 **Fresher/Junior:**
+
 - SCD Type 1 vs Type 2 — explain and provide the SQL implementation
 - dbt: what is source freshness? When do you need it?
 - Star schema: fact table vs dimension table
 - Incremental model: append vs merge vs delete+insert
 
 **Mid:**
+
 - Design a data model for a banking transactions system (billions of rows)
 - A dbt project is taking 2h to run — how do you optimize it?
 - Airflow DAG dependency management for 200+ dbt models
 - Data quality incident: a downstream dashboard is wrong — incident response?
 
 **Senior:**
+
 - Data mesh: the impact of domain-oriented ownership on BI infrastructure
 - Migrate from legacy ETL (SSIS/Informatica) to a modern stack — what's the plan?
 - Real-time vs batch BI — when do you need real-time? Trade-offs?
 - BI platform selection: Power BI vs Tableau vs Looker — evaluation framework
 
 ### System Design Questions
+
 1. **Design a metric layer** — Multi-tool consumption, consistent definitions
 2. **Design data freshness monitoring** — SLA tracking, alerting, incident response
 3. **Design a BI deployment pipeline** — Dev → UAT → Prod, rollback strategy
@@ -248,14 +257,13 @@
 
 > A senior BI Engineer naturally becomes a platform thinker. From here, you can choose to go deep into Data Platform (Spark, Kafka), go broad into Solutions Architect, or lead a team. The overlap with Analytics Engineer is very large — many people switch back and forth between the two roles depending on context.
 
-```
+```text
 BI Engineer Senior ─┬─→ Staff/Principal BI Engineer
                     ├─→ Data Platform Engineer
                     ├─→ Analytics Engineer (large overlap)
                     ├─→ Engineering Manager (Data)
                     └─→ Solutions Architect
 ```
-
 
 ---
 
@@ -319,7 +327,7 @@ BI Engineer Senior ─┬─→ Staff/Principal BI Engineer
 
 ### Sample JD — Middle Analytics/BI Engineer
 
-```
+```text
 (Ref: Infinite Lambda Vietnam, Holistics)
 
 Requirements:
@@ -387,7 +395,7 @@ Remote: Many hybrid/full-remote positions
 
 ### Weekly tracking template
 
-```
+```text
 | Week | dbt models written | Tests added | PRs merged | Concepts mastered |
 |------|-------------------|-------------|------------|-------------------|
 | W1   | 0 (setup)         | 0           | 0          | Git, CLI          |

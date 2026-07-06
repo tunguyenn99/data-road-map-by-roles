@@ -5,6 +5,7 @@
 **Fivetran** là managed ELT platform (SaaS), chuyên replicate data từ sources → warehouse với zero maintenance. Connectors được Fivetran build và maintain — bạn chỉ cần configure và data flows tự động.
 
 **Use cases:**
+
 - SaaS data integration (Salesforce, HubSpot, Stripe → warehouse)
 - Database replication (PostgreSQL, MySQL → Snowflake/BigQuery)
 - Event data collection
@@ -30,7 +31,7 @@
 
 ### Free Trial Setup
 
-```
+```text
 1. Sign up: https://fivetran.com/signup (14-day free trial)
 2. Add Destination:
    - Choose: BigQuery / Snowflake / Redshift / Databricks
@@ -49,7 +50,7 @@
 
 ### Connect Source (Google Sheets → BigQuery)
 
-```
+```text
 Step 1: Connectors > + Add Connector
 Step 2: Search "Google Sheets"
 Step 3: Authorize Google account
@@ -67,7 +68,7 @@ Result in BigQuery:
 
 ### Connect Source (PostgreSQL → Warehouse)
 
-```
+```text
 Step 1: Connectors > + Add Connector > PostgreSQL
 Step 2: Configure:
   - Host: db.example.com
@@ -103,7 +104,6 @@ Destination structure:
 - 📖 [Connector List](https://fivetran.com/docs/connectors)
 - 🎬 [Fivetran YouTube](https://www.youtube.com/@fiaboretran)
 - 📖 [Setup Guides](https://fivetran.com/docs/getting-started/core-concepts)
-
 
 ---
 
@@ -161,7 +161,7 @@ sources:
 
 ### Transformation Scheduling
 
-```
+```text
 Fivetran Transformations:
 1. Quick Start models (pre-built dbt packages):
    - fivetran/stripe: stripe__balance_transactions, stripe__customers
@@ -179,7 +179,7 @@ Custom scheduling:
 
 ### Usage-Based Pricing & Optimization
 
-```
+```text
 Pricing model (MAR = Monthly Active Rows):
 - Free tier: 500K MAR/month
 - Standard: per-MAR pricing
@@ -263,7 +263,7 @@ def lambda_handler(event, context):
 
 ### HVR (High-Volume Replication)
 
-```
+```text
 Fivetran HVR = enterprise-grade CDC for:
 - Oracle → Snowflake/Databricks
 - SQL Server → BigQuery
@@ -287,7 +287,7 @@ Configuration:
 
 ### Private Networking
 
-```
+```text
 Enterprise networking options:
 
 1. AWS PrivateLink:
@@ -360,7 +360,7 @@ usage = requests.get(
 
 ### Fivetran Lite (Self-managed)
 
-```
+```text
 Fivetran Lite = self-managed deployment trong your cloud:
 - Data never leaves your VPC
 - Same connectors as cloud Fivetran

@@ -5,6 +5,7 @@
 **Mage** là một modern data pipeline tool với giao diện notebook-like, cho phép bạn build, run, và monitor data pipelines trực quan. Mage kết hợp ưu điểm của notebook (interactive development) với production-grade orchestration.
 
 **Use cases:**
+
 - ETL/ELT pipelines với visual UI
 - Real-time streaming pipelines
 - ML feature engineering
@@ -48,6 +49,7 @@ docker run -it -p 6789:6789 -v $(pwd):/home/src mageai/mageai \
 ### First Pipeline — 3 Block Types
 
 **Data Loader (load_api_data.py):**
+
 ```python
 import requests
 import pandas as pd
@@ -64,6 +66,7 @@ def load_data(*args, **kwargs) -> pd.DataFrame:
 ```
 
 **Transformer (clean_users.py):**
+
 ```python
 import pandas as pd
 
@@ -87,6 +90,7 @@ def transform(data: pd.DataFrame, *args, **kwargs) -> pd.DataFrame:
 ```
 
 **Data Exporter (export_to_csv.py):**
+
 ```python
 import pandas as pd
 

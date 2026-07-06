@@ -5,6 +5,7 @@
 **Looker Studio** (trước đây là Google Data Studio) là công cụ BI/visualization miễn phí của Google. Cho phép kết nối nhiều data sources, tạo interactive reports và dashboards chia sẻ dễ dàng.
 
 **Use cases:**
+
 - Business dashboards & reporting
 - Marketing analytics (GA4, Google Ads)
 - Data visualization cho stakeholders
@@ -31,7 +32,7 @@
 
 ### Connect Data Source
 
-```
+```text
 Bước 1: Mở https://lookerstudio.google.com
 Bước 2: Create > Data Source
 Bước 3: Chọn connector:
@@ -46,7 +47,7 @@ Bước 5: Click "Connect"
 
 ### First Report
 
-```
+```text
 1. Create > Report
 2. Add data source (Google Sheets / BigQuery)
 3. Thêm charts:
@@ -61,7 +62,7 @@ Bước 5: Click "Connect"
 
 ### Basic Charts Configuration
 
-```
+```text
 Time Series Chart:
   - Dimension: Date (day/week/month)
   - Metric: SUM(revenue)
@@ -100,7 +101,7 @@ Geo Map:
 
 ### Calculated Fields
 
-```
+```text
 -- Basic calculated field
 Revenue_per_Order = SUM(revenue) / COUNT(order_id)
 
@@ -126,7 +127,7 @@ Revenue_YoY_Change = (SUM(revenue) - SUM(revenue_last_year)) / SUM(revenue_last_
 
 ### Data Blending
 
-```
+```text
 Blend data từ 2+ sources:
 1. Edit Report > Resource > Manage blends
 2. Add data sources (left table + right table)
@@ -144,7 +145,7 @@ Ví dụ:
 
 ### Parameters
 
-```
+```text
 -- Create parameter
 Parameter: selected_metric (Text, list of values)
   Values: "Revenue", "Orders", "Users"
@@ -214,7 +215,7 @@ function getData(request) {
 
 ### Looker Studio Pro Features
 
-```
+```text
 Pro features (Google Workspace):
 - Team workspaces (organize reports by team)
 - Linked Looker Studio assets (shared data sources)

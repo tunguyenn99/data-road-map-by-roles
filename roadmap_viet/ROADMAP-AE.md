@@ -8,13 +8,14 @@
 
 ### Vị trí trong Data Team
 
-```
+```text
 Data Engineer → [Raw Data] → Analytics Engineer → [Modeled Data] → Data Analyst/BI
      ↓                              ↓                                    ↓
 Ingestion, Platform          Transform, Model, Test              Analysis, Insight
 ```
 
 ### Responsibilities chính
+
 - Thiết kế & maintain data models (staging → intermediate → marts)
 - Viết & tối ưu SQL transformations (dbt)
 - Implement data tests & quality monitoring
@@ -26,6 +27,7 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 - Data governance: ownership, access control, PII handling
 
 ### Typical Day
+
 | Thời gian | Hoạt động |
 |---|---|
 | 8:30 - 9:30 | Check dbt run results, data quality alerts |
@@ -193,24 +195,28 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 > Trong thế giới AE, portfolio = GitHub repo. Không cần slide đẹp, không cần PowerPoint. Một repo dbt có README rõ ràng, tests chạy xanh, docs generate ra đẹp — đó là "CV" mạnh nhất của bạn. Hãy viết code như thể senior đang review PR của bạn ngay lúc này.
 
 ### Intern/Fresher Level
+
 1. **dbt Starter Project** — Staging + marts từ public dataset (Jaffle Shop extended)
 2. **SQL Window Functions Lab** — 20 challenges với real scenarios
 3. **Git Workflow Practice** — Branching, PRs, conflict resolution
 
 ### Junior Level
-4. **Full dbt Project** — Sources → staging → intermediate → marts → docs → tests → CI
-5. **Incremental Models** — Handle late-arriving data, backfill strategy
-6. **dbt + Airflow Integration** — Orchestrated runs, freshness checks
+
+1. **Full dbt Project** — Sources → staging → intermediate → marts → docs → tests → CI
+2. **Incremental Models** — Handle late-arriving data, backfill strategy
+3. **dbt + Airflow Integration** — Orchestrated runs, freshness checks
 
 ### Mid Level
-7. **Semantic Layer** — MetricFlow / Cube.js metrics cho org
-8. **Data Quality Framework** — Custom tests, SLA monitoring, alerting
-9. **Multi-team dbt Project** — Domain ownership, cross-refs, packages
+
+1. **Semantic Layer** — MetricFlow / Cube.js metrics cho org
+2. **Data Quality Framework** — Custom tests, SLA monitoring, alerting
+3. **Multi-team dbt Project** — Domain ownership, cross-refs, packages
 
 ### Senior Level
-10. **Analytics Platform Design** — Full architecture: ingestion → transform → serve
-11. **Data Mesh Transformation** — Domain-oriented dbt mono-repo → multi-repo
-12. **AI Context Layer** — dbt models designed for LLM consumption (context engineering)
+
+1. **Analytics Platform Design** — Full architecture: ingestion → transform → serve
+2. **Data Mesh Transformation** — Domain-oriented dbt mono-repo → multi-repo
+3. **AI Context Layer** — dbt models designed for LLM consumption (context engineering)
 
 ---
 
@@ -221,24 +227,28 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 ### Technical Questions (by level)
 
 **Fresher/Junior:**
+
 - ref() vs source() trong dbt — khi nào dùng cái nào?
 - Incremental model: giải thích is_incremental() macro
 - Star schema: fact vs dimension table — design cho e-commerce orders
 - dbt test: schema test vs data test — ví dụ?
 
 **Mid:**
+
 - Project có 500 models, chạy 3h — optimization strategy?
 - Design data model cho SCD Type 2 với dbt snapshots
 - Slim CI: giải thích và implement
 - Handling late-arriving facts trong incremental model
 
 **Senior:**
+
 - Data mesh: khi nào split mono-repo dbt thành multi-repo?
 - Semantic layer strategy: centralized metrics vs domain metrics
 - AI & analytics engineering: context engineering là gì? Ảnh hưởng đến modeling?
 - Build AE team from 0: hiring, onboarding, standards, culture
 
 ### System Design Questions
+
 1. **Design transformation layer** cho banking app: transactions, customers, products
 2. **Design data quality framework**: automated testing, monitoring, alerting, SLA
 3. **Design CI/CD pipeline** cho dbt: dev → staging → prod, rollback strategy
@@ -266,7 +276,7 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 
 > AE senior không phải đỉnh — mà là bệ phóng. Từ đây bạn có thể chọn đi sâu vào platform engineering, rẽ ngang sang data architecture, hoặc lead cả team. AE là role cho người thích xây dựng — và khi hệ thống đủ phức tạp, bạn sẽ tự nhiên trở thành architect.
 
-```
+```text
 AE Senior ─┬─→ Staff/Principal AE
            ├─→ Data Platform Engineer
            ├─→ Head of Analytics Engineering
@@ -282,22 +292,24 @@ AE Senior ─┬─→ Staff/Principal AE
 
 Theo [dbt Labs State of Analytics Engineering 2025-2026](https://www.getdbt.com/resources/state-of-analytics-engineering-2025):
 
-### 3 responsibilities mới của AE:
+### 3 responsibilities mới của AE
+
 1. **System Designer** — Focus vào how the system of models works, domain boundaries, metric consistency
 2. **Governance Owner** — Data contracts, quality SLAs, lineage
 3. **AI Context Provider** — Cung cấp trusted context cho LLM/AI systems
 
-### AI impact:
+### AI impact
+
 - 72% AE đã dùng AI-assisted coding (copilot, AI PR review)
 - AI handles boilerplate → AE focuses on design & governance
 - Mới: **Context Engineering** — design models cho AI consumption
 
-### Key trends:
+### Key trends
+
 - Semantic layer adoption tăng mạnh
 - Data contracts between domains
 - Shift from model production → system design
 - Data quality = product quality
-
 
 ---
 
@@ -388,7 +400,7 @@ Theo [dbt Labs State of Analytics Engineering 2025-2026](https://www.getdbt.com/
 
 ### JD mẫu — Analytics Engineer (Remote, global)
 
-```
+```text
 (Ref: Infinite Lambda, Analytics Engineering openings for VN)
 
 Requirements:
@@ -456,7 +468,7 @@ Compensation: $2,000-4,000 USD/month (remote for global client)
 
 ### Tracking spreadsheet
 
-```
+```text
 | Week | Models written | Tests | PRs | dbt commands mastered | Cert prep % |
 |------|---------------|-------|-----|----------------------|-------------|
 | W1   | 0             | 0     | 0   | run, test            | 0%          |

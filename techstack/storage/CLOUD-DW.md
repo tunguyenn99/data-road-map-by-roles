@@ -13,6 +13,7 @@ Ngoài Redshift (xem [REDSHIFT.md](./REDSHIFT.md)), hai cloud DW phổ biến kh
 ### Level 1: Beginner (1 tuần)
 
 **Core Concepts:**
+
 - Virtual Warehouses (compute) tách biệt Storage
 - Databases → Schemas → Tables/Views
 - Time Travel & Zero-Copy Clone
@@ -62,6 +63,7 @@ GRANT USAGE ON DATABASE analytics_db TO SHARE analytics_share;
 ```
 
 ### Level 3: Advanced (3 tuần)
+
 - Snowpark (Python/Java/Scala on Snowflake)
 - Dynamic Tables (auto-refresh materialized views)
 - Snowpipe (continuous loading from S3/GCS/Azure)
@@ -69,6 +71,7 @@ GRANT USAGE ON DATABASE analytics_db TO SHARE analytics_share;
 - Multi-cluster warehouses (auto-scale)
 
 ### Certification
+
 - **SnowPro Core** — [snowflake.com/certifications](https://www.snowflake.com/certifications/)
 
 ---
@@ -78,6 +81,7 @@ GRANT USAGE ON DATABASE analytics_db TO SHARE analytics_share;
 ### Level 1: Beginner (1 tuần)
 
 **Core Concepts:**
+
 - Serverless (no infrastructure to manage)
 - Projects → Datasets → Tables
 - Columnar storage (Capacitor format)
@@ -138,6 +142,7 @@ GROUP BY 1;
 ```
 
 ### Level 3: Advanced (3 tuần)
+
 - BigQuery ML (train models in SQL)
 - BigQuery BI Engine (in-memory acceleration)
 - Remote functions (Cloud Functions integration)
@@ -146,6 +151,7 @@ GROUP BY 1;
 - Cost optimization: slot reservations, BI Engine, caching
 
 ### Certification
+
 - **Google Professional Data Engineer** — [cloud.google.com/certification](https://cloud.google.com/certification/data-engineer)
 
 ---
@@ -178,6 +184,7 @@ GROUP BY 1;
 | SnowPro Core Study Guide | [snowflake.com](https://www.snowflake.com/certifications/) | Free |
 
 ---
+
 ## Alternatives & Công cụ tương đương
 
 | Category | Tools | Use case |

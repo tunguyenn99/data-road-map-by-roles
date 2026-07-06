@@ -1,0 +1,34 @@
+{
+  // Markdown linting config for the data roadmap docs.
+  // Structural rules are enforced; purely stylistic rules that fight the
+  // long-form Vietnamese prose / roadmap layout are relaxed.
+  "config": {
+    "default": true,
+    // Prose docs: don't enforce a hard wrap width.
+    "MD013": false,
+    // Roadmap docs intentionally repeat section names like "Resources" and
+    // "Bài tập" under different parents. Allow that; only flag true siblings.
+    "MD024": {
+      "siblings_only": true
+    },
+    // Question-style headings ("Khi nào chọn gì?") are legitimate.
+    "MD026": false,
+    // Emphasis is used deliberately for inline labels, not as headings.
+    "MD036": false,
+    // Table cell spacing style is not worth enforcing across the docs.
+    "MD060": false,
+    // Generic link text ("link", "here") is acceptable in resource tables.
+    "MD059": false,
+
+    // READMEs use centered <p>/<img> badge blocks for language switching.
+    "MD033": false
+  },
+  "globs": [
+    "**/*.md"
+  ],
+  "ignores": [
+    "node_modules",
+    ".git",
+    ".cursor"
+  ]
+}
