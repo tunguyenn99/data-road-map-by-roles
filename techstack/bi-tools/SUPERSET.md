@@ -1,5 +1,9 @@
 # 🦸 Apache Superset — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/superset.svg" alt="Apache Superset" height="64">
+</p>
+
 ## Tổng quan
 
 **Apache Superset** là open-source modern BI platform, hỗ trợ explore data qua SQL Lab, tạo charts & dashboards interactive. Superset kết nối hầu hết databases qua SQLAlchemy và có thể deploy on-premise hoặc cloud.
@@ -106,7 +110,7 @@ duckdb:///path/to/database.db
 - 📖 [Superset Docs](https://superset.apache.org/docs/intro)
 - 📖 [Installation Guide](https://superset.apache.org/docs/installation/docker-compose)
 - 💻 [Superset GitHub](https://github.com/apache/superset)
-- 🎬 [Superset Tutorial — Preset](https://preset.io/blog/apache-superset-tutorial/)
+- 🎬 [Preset Blog](https://preset.io/blog/)
 
 ---
 
@@ -417,7 +421,7 @@ helm install superset superset/superset -f values.yaml -n superset --create-name
 |------|------|-----------|------------|
 | **Superset** | Open-source BI | SQL Lab, flexible, embeddable | Complex deploy, less polished UI |
 | **Metabase** | Open-source BI | Easy setup, beautiful UI, no SQL needed | Less flexible cho power users |
-| **Looker Studio** | Free SaaS | Zero setup, Google ecosystem | Limited customization |
+| **Data Studio** | Free SaaS | Zero setup, Google ecosystem | Limited customization |
 | **Redash** | Open-source | Lightweight, SQL-focused | Limited viz, less maintained |
 | **Lightdash** | dbt-native BI | dbt metrics, version control | Newer, smaller ecosystem |
 
@@ -425,6 +429,6 @@ helm install superset superset/superset -f values.yaml -n superset --create-name
 
 - **Superset** → Cần SQL Lab power, custom viz, embedded analytics, large org
 - **Metabase** → Quick setup, non-technical users, embedded analytics đơn giản
-- **Looker Studio** → Free, Google ecosystem, basic reporting
+- **Data Studio** → Free, Google ecosystem, basic reporting
 - **Redash** → Lightweight, SQL-only team, simple dashboards
 - **Lightdash** → dbt-first team, metrics layer, version-controlled BI

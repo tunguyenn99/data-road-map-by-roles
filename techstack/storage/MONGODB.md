@@ -1,5 +1,9 @@
 # 🍃 MongoDB — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/mongodb.svg" alt="MongoDB" height="64">
+</p>
+
 ## Tổng quan
 
 **MongoDB** là NoSQL document database phổ biến nhất thế giới. Thay vì rows & columns (RDBMS), MongoDB lưu data dạng flexible JSON-like documents (BSON). Phù hợp cho applications cần schema flexibility, horizontal scaling, và rapid development.

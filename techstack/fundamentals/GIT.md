@@ -1,5 +1,9 @@
 # 🌿 Git — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/git.svg" alt="Git" height="64">
+</p>
+
 ## Tổng quan
 
 Git là version control system cho code. Bắt buộc cho mọi role muốn làm việc chuyên nghiệp trong data team.

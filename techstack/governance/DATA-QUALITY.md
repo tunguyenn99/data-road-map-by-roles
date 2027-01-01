@@ -1,5 +1,12 @@
 # ✅ Data Quality — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/great-expectations.png" alt="Great Expectations" height="64">
+  <img src="../../assets/logos/soda.svg" alt="Soda" height="64">
+  <img src="../../assets/logos/elementary.png" alt="Elementary" height="64">
+  <img src="../../assets/logos/dbt.svg" alt="dbt" height="64">
+</p>
+
 ## Tổng quan
 
 **Data Quality** là tập hợp tools & frameworks đảm bảo data đáp ứng tiêu chuẩn chất lượng trước khi sử dụng. Bao gồm: dbt tests, Great Expectations, Soda, Elementary, và data contracts.
@@ -306,7 +313,7 @@ soda scan -d my_warehouse -c configuration.yml checks/orders_checks.yml
 ```yaml
 # packages.yml
 packages:
-  - package: calogica/dbt_expectations
+  - package: metaplane/dbt_expectations
     version: [">=0.10.0", "<0.11.0"]
 ```
 
@@ -365,8 +372,8 @@ models:
 
 - 📖 [Great Expectations Docs](https://docs.greatexpectations.io/)
 - 📖 [Soda Docs](https://docs.soda.io/)
-- 📖 [dbt_expectations](https://github.com/calogica/dbt-expectations)
-- 📖 [Soda Checks Reference](https://docs.soda.io/soda-cl/soda-cl-overview.html)
+- 📖 [dbt_expectations](https://github.com/metaplane/dbt-expectations)
+- 📖 [Soda Checks Reference](https://docs.soda.io/)
 
 ---
 
@@ -635,7 +642,7 @@ class SLAMonitor:
 
 - 📖 [Elementary Docs](https://docs.elementary-data.com/)
 - 📖 [Data Contracts — Andrew Jones](https://datacontract.com/)
-- 📖 [dbt Data Tests Best Practices](https://docs.getdbt.com/blog/data-tests-best-practices)
+- 📖 [dbt Data Tests](https://docs.getdbt.com/docs/build/data-tests)
 - 💻 [Elementary GitHub](https://github.com/elementary-data/elementary)
 - 📖 [Data Quality at Scale (Uber)](https://www.uber.com/blog/data-quality-at-uber/)
 

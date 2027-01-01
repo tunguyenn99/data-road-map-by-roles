@@ -1,5 +1,9 @@
 # ⚡ Kestra — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/kestra.svg" alt="Kestra" height="64">
+</p>
+
 ## Tổng quan
 
 **Kestra** là một event-driven orchestrator sử dụng declarative YAML workflows. Khác với Dagster/Airflow (Python-centric), Kestra cho phép orchestrate bất kỳ ngôn ngữ nào (Python, SQL, Shell, R, Node.js) qua YAML config — không cần viết code để định nghĩa pipeline.
@@ -115,7 +119,7 @@ tasks:
 - 📖 [Kestra Docs](https://kestra.io/docs)
 - 📖 [Getting Started Tutorial](https://kestra.io/docs/getting-started)
 - 💻 [Kestra GitHub](https://github.com/kestra-io/kestra)
-- 🎬 [Kestra YouTube](https://www.youtube.com/@kaborestra)
+- 🎬 [Kestra YouTube](https://www.youtube.com/@kestra-io)
 
 ---
 
@@ -226,7 +230,7 @@ tasks:
 ### Resources
 
 - 📖 [Flow Triggers](https://kestra.io/docs/workflow-components/triggers)
-- 📖 [Conditions & Branching](https://kestra.io/docs/workflow-components/conditions)
+- 📖 [Conditions & Branching](https://kestra.io/docs/workflow-components/tasks/flowable-tasks)
 - 📖 [Subflows](https://kestra.io/docs/workflow-components/subflows)
 - 📖 [Secrets](https://kestra.io/docs/concepts/secret)
 

@@ -1,5 +1,10 @@
 # ☁️ Cloud Data Warehouses (Snowflake & BigQuery) — Learning Guide
 
+<p>
+  <img src="../../assets/logos/snowflake.svg" alt="Snowflake" height="64">
+  <img src="../../assets/logos/bigquery.svg" alt="BigQuery" height="64">
+</p>
+
 ## Tổng quan
 
 Ngoài Redshift (xem [REDSHIFT.md](./REDSHIFT.md)), hai cloud DW phổ biến khác là **Snowflake** và **Google BigQuery**. Hiểu cả 3 giúp linh hoạt trong career.

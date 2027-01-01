@@ -1,5 +1,9 @@
 # 📖 OpenMetadata — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/openmetadata.png" alt="OpenMetadata" height="64">
+</p>
+
 ## Tổng quan
 
 OpenMetadata là open-source data catalog & governance platform. Manage metadata, lineage, data quality, ownership, classification, và collaboration across data assets.
@@ -133,7 +137,7 @@ lineage = requests.get(
 
 | Resource | Link | Type |
 |---|---|---|
-| OpenMetadata API Reference | [docs.open-metadata.org/swagger](https://docs.open-metadata.org/swagger.html) | Free |
+| OpenMetadata API Reference | [docs.open-metadata.org](https://docs.open-metadata.org/v2.1.x/api-reference) | Free |
 | OpenMetadata Python SDK | [pypi.org/project/openmetadata-ingestion](https://pypi.org/project/openmetadata-ingestion/) | Free |
 | Atlan Community (similar concepts) | [community.atlan.com](https://community.atlan.com/) | Free |
 

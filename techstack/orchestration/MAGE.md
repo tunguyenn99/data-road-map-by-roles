@@ -1,5 +1,9 @@
 # 🧙 Mage — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/mage.png" alt="Mage" height="64">
+</p>
+
 ## Tổng quan
 
 **Mage** là một modern data pipeline tool với giao diện notebook-like, cho phép bạn build, run, và monitor data pipelines trực quan. Mage kết hợp ưu điểm của notebook (interactive development) với production-grade orchestration.
@@ -116,7 +120,7 @@ def export_data(data: pd.DataFrame, *args, **kwargs) -> None:
 - 📖 [Mage Docs](https://docs.mage.ai/)
 - 📖 [Mage Quickstart](https://docs.mage.ai/getting-started/setup)
 - 💻 [Mage GitHub](https://github.com/mage-ai/mage-ai)
-- 🎬 [Mage YouTube](https://www.youtube.com/@maboroshi_mage)
+- 🎬 [Mage YouTube](https://www.youtube.com/@mageai)
 
 ---
 
@@ -225,8 +229,8 @@ def load_partitioned_data(*args, **kwargs) -> pd.DataFrame:
 
 ### Resources
 
-- 📖 [Mage dbt Integration](https://docs.mage.ai/dbt/overview)
-- 📖 [Streaming Pipelines](https://docs.mage.ai/guides/streaming/overview)
+- 📖 [Mage dbt Integration](https://docs.mage.ai/guides/dbt/overview)
+- 📖 [Streaming Pipelines](https://docs.mage.ai/guides/streaming/tutorials/streaming-stateful-store)
 - 📖 [Templates Guide](https://docs.mage.ai/guides/blocks/custom-blocks)
 - 💻 [Mage Examples](https://github.com/mage-ai/mage-ai/tree/master/mage_integrations)
 

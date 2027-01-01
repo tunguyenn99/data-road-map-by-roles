@@ -1,5 +1,9 @@
 # 🔄 Airbyte — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/airbyte.png" alt="Airbyte" height="64">
+</p>
+
 ## Tổng quan
 
 **Airbyte** là open-source EL(T) platform cho data integration. Với 300+ pre-built connectors, Airbyte giúp replicate data từ sources (APIs, DBs, SaaS) sang destinations (warehouses, lakes) mà không cần viết custom code.
@@ -27,29 +31,22 @@
 | **Sync Mode** | Cách sync: full refresh, incremental, CDC |
 | **Catalog** | Schema/streams available từ source |
 | **Stream** | Một table/endpoint trong source |
-| **Normalization** | Auto-flatten nested JSON thành tables |
+| **Typing & Deduping** | Ghi data có kiểu cột và khử trùng lặp vào bảng đích (thay cho Normalization cũ) |
 
 ### Docker Install
 
 ```bash
-# Clone Airbyte
-git clone --depth=1 https://github.com/airbytehq/airbyte.git
-cd airbyte
-
-# Start (Docker required)
-./run-ab-platform.sh
-
-# Access UI at http://localhost:8000
-# Default: airbyte / password
-```
-
-```bash
-# Alternative: abctl (Airbyte CLI)
+# abctl (Airbyte CLI) là cách cài local chính thức, cần Docker
 curl -LsfS https://get.airbyte.com | bash -
 abctl local install
 
+# Lấy email/password đăng nhập
+abctl local credentials
+
 # Access at http://localhost:8000
 ```
+
+Hướng dẫn: [Airbyte quickstart](https://docs.airbyte.com/platform/using-airbyte/getting-started/oss-quickstart)
 
 ### First Connection (PostgreSQL → Warehouse)
 
@@ -220,30 +217,26 @@ spec:
 
 ### Transformations & dbt Integration
 
-```yaml
-# In Airbyte connection settings:
-# Transformation tab > Add dbt transformation
+Airbyte không còn tự chạy dbt trong connection. Cách làm hiện nay: Airbyte ghi bảng đã có kiểu cột vào warehouse, sau đó orchestrator (Airflow, Dagster…) gọi dbt.
 
-# Airbyte raw data lands in: _airbyte_raw_<stream_name>
-# Normalization creates: <stream_name> (flattened)
-
-# Then dbt transforms normalized data:
-# models/staging/stg_customers.sql
+```text
+Airbyte sync  →  raw.customers (+ cột _airbyte_*)  →  dbt: models/staging/stg_customers.sql
 ```
 
 ```sql
 -- dbt model on Airbyte-synced data
+{{ config(materialized='incremental', unique_key='customer_id') }}
+
 SELECT
-    _airbyte_unique_key AS customer_id,
+    id AS customer_id,
     name,
     email,
     CAST(created_at AS TIMESTAMP) AS created_at,
-    _airbyte_normalized_at AS synced_at
+    _airbyte_extracted_at AS synced_at
 FROM {{ source('airbyte', 'customers') }}
-WHERE _airbyte_normalized_at > (
-    SELECT COALESCE(MAX(_airbyte_normalized_at), '1900-01-01')
-    FROM {{ this }}
-)
+{% if is_incremental() %}
+WHERE _airbyte_extracted_at > (SELECT MAX(synced_at) FROM {{ this }})
+{% endif %}
 ```
 
 ### Bài tập
@@ -258,7 +251,7 @@ WHERE _airbyte_normalized_at > (
 - 📖 [CDC Guide](https://docs.airbyte.com/understanding-airbyte/cdc)
 - 📖 [Connector Builder](https://docs.airbyte.com/connector-development/connector-builder-ui/overview)
 - 📖 [Low-code CDK](https://docs.airbyte.com/connector-development/config-based/low-code-cdk-overview)
-- 📖 [dbt Integration](https://docs.airbyte.com/operator-guides/transformation-and-normalization/transformations-with-dbt)
+- 📖 [Typing & Deduping](https://docs.airbyte.com/platform/using-airbyte/core-concepts/typing-deduping)
 
 ---
 
@@ -424,7 +417,7 @@ class SourceMyApi(AbstractSource):
 ### Resources
 
 - 📖 [Airbyte API Reference](https://docs.airbyte.com/api-documentation)
-- 📖 [Kubernetes Deploy](https://docs.airbyte.com/deploying-airbyte/on-kubernetes)
+- 📖 [Kubernetes Deploy](https://docs.airbyte.com/platform/deploying-airbyte)
 - 📖 [Python CDK](https://docs.airbyte.com/connector-development/cdk-python/)
 - 📖 [Airbyte Cloud](https://docs.airbyte.com/cloud/getting-started-with-airbyte-cloud)
 - 💻 [Connector Examples](https://github.com/airbytehq/airbyte/tree/master/airbyte-integrations/connectors)

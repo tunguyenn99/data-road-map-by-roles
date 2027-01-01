@@ -1,5 +1,9 @@
 # 🔴 Amazon Redshift — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/redshift.svg" alt="Amazon Redshift" height="64">
+</p>
+
 ## Tổng quan
 
 Amazon Redshift là cloud data warehouse (columnar, MPP). Optimized cho analytics queries trên large datasets (TB-PB scale).
@@ -247,8 +251,8 @@ SELECT * FROM svv_transactions WHERE lock_mode IS NOT NULL;
 
 | Resource | Link | Type |
 |---|---|---|
-| Redshift Advanced Queries | [AWS re:Post](https://repost.aws/tags/TAkLB6lFupRCi2NnrI9GJRzg/amazon-redshift) | Free |
-| AWS Data Analytics Specialty | [AWS Certification](https://aws.amazon.com/certification/certified-data-analytics-specialty/) | Paid |
+| Redshift Advanced Queries | [AWS re:Post](https://repost.aws/search/content?globalSearch=amazon%20redshift) | Free |
+| AWS Certified Data Engineer – Associate | [AWS Certification](https://aws.amazon.com/certification/certified-data-engineer-associate/) | Paid |
 | Redshift System Tables Reference | [AWS Docs](https://docs.aws.amazon.com/redshift/latest/dg/cm_chap_system-tables.html) | Free |
 
 ---

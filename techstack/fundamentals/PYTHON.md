@@ -1,5 +1,9 @@
 # 🐍 Python — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/python.svg" alt="Python" height="64">
+</p>
+
 ## Tổng quan
 
 Python là ngôn ngữ lập trình phổ biến nhất trong data. Dùng cho: data manipulation, automation, ETL scripting, statistical analysis, machine learning.

@@ -1,5 +1,9 @@
 # 🔶 Dagster — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/dagster.png" alt="Dagster" height="64">
+</p>
+
 ## Tổng quan
 
 **Dagster** là một modern data orchestrator theo hướng **asset-oriented** — thay vì nghĩ về "tasks chạy theo thứ tự" (như Airflow), bạn nghĩ về "data assets cần được tạo ra". Dagster giúp bạn định nghĩa, test, và monitor toàn bộ data pipeline một cách declarative.
@@ -121,7 +125,7 @@ def etl_job():
 
 - 📖 [Dagster Docs — Getting Started](https://docs.dagster.io/getting-started)
 - 📖 [Dagster Tutorial](https://docs.dagster.io/tutorial)
-- 🎬 [Dagster YouTube Channel](https://www.youtube.com/@dagaboratory)
+- 🎬 [Dagster YouTube Channel](https://www.youtube.com/@dagsterio)
 - 💻 [Dagster GitHub](https://github.com/dagster-io/dagster)
 
 ---

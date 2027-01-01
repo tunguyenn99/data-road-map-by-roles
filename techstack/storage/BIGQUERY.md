@@ -1,5 +1,9 @@
 # 🔷 BigQuery — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/bigquery.svg" alt="BigQuery" height="64">
+</p>
+
 ## Tổng quan
 
 **Google BigQuery** là serverless data warehouse trên Google Cloud Platform. Bạn không cần quản lý infrastructure — chỉ cần write SQL và trả tiền theo data scanned (on-demand) hoặc reserved slots.

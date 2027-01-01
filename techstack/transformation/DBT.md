@@ -1,10 +1,16 @@
 # 🔧 dbt (Data Build Tool) — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/dbt.svg" alt="dbt" height="64">
+</p>
+
 ## Tổng quan
 
 dbt là transformation framework cho analytics. Biến raw data → trusted models bằng SQL + software engineering practices (testing, docs, CI/CD, version control).
 
 **Dùng cho:** AE (core tool), BI Engineer, DE
+
+> **Cập nhật 01/2027:** dbt v2.0 (engine Fusion) ra bản chính thức ngày 14/09/2026, v1.x vẫn được liệt kê song song ([bảng phiên bản](https://docs.getdbt.com/docs/dbt-versions/core)). dbt Labs và Fivetran đã hoàn tất sáp nhập ngày 01/06/2026. "dbt Cloud" nay gọi là **dbt platform**. Chứng chỉ Analytics Engineering hiện thi theo dbt 1.11, nên học chắc v1.x trước rồi mới xem điểm khác của v2.
 
 ---
 
@@ -102,8 +108,8 @@ dbt compile                      # Compile SQL (no execute)
 
 | Resource | Link | Type |
 |---|---|---|
-| dbt Fundamentals (official) | [courses.getdbt.com](https://courses.getdbt.com/courses/fundamentals) | Free |
-| Jaffle Shop Tutorial | [github.com/dbt-labs/jaffle_shop](https://github.com/dbt-labs/jaffle_shop) | Free |
+| dbt Fundamentals (official) | [learn.getdbt.com](https://learn.getdbt.com/courses/dbt-fundamentals) | Free |
+| Jaffle Shop Tutorial | [github.com/dbt-labs/jaffle-shop](https://github.com/dbt-labs/jaffle-shop) | Free |
 | dbt Best Practices | [docs.getdbt.com/best-practices](https://docs.getdbt.com/best-practices) | Free |
 | dbt Docs | [docs.getdbt.com](https://docs.getdbt.com/) | Free |
 
@@ -120,17 +126,18 @@ models:
   - name: stg_customers
     columns:
       - name: customer_id
-        tests:
+        data_tests:
           - unique
           - not_null
       - name: email
-        tests:
+        data_tests:
           - unique
           - not_null
       - name: status
-        tests:
+        data_tests:
           - accepted_values:
-              values: ['active', 'inactive', 'churned']
+              arguments:            # bắt buộc từ dbt v2, dùng được từ 1.10.5
+                values: ['active', 'inactive', 'churned']
 ```
 
 ### Incremental Models
@@ -140,8 +147,7 @@ models:
 {{
     config(
         materialized='incremental',
-        incremental_strategy='append',
-        unique_key='transaction_id'
+        incremental_strategy='append'
     )
 }}
 
@@ -201,7 +207,7 @@ SELECT {{ cents_to_dollars('amount_cents') }} AS amount
 packages:
   - package: dbt-labs/dbt_utils
     version: [">=1.0.0", "<2.0.0"]
-  - package: calogica/dbt_expectations
+  - package: metaplane/dbt_expectations
     version: [">=0.10.0", "<1.0.0"]
 ```
 
@@ -217,10 +223,10 @@ packages:
 
 | Resource | Link | Type |
 |---|---|---|
-| dbt Advanced Materializations | [courses.getdbt.com](https://courses.getdbt.com/courses/advanced-materializations) | Free |
-| Jinja, Macros, Packages | [courses.getdbt.com](https://courses.getdbt.com/courses/jinja-macros-packages) | Free |
+| dbt Advanced Materializations | [learn.getdbt.com](https://learn.getdbt.com/courses/advanced-materializations) | Free |
+| Jinja, Macros, Packages | [learn.getdbt.com](https://learn.getdbt.com/courses/jinja-macros-packages) | Free |
 | dbt-utils package | [hub.getdbt.com/dbt-labs/dbt_utils](https://hub.getdbt.com/dbt-labs/dbt_utils/latest/) | Free |
-| dbt-expectations | [github.com/calogica/dbt-expectations](https://github.com/calogica/dbt-expectations) | Free |
+| dbt-expectations | [github.com/metaplane/dbt-expectations](https://github.com/metaplane/dbt-expectations) | Free |
 
 ---
 
@@ -252,6 +258,7 @@ dbt run -s model --target dev --defer --favor-state --state uat
 # models/metrics/revenue.yml
 semantic_models:
   - name: orders
+    model: ref('orders')        # bắt buộc
     defaults:
       agg_time_dimension: order_date
     entities:
@@ -262,6 +269,8 @@ semantic_models:
     dimensions:
       - name: order_date
         type: time
+        type_params:
+          time_granularity: day   # bắt buộc với dimension kiểu time
     measures:
       - name: revenue
         agg: sum
@@ -305,7 +314,8 @@ dbt_tasks = DbtTaskGroup(
     project_config=ProjectConfig(dbt_project_path="/dbt/project"),
     profile_config=ProfileConfig(
         profile_name="my_project",
-        target_name="dev"
+        target_name="dev",
+        profiles_yml_filepath="/dbt/project/profiles.yml",
     ),
     operator_args={"vars": '{"business_date": "{{ ds }}"}'}
 )
@@ -342,7 +352,7 @@ models:
 
 | Resource | Link | Type |
 |---|---|---|
-| dbt Certification prep | [getdbt.com/certifications](https://www.getdbt.com/certifications/) | Paid |
+| dbt Certification prep | [getdbt.com/dbt-certification](https://www.getdbt.com/dbt-certification) | Paid |
 | MetricFlow docs | [docs.getdbt.com/docs/build/about-metricflow](https://docs.getdbt.com/docs/build/about-metricflow) | Free |
 | Astronomer Cosmos | [github.com/astronomer/astronomer-cosmos](https://github.com/astronomer/astronomer-cosmos) | Free |
 | Analytics Engineering with SQL and dbt (book) | Rui Machado | Paid |
@@ -354,7 +364,7 @@ models:
 
 | Tool | Description | Comparison with dbt |
 |---|---|---|
-| **SQLMesh** | Open-source, built-in CI, column-level lineage | More opinionated, Python-native, virtual environments |
+| **SQLMesh** | Open-source (Linux Foundation từ 03/2026), built-in CI, column-level lineage | More opinionated, Python-native, virtual environments |
 | **Dataform** | Google Cloud native, SQL + JS | Integrated with BigQuery, less flexible than dbt |
 | **dlt (data load tool)** | Python-first ELT | Focus on loading, not transformation |
 | **Coalesce** | Visual UI for transformations | Low-code, Snowflake-native |
