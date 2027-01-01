@@ -1,6 +1,22 @@
 # 📊 Data Analyst (DA) — Career Roadmap
 
+<p align="center">
+  <img src="../assets/vi/role-da.svg" alt="Data Analyst: thám tử trước bảng manh mối" width="100%">
+</p>
+
+<p align="center">
+  <a href="../techstack/fundamentals/SQL.md"><img src="../assets/logos/postgresql.svg" alt="SQL" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/PYTHON.md"><img src="../assets/logos/python.svg" alt="Python" height="44"></a>&nbsp;
+  <a href="../techstack/bi-tools/POWERBI.md"><img src="../assets/logos/powerbi.svg" alt="Power BI" height="44"></a>&nbsp;
+  <a href="../techstack/bi-tools/TABLEAU.md"><img src="../assets/logos/tableau.svg" alt="Tableau" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/GIT.md"><img src="../assets/logos/git.svg" alt="Git" height="44"></a>
+</p>
+
 > *Mỗi ngày, hàng triệu quyết định kinh doanh được đưa ra. Đằng sau mỗi quyết định đúng đắn, thường có một Data Analyst đã dành hàng giờ lọc qua dữ liệu, đặt đúng câu hỏi, và kể câu chuyện mà số liệu muốn nói. Bạn có bao giờ nhìn một bảng số liệu và tự hỏi "câu chuyện đằng sau đây là gì?" Nếu có, bạn đã mang trong mình tố chất của một Data Analyst. DA không chỉ là người biết SQL hay kéo dashboard — mà là người kể chuyện bằng dữ liệu, người đặt đúng câu hỏi trước khi tìm câu trả lời. Roadmap này sẽ dẫn bạn đi từ những bước chập chững đầu tiên cho đến khi bạn tự tin ngồi cùng bàn với C-level và nói "Dữ liệu cho thấy chúng ta nên..."*
+
+<!-- -->
+
+> 💬 **Góc nhìn cá nhân:** Nội dung ở đây dựa trên kinh nghiệm và góc nhìn của bản thân mình, không đại diện cho tất cả mọi quan điểm. Nếu thấy lệch so với góc nhìn của bạn thì vui lòng bỏ qua nhé, haha 😄
 
 ## 1. Tổng quan vai trò
 
@@ -37,12 +53,13 @@
 | Skill | Intern | Fresher | Junior | Mid | Senior |
 |---|:---:|:---:|:---:|:---:|:---:|
 | Excel/Google Sheets | Basic formulas | VLOOKUP, Pivot | Advanced (Power Query) | VBA/Macros | Template design |
-| SQL | SELECT, WHERE | JOINs, GROUP BY | Subquery, Window fn | CTEs, Optimization | Complex analytics |
+| SQL | SELECT, WHERE | JOINs, GROUP BY | Subquery, CTE, Window fn | Optimization, query plan | Complex analytics |
 | Python/R | - | Pandas cơ bản | EDA, Visualization | Statistical modeling | ML basics, Automation |
 | BI Tools (Power BI/Tableau) | - | Kéo thả cơ bản | Calculated fields | Data modeling, DAX | Architecture, Governance |
 | Statistics | Mô tả (mean, median) | Phân phối, Correlation | Hypothesis testing | Regression, A/B test | Causal inference |
 | Data Storytelling | - | Chart đúng loại | Narrative structure | Executive summary | Strategic recommendation |
 | Git/Version Control | - | - | Basic commit/push | Branching | CI/CD awareness |
+| Dùng AI (Copilot, Claude, ChatGPT…) | Hỏi để hiểu khái niệm | Nhờ giải thích lỗi SQL/Python | Viết nháp bằng AI, tự kiểm lại số | Quy trình review output AI | Quy định dùng AI cho team |
 
 ### Soft Skills
 
@@ -59,6 +76,10 @@
 ## 3. Learning Path chi tiết
 
 > Đây là hành trình mà hầu hết DA đã đi qua. Không ai nhảy từ bước 1 lên bước 10. Hành trình từ zero đến hero không phải là đường thẳng. Có những tuần bạn sẽ thấy mọi thứ "click", và có những tuần bạn muốn đập laptop. Đó là bình thường. Roadmap dưới đây không phải deadline — mà là bản đồ. Bạn đi nhanh hay chậm tùy nhịp, miễn là không dừng lại.
+
+<p align="center">
+  <img src="../assets/vi/journey-da.svg" alt="Bốn chặng học từ Intern tới Senior" width="100%">
+</p>
 
 ### Phase 1: Foundation (Intern → Fresher) — 0-6 tháng
 
@@ -80,7 +101,7 @@
 
 | Tuần | Chủ đề | Output |
 |---|---|---|
-| 1-4 | SQL window functions, CTEs, performance | Optimized query set |
+| 1-4 | SQL window functions, CTEs, performance + Git (commit, push, PR) | Optimized query set on GitHub |
 | 5-8 | Python: Matplotlib, Seaborn, Plotly | Visualization portfolio |
 | 9-12 | Statistics: hypothesis testing, correlation | A/B test analysis |
 | 13-16 | Power BI/Tableau: DAX, calculated fields | Multi-page dashboard |
@@ -116,7 +137,7 @@
 
 ## 4. Resources
 
-> Tin vui là nguồn học miễn phí ngày nay cực kỳ phong phú. Thời đại này không thiếu tài liệu — thiếu người biết chọn đúng tài liệu cho đúng giai đoạn. Đừng nhảy vào đọc "Causal Inference" khi bạn còn chưa viết nổi một CTE. Dưới đây là những resources đã được filter — mỗi cái đều có người thật đã học và confirm giá trị.
+> Tin vui là nguồn học miễn phí ngày nay cực kỳ phong phú. Thời đại này không thiếu tài liệu — thiếu người biết chọn đúng tài liệu cho đúng giai đoạn. Đừng nhảy vào đọc "Causal Inference" khi bạn còn chưa viết nổi một CTE. Dưới đây là những resources đã được filter — chọn vài cái hợp giai đoạn của bạn là đủ, không cần học hết.
 
 ### Courses (Verified ✓)
 
@@ -129,7 +150,7 @@
 | Statistics Fundamentals | Khan Academy | Beginner | [Link](https://www.khanacademy.org/math/statistics-probability) |
 | SQL for Data Analysis | Udacity | Beginner | [Link](https://www.udacity.com/course/sql-for-data-analysis--ud198) |
 | The Complete SQL Bootcamp | Udemy | Beginner | [Link](https://www.udemy.com/course/the-complete-sql-bootcamp/) |
-| Microsoft Power BI Data Analyst (PL-300) | Microsoft Learn | Mid | [Link](https://learn.microsoft.com/en-us/certifications/power-bi-data-analyst-associate/) |
+| Microsoft Power BI Data Analyst (PL-300) | Microsoft Learn | Mid | [Link](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/) |
 
 ### Books
 
@@ -148,7 +169,7 @@
 |---|---|---|
 | Google Data Analytics Certificate | Google/Coursera | Entry-level, widely recognized |
 | Microsoft PL-300 (Power BI) | Microsoft | Industry standard cho BI |
-| Tableau Desktop Specialist | Tableau/Salesforce | Visualization |
+| Tableau Desktop Foundations (tên cũ: Desktop Specialist) | Salesforce | Visualization |
 | IBM Data Analyst | IBM/Coursera | Comprehensive |
 | AWS Certified Cloud Practitioner | AWS | Cloud fundamentals |
 
@@ -161,7 +182,7 @@
 | LeetCode Database | [leetcode.com/problemset/database](https://leetcode.com/problemset/database/) |
 | r/dataanalysis | [reddit.com/r/dataanalysis](https://www.reddit.com/r/dataanalysis/) |
 | DataTalks.Club | [datatalks.club](https://datatalks.club/) |
-| Mode SQL Tutorial | [mode.com/sql-tutorial](https://mode.com/sql-tutorial/) |
+| Mode SQL Tutorial | [thoughtspot.com/sql-tutorial](https://www.thoughtspot.com/sql-tutorial) |
 
 ---
 
@@ -234,7 +255,11 @@
 
 ## 7. Salary Benchmark (VN Market 2025-2026)
 
-> Tiền không phải tất cả, nhưng biết được thị trường giúp bạn negotiate tự tin hơn. Những con số dưới đây dựa trên market data thực tế — không phải để bạn so sánh với người khác, mà để bạn đàm phán đúng giá trị khi ngồi bàn HR.
+> Tiền không phải tất cả, nhưng biết được thị trường giúp bạn negotiate tự tin hơn. Những con số dưới đây là khoảng ước tính, kèm bảng đối chiếu với các nguồn công khai — không phải để bạn so sánh với người khác, mà để bạn đàm phán đúng giá trị khi ngồi bàn HR.
+
+<p align="center">
+  <img src="../assets/vi/salary-da.svg" alt="Biểu đồ khoảng lương theo level" width="100%">
+</p>
 
 | Level | YoE | Salary Range (VND/tháng) | Note |
 |---|---|---|---|
@@ -242,10 +267,21 @@
 | Fresher | 0-1 | 8-15 triệu | Entry-level |
 | Junior | 1-2 | 12-22 triệu | Có portfolio |
 | Mid | 2-4 | 20-40 triệu | Tự chủ delivery |
-| Senior | 4-7+ | 35-70 triệu | Lead initiatives |
+| Senior | 4-7+ | 28-55 triệu | Lead initiatives |
 | Lead/Principal | 7+ | 50-100+ triệu | Strategy + team |
 
 > *Salary phụ thuộc nhiều vào industry (fintech/banking > retail), company size, và khu vực (HCM > HN > others). Nhưng nhớ: salary chỉ là một phần — learning opportunity, team culture, và growth potential đôi khi đáng giá hơn 5 triệu/tháng.*
+
+### Đối chiếu với thị trường (kiểm tra 01/2027)
+
+| Nguồn | Nhóm so sánh | Mức công bố (triệu VND/tháng) |
+|---|---|---|
+| TopCV 2025–2026, dẫn qua [TechData](https://techdata.ai/muc-luong-data-analyst-2026-va-du-bao-2027-ai-dang-thay-doi-gia-tri-cua-nghe-phan-tich-du-lieu/) | Data Analyst: dưới 1 năm / 1–3 năm / 3–5 năm / từ 5 năm | 9,7–14,4 / 12,6–23,4 / 15,8–28,1 / 21–36,5 |
+| [CareerLink 2026](https://www.careerlink.vn/cam-nang-luong/muc-luong-data-analyst/) | Fresher / 1–3 năm / Senior / Lead | 10–15 / 15–25 / 25–40 / 40–60 |
+| [Talent Hunter](https://talenthunter.asia/blog/salary-insights/luong-data-analyst-va-data-scientist-tai-viet-nam) | Junior 1–2 năm / Mid 2–4 năm | 15–25 / 25–40 |
+| ITviec 2025–2026, dẫn qua [TechData](https://techdata.ai/muc-luong-data-analyst-2026-va-du-bao-2027-ai-dang-thay-doi-gia-tri-cua-nghe-phan-tich-du-lieu/) | Trung vị nhóm gộp DA, Data Scientist, BI: 1–2 năm / 5–8 năm | 23,8 / 42,5 |
+
+> **Cách đọc:** Fresher và Junior khớp thị trường. Mid khớp, nhưng TopCV nằm ở nửa dưới. Senior đã được hạ từ 35–70 xuống 28–55 triệu (01/2027), vì hai nguồn phổ thông dừng ở khoảng 36–40 triệu. Phần trên 40 triệu chỉ nên kỳ vọng ở công ty công nghệ, fintech hoặc công ty nước ngoài. Lead/Principal giữ nguyên, nhưng CareerLink chỉ ghi 40–60 triệu cho Lead.
 
 ---
 
@@ -265,7 +301,7 @@ DA Senior ─┬─→ Analytics Manager → Head of Analytics
 
 ## 9. Day-in-the-Life Stories
 
-> Đọc JD thì ai cũng viết hay — nhưng thực tế ngày đi làm trông như thế nào? Dưới đây là 3 câu chuyện thật từ 3 level khác nhau. Để bạn hình dung không chỉ "học gì" mà còn "sống như thế nào" khi ở mỗi giai đoạn.
+> Đọc JD thì ai cũng viết hay — nhưng thực tế ngày đi làm trông như thế nào? Dưới đây là 3 ngày làm việc minh họa ở 3 level khác nhau. Để bạn hình dung không chỉ "học gì" mà còn "sống như thế nào" khi ở mỗi giai đoạn.
 
 ### Intern DA — Banking sector
 
@@ -323,13 +359,13 @@ DA Senior ─┬─→ Analytics Manager → Head of Analytics
 
 ## 10. Vietnam Job Market Analysis
 
-> Thị trường VN đang ở "golden era" cho data. Demand tăng, salary tăng, nhưng kỳ vọng cũng tăng. Hiểu thị trường giúp bạn biết cần học gì để "khớp" với những gì doanh nghiệp đang tìm — thay vì học mò rồi thất vọng khi đi phỏng vấn.
+> Thị trường đang phân hóa: nhu cầu data vẫn tăng, nhưng cửa vào cho người mới hẹp hơn vài năm trước và kỳ vọng cao hơn hẳn. Hiểu thị trường giúp bạn biết cần học gì để "khớp" với những gì doanh nghiệp đang tìm — thay vì học mò rồi thất vọng khi đi phỏng vấn.
 
-### Market Overview (2025-2026)
+### Market Overview (đầu 2027)
 
-- **Demand Data/AI/ML tại VN tăng 64%** so với cùng kỳ năm trước ([ITViec Q2/2025](https://itviec.com/blog/vietnam-it-job-market-q2-2025-python-ai-see-strong-growth/))
-- Python-related jobs tăng 70% YoY
-- DA là entry point phổ biến nhất vào data career
+- **Nhu cầu vẫn tăng:** tin tuyển Data/AI/ML tăng 42,1% và Python tăng 36,1% so với cùng kỳ ([ITviec Q3/2025](https://itviec.com/blog/vietnam-it-job-market-q3-2025-shifting-skill-requirements/)). Quý 2/2025 là 64%
+- **Cửa vào hẹp lại:** Khảo sát đăng ngày 24/12/2026: **57,9%** công ty IT định giảm tuyển người 0–2 năm kinh nghiệm, 17,6% giữ nguyên số lượng nhưng bắt buộc biết dùng AI, chỉ 5,4% tuyển thêm ([VietnamNet](https://vietnamnet.vn/en/ai-pushes-nearly-60-of-vietnam-s-it-firms-to-cut-entry-level-hiring-2588045.html)). Đây là số của ngành IT nói chung, không riêng data.
+- **Nghĩa là gì với bạn:** DA vẫn là lối vào data quen thuộc, nhưng "biết SQL và làm được dashboard" không còn đủ. Hồ sơ fresher nên có 1–2 project tự định nghĩa bài toán, và cho thấy bạn kiểm chứng kết quả AI viết như thế nào
 
 ### Top Companies tuyển DA tại VN
 
@@ -337,9 +373,9 @@ DA Senior ─┬─→ Analytics Manager → Head of Analytics
 |---|---|---|
 | Banking/Finance | VPBank, Techcombank, MBBank, TPBank, VIB, MSB | Salary cao, stable, SQL-heavy |
 | Fintech | MoMo, ZaloPay, VNPay, Timo | Fast-paced, product analytics |
-| E-commerce | Shopee, Lazada, Tiki, Sendo | Large data, A/B testing |
-| Tech/Product | VNG, FPT, Grab, Gojek | Modern stack, Python-heavy |
-| Consulting | BCG Gamma, McKinsey Analytics | Prestige, broad exposure |
+| E-commerce | Shopee, Lazada, Tiki | Large data, A/B testing |
+| Tech/Product | VNG, FPT, Grab | Modern stack, Python-heavy |
+| Consulting | BCG X, McKinsey (QuantumBlack) | Prestige, broad exposure |
 | Foreign MNCs | Unilever, Nestlé, P&G | Structured, global standards |
 
 ### Kênh tìm việc
@@ -378,12 +414,13 @@ Quyền lợi:
 - Training budget hàng năm
 ```
 
-### Hiring Trends 2025-2026
+### Hiring Trends 2026-2027
 
 | Trend | Impact cho DA |
 |---|---|
-| AI/GenAI adoption 73% companies | DA cần biết prompt engineering, AI tools |
-| Python demand +70% | Python không còn "nice to have" mà là "must" |
+| AI viết được query và chart cơ bản | Giá trị dồn về đặt đúng câu hỏi, kiểm chứng số liệu, hiểu business |
+| Nhu cầu Python tăng 36,1% (Q3/2025) | Python nên có từ level Junior |
+| Dữ liệu cá nhân có luật riêng từ 01/2026 | Biết phân loại, che (mask) dữ liệu khách hàng trước khi phân tích hoặc đưa vào AI. |
 | Data quality focus | DA expected contribute vào DQ monitoring |
 | Self-service analytics | DA shift từ "report maker" → "enabler" |
 | Headcount tightening | Cần multi-skill (SQL + Python + BI + Stats) |
@@ -396,7 +433,7 @@ Quyền lợi:
 
 ### Template A: Part-time (2h/ngày, đang đi làm)
 
-**Tuần 24 tuần (6 tháng) — Foundation phase**
+**24 tuần (6 tháng) — Foundation phase**
 
 | Ngày | Thời gian | Hoạt động | Duration |
 |---|---|---|---|
