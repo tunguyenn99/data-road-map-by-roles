@@ -99,13 +99,13 @@ Imagine the data team as a restaurant: the DA is the one tasting and reviewing t
   <img src="./assets/en/salary-mid.svg" alt="Mid-level salary range for each role" width="100%">
 </p>
 
-| Role | Range | Demand trend |
-|---|---|---|
-| DA | 20-40M | Stable, high supply |
-| BI | 22-45M | Stable, moderate supply |
-| BI Engineer | 25-50M | Growing |
-| DG | 22-45M | Growing (regulation-driven), favors experienced people |
-| AE | 28-55M | Few candidates have the full skill set |
+| Role | Range | Median ceiling in 2026 job ads | Demand trend |
+|---|---|---|---|
+| DA | 20-40M | 30M (DA + BI combined) | Stable, high supply |
+| BI | 22-45M | 30M (DA + BI combined) | Stable, moderate supply |
+| BI Engineer | 25-50M | 40M (DE + AE + BI Engineer combined) | Growing |
+| DG | 22-45M | Not calculated | Growing (regulation-driven), favors experienced people |
+| AE | 28-55M | 40M (DE + AE + BI Engineer combined) | Few candidates have the full skill set |
 
 ---
 
@@ -211,7 +211,7 @@ Each tool has its own beginner-to-advanced guide (in Vietnamese): [techstack/REA
 
 | Date | What's new |
 |---|---|
-| **Jan 1, 2027** | 📈 Added a [2026 market report](./research/README.en.md) based on 7,140 job ads, with 13 charts in Vietnamese and English, plus the dataset with emails and phone numbers masked<br>💰 Lowered Senior pay to match job ads: BI 40–75 → 30–65, BI Engineer 45–85 → 35–80, AE 45–90 → 35–80 million<br>🎯 Corrected the BI Engineer roadmap: ads ask for SQL, data modeling and Power BI first, and only 7% mention dbt<br>🔄 Updated knowledge: Airflow 3, dbt v2, Data Studio (formerly Looker Studio), Power BI dropping Q&A, renamed and retired certifications<br>💰 Added a salary cross-check against public sources to each roadmap<br>📉 Rewrote the 2026–2027 market sections: entry-level hiring is harder, and verifying AI output is now a core skill<br>🔗 Replaced broken links and fixed places where the content contradicted itself<br>💬 Stated in the READMEs and every roadmap that the content is a personal view<br>🎨 Added 22 illustrations, each in Vietnamese and English: role banners, learning journeys, salary charts, tech stack map<br>🧩 Added 28 tool logos to [assets/logos](./assets/logos/README.md) and placed them in the READMEs, roadmaps and guides<br>🌐 Split the README into [Vietnamese](./README.md) (main) and English<br>🛠️ Added a Tech stack section linking to the [tool guides](./techstack/README.md) |
+| **Jan 1, 2027** | 📈 Added a [2026 market report](./research/README.en.md) based on 7,140 job ads, with 13 charts in Vietnamese and English, plus the dataset with emails and phone numbers masked<br>🛠️ Added how often job ads mention each tool to [techstack](./techstack/README.md) and its 27 guides, and fixed blank links in the index<br>💰 Lowered Senior pay to match job ads: BI 40–75 → 30–65, BI Engineer 45–85 → 35–80, AE 45–90 → 35–80 million<br>🎯 Corrected the BI Engineer roadmap: ads ask for SQL, data modeling and Power BI first, and only 7% mention dbt<br>🔄 Updated knowledge: Airflow 3, dbt v2, Data Studio (formerly Looker Studio), Power BI dropping Q&A, renamed and retired certifications<br>💰 Added a salary cross-check against public sources to each roadmap<br>📉 Rewrote the 2026–2027 market sections: entry-level hiring is harder, and verifying AI output is now a core skill<br>🔗 Replaced broken links and fixed places where the content contradicted itself<br>💬 Stated in the READMEs and every roadmap that the content is a personal view<br>🎨 Added 22 illustrations, each in Vietnamese and English: role banners, learning journeys, salary charts, tech stack map<br>🧩 Added 28 tool logos to [assets/logos](./assets/logos/README.md) and placed them in the READMEs, roadmaps and guides<br>🌐 Split the README into [Vietnamese](./README.md) (main) and English<br>🛠️ Added a Tech stack section linking to the [tool guides](./techstack/README.md) |
 | **Jul 5, 2026** | 🇬🇧 Added English versions of 5 roadmaps (contributed by Mark Pham)<br>📁 Moved roadmaps into `roadmap_viet/` and `roadmap_eng/`, each with its own index |
 | **Jun 29, 2026** | 📚 Added the BI and Analytics Engineer roadmaps; rewrote DA, BI Engineer and DA → AE<br>🛠️ Added 27 tool guides in `techstack/` |
 | **Jun 25, 2026** | 🚀 Launched with 3 roadmaps: DA, BI Engineer, DA → AE |
