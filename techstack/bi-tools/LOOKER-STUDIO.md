@@ -8,6 +8,8 @@
 
 **Data Studio** (tên cũ: Looker Studio, 2022–04/2026) là công cụ BI/visualization miễn phí của Google. Cho phép kết nối nhiều data sources, tạo interactive reports và dashboards chia sẻ dễ dàng.
 
+> 📊 **Tin tuyển dụng 2026:** Data Studio hoặc Looker Studio có ở 16% tin Data Analyst và 6% tin BI. Hợp để làm portfolio vì miễn phí. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Use cases:**
 
 - Business dashboards & reporting

@@ -8,6 +8,8 @@
 
 **Kestra** là một event-driven orchestrator sử dụng declarative YAML workflows. Khác với Dagster/Airflow (Python-centric), Kestra cho phép orchestrate bất kỳ ngôn ngữ nào (Python, SQL, Shell, R, Node.js) qua YAML config — không cần viết code để định nghĩa pipeline.
 
+> 📊 **Tin tuyển dụng 2026:** không tin nào trong 6.632 tin nhắc Kestra. Học vì bạn thích hoặc công ty đang dùng. Để xin việc, hãy ưu tiên Airflow. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Use cases:**
 
 - Event-driven data pipelines

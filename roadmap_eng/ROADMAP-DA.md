@@ -270,7 +270,7 @@
 | Senior | 4-7+ | 28-55 million | Leads initiatives |
 | Lead/Principal | 7+ | 50-100+ million | Strategy + team |
 
-> *Salary depends heavily on industry (fintech/banking > retail), company size, and region (HCMC > Hanoi > others). But remember: salary is only one part — learning opportunity, team culture, and growth potential are sometimes worth more than 5 million/month.*
+> *Salary depends heavily on industry (fintech/banking > retail), company size, and region. The 2026 job ads show no clear gap between HCMC and Hanoi. But remember: salary is only one part — learning opportunity, team culture, and growth potential are sometimes worth more than 5 million/month.*
 
 ### Market cross-check (checked Jan 2027)
 

@@ -8,6 +8,8 @@
 
 Docker là containerization platform. Đóng gói ứng dụng + dependencies vào container chạy consistent trên mọi môi trường. Trong data: chạy Airflow, dbt, OpenMetadata locally.
 
+> 📊 **Tin tuyển dụng 2026:** Docker có ở 17% tin Data Engineer và 6% tin AE, gần như không có ở tin Data Analyst và BI. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Dùng cho:** AE, BI Eng, DE  
 **Use cases:** Local development, CI/CD, deployment
 

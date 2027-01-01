@@ -8,6 +8,8 @@
 
 **Google Analytics 4** là web/app analytics platform của Google, thay thế Universal Analytics. GA4 dùng event-based model (mọi interaction = event), hỗ trợ cross-platform tracking (web + app), và tích hợp mạnh với BigQuery.
 
+> 📊 **Tin tuyển dụng 2026:** GA4 có ở 4% tin Data Analyst. Công cụ này hữu ích nhất nếu bạn nhắm tới marketing, e-commerce hoặc product. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Use cases:**
 
 - Website/app traffic analysis

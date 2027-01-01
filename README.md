@@ -99,13 +99,13 @@ Hãy tưởng tượng data team như một nhà hàng: DA là người nếm th
   <img src="./assets/vi/salary-mid.svg" alt="Khoảng lương level Mid của từng vai trò" width="100%">
 </p>
 
-| Role | Range | Demand trend |
-|---|---|---|
-| DA | 20-40tr | Stable, high supply |
-| BI | 22-45tr | Stable, moderate supply |
-| BI Engineer | 25-50tr | Growing |
-| DG | 22-45tr | Growing (regulation-driven), ưu tiên người có kinh nghiệm |
-| AE | 28-55tr | Ít ứng viên đủ kỹ năng |
+| Role | Range | Trần trung vị trong tin tuyển 2026 | Demand trend |
+|---|---|---|---|
+| DA | 20-40tr | 30tr (gộp DA + BI) | Stable, high supply |
+| BI | 22-45tr | 30tr (gộp DA + BI) | Stable, moderate supply |
+| BI Engineer | 25-50tr | 40tr (gộp DE + AE + BI Engineer) | Growing |
+| DG | 22-45tr | Chưa tính | Growing (regulation-driven), ưu tiên người có kinh nghiệm |
+| AE | 28-55tr | 40tr (gộp DE + AE + BI Engineer) | Ít ứng viên đủ kỹ năng |
 
 ---
 
@@ -211,7 +211,7 @@ Mỗi công cụ có một guide riêng từ cơ bản tới nâng cao: [techsta
 
 | Ngày | Có gì mới |
 |---|---|
-| **01/01/2027** | 📈 Thêm [báo cáo thị trường 2026](./research/README.md) từ 7.140 tin tuyển dụng, 13 biểu đồ có bản Việt và bản Anh, kèm file dữ liệu đã che email và số điện thoại<br>💰 Hạ lương Senior theo tin tuyển dụng: BI 40–75 → 30–65, BI Engineer 45–85 → 35–80, AE 45–90 → 35–80 triệu<br>🎯 Sửa roadmap BI Engineer: tin tuyển đòi SQL, data modeling và Power BI trước, dbt chỉ có ở 7% tin<br>🔄 Cập nhật kiến thức: Airflow 3, dbt v2, Data Studio (tên cũ Looker Studio), Power BI bỏ Q&A, các chứng chỉ đã đổi hoặc ngừng<br>💰 Thêm bảng đối chiếu lương với nguồn công khai ở từng roadmap<br>📉 Viết lại phần thị trường 2026–2027: tuyển người mới khó hơn, kiểm chứng kết quả AI thành kỹ năng cốt lõi<br>🔗 Thay các link hỏng và sửa những chỗ nội dung tự mâu thuẫn<br>💬 Ghi rõ nội dung là góc nhìn cá nhân ở README và từng roadmap<br>🎨 Thêm 22 hình minh họa, mỗi hình có bản Việt và bản Anh: banner từng vai trò, hành trình học, biểu đồ lương, bản đồ tech stack<br>🧩 Thêm 28 logo công cụ vào [assets/logos](./assets/logos/README.md) và chèn vào README, roadmap, guide<br>🌐 Tách README thành bản tiếng Việt (chính) và [bản tiếng Anh](./README.en.md)<br>🛠️ Thêm mục Tech stack, dẫn tới [các guide công cụ](./techstack/README.md) |
+| **01/01/2027** | 📈 Thêm [báo cáo thị trường 2026](./research/README.md) từ 7.140 tin tuyển dụng, 13 biểu đồ có bản Việt và bản Anh, kèm file dữ liệu đã che email và số điện thoại<br>🛠️ Thêm độ phổ biến của từng công cụ trong tin tuyển dụng vào [techstack](./techstack/README.md) và 27 guide, sửa link trống trong mục lục<br>💰 Hạ lương Senior theo tin tuyển dụng: BI 40–75 → 30–65, BI Engineer 45–85 → 35–80, AE 45–90 → 35–80 triệu<br>🎯 Sửa roadmap BI Engineer: tin tuyển đòi SQL, data modeling và Power BI trước, dbt chỉ có ở 7% tin<br>🔄 Cập nhật kiến thức: Airflow 3, dbt v2, Data Studio (tên cũ Looker Studio), Power BI bỏ Q&A, các chứng chỉ đã đổi hoặc ngừng<br>💰 Thêm bảng đối chiếu lương với nguồn công khai ở từng roadmap<br>📉 Viết lại phần thị trường 2026–2027: tuyển người mới khó hơn, kiểm chứng kết quả AI thành kỹ năng cốt lõi<br>🔗 Thay các link hỏng và sửa những chỗ nội dung tự mâu thuẫn<br>💬 Ghi rõ nội dung là góc nhìn cá nhân ở README và từng roadmap<br>🎨 Thêm 22 hình minh họa, mỗi hình có bản Việt và bản Anh: banner từng vai trò, hành trình học, biểu đồ lương, bản đồ tech stack<br>🧩 Thêm 28 logo công cụ vào [assets/logos](./assets/logos/README.md) và chèn vào README, roadmap, guide<br>🌐 Tách README thành bản tiếng Việt (chính) và [bản tiếng Anh](./README.en.md)<br>🛠️ Thêm mục Tech stack, dẫn tới [các guide công cụ](./techstack/README.md) |
 | **05/07/2026** | 🇬🇧 Thêm bản tiếng Anh cho 5 roadmap (đóng góp của Mark Pham)<br>📁 Tách roadmap vào `roadmap_viet/` và `roadmap_eng/`, mỗi thư mục có mục lục riêng |
 | **29/06/2026** | 📚 Thêm roadmap BI và Analytics Engineer, viết lại DA, BI Engineer và DA → AE<br>🛠️ Thêm 27 guide công cụ trong `techstack/` |
 | **25/06/2026** | 🚀 Ra mắt với 3 roadmap: DA, BI Engineer, DA → AE |

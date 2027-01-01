@@ -270,7 +270,7 @@
 | Senior | 4-7+ | 28-55 triệu | Lead initiatives |
 | Lead/Principal | 7+ | 50-100+ triệu | Strategy + team |
 
-> *Salary phụ thuộc nhiều vào industry (fintech/banking > retail), company size, và khu vực (HCM > HN > others). Nhưng nhớ: salary chỉ là một phần — learning opportunity, team culture, và growth potential đôi khi đáng giá hơn 5 triệu/tháng.*
+> *Salary phụ thuộc nhiều vào industry (fintech/banking > retail), company size, và khu vực. Trong tin tuyển dụng 2026 chưa thấy chênh lệch rõ giữa HCM và HN. Nhưng nhớ: salary chỉ là một phần — learning opportunity, team culture, và growth potential đôi khi đáng giá hơn 5 triệu/tháng.*
 
 ### Đối chiếu với thị trường (kiểm tra 01/2027)
 

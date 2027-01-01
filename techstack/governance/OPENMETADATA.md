@@ -8,6 +8,8 @@
 
 OpenMetadata là open-source data catalog & governance platform. Manage metadata, lineage, data quality, ownership, classification, và collaboration across data assets.
 
+> 📊 **Tin tuyển dụng 2026:** OpenMetadata có ở 30 trên 6.632 tin. Kinh nghiệm về data catalog và lineage nói chung quan trọng hơn tên công cụ. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Dùng cho:** DG (primary), AE (lineage, docs)
 
 ---

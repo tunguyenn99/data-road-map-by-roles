@@ -8,6 +8,8 @@
 
 **Metabase** là open-source BI tool nổi tiếng với minimal setup và UX thân thiện. Cho phép business users tự tạo reports mà không cần SQL, đồng thời power users vẫn có SQL editor mạnh mẽ.
 
+> 📊 **Tin tuyển dụng 2026:** Metabase có ở 7% tin Data Analyst và 4% tin BI. Nên học sau Power BI hoặc Tableau. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Use cases:**
 
 - Self-service analytics cho non-technical users

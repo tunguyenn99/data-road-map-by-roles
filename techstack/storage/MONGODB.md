@@ -8,6 +8,8 @@
 
 **MongoDB** là NoSQL document database phổ biến nhất thế giới. Thay vì rows & columns (RDBMS), MongoDB lưu data dạng flexible JSON-like documents (BSON). Phù hợp cho applications cần schema flexibility, horizontal scaling, và rapid development.
 
+> 📊 **Tin tuyển dụng 2026:** MongoDB có ở 6% tin Data Engineer, và hầu như không có ở tin Data Analyst hay BI. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Use cases:**
 
 - Web/Mobile application backends

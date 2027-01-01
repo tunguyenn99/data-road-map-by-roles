@@ -8,6 +8,8 @@
 
 Microsoft Power BI là BI platform phổ biến nhất tại VN (đặc biệt banking/enterprise). Bao gồm: Power BI Desktop (build), Power BI Service (share), Power BI Mobile (consume).
 
+> 📊 **Tin tuyển dụng 2026:** Power BI có ở 71% tin BI, 63% tin Data Analyst và 53% tin AE, cao nhất trong các BI tool. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Dùng cho:** DA, BI Analyst/Developer  
 **Certification:** Microsoft PL-300 ([study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300))
 

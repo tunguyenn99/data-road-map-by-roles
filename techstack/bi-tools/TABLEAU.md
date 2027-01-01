@@ -8,6 +8,8 @@
 
 Tableau là BI/visualization platform mạnh, nổi tiếng về khả năng tạo visualizations đẹp và tương tác cao. Phổ biến ở MNCs, e-commerce, tech companies tại VN.
 
+> 📊 **Tin tuyển dụng 2026:** Tableau có ở 41% tin Data Analyst và 28% tin BI, đứng sau Power BI (63% và 71%). ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Dùng cho:** DA, BI Analyst/Developer  
 **Certifications:** Tableau Desktop Specialist, Tableau Certified Data Analyst
 

@@ -8,6 +8,8 @@
 
 **Mage** là một modern data pipeline tool với giao diện notebook-like, cho phép bạn build, run, và monitor data pipelines trực quan. Mage kết hợp ưu điểm của notebook (interactive development) với production-grade orchestration.
 
+> 📊 **Tin tuyển dụng 2026:** chỉ 1 trên 6.632 tin nhắc Mage. Học vì bạn thích hoặc công ty đang dùng. Để xin việc, hãy ưu tiên Airflow. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Use cases:**
 
 - ETL/ELT pipelines với visual UI

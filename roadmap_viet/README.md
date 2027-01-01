@@ -99,13 +99,13 @@ Hãy tưởng tượng data team như một nhà hàng: DA là người nếm th
   <img src="../assets/vi/salary-mid.svg" alt="Khoảng lương level Mid của từng vai trò" width="100%">
 </p>
 
-| Role | Range | Demand trend |
-|---|---|---|
-| DA | 20-40tr | Stable, high supply |
-| BI | 22-45tr | Stable, moderate supply |
-| BI Engineer | 25-50tr | Growing |
-| DG | 22-45tr | Growing (regulation-driven), ưu tiên người có kinh nghiệm |
-| AE | 28-55tr | Ít ứng viên đủ kỹ năng |
+| Role | Range | Trần trung vị trong tin tuyển 2026 | Demand trend |
+|---|---|---|---|
+| DA | 20-40tr | 30tr (gộp DA + BI) | Stable, high supply |
+| BI | 22-45tr | 30tr (gộp DA + BI) | Stable, moderate supply |
+| BI Engineer | 25-50tr | 40tr (gộp DE + AE + BI Engineer) | Growing |
+| DG | 22-45tr | Chưa tính | Growing (regulation-driven), ưu tiên người có kinh nghiệm |
+| AE | 28-55tr | 40tr (gộp DE + AE + BI Engineer) | Ít ứng viên đủ kỹ năng |
 
 ---
 
