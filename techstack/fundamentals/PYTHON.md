@@ -8,6 +8,8 @@
 
 Python là ngôn ngữ lập trình phổ biến nhất trong data. Dùng cho: data manipulation, automation, ETL scripting, statistical analysis, machine learning.
 
+> 📊 **Tin tuyển dụng 2026:** Python có ở 77% tin Data Engineer, 74% tin AE, 58% tin Data Analyst và 52% tin BI. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Dùng cho:** DA (Pandas, viz), AE (scripting, dbt packages), BI Eng (ETL, APIs), DG (automation)
 
 ---

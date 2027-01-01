@@ -8,6 +8,8 @@
 
 **Web Scraping** là kỹ thuật extract data từ websites tự động. Kết hợp **BeautifulSoup4** (parse HTML tĩnh) và **Selenium** (browser automation cho dynamic pages) để scrape mọi loại website.
 
+> 📊 **Tin tuyển dụng 2026:** web scraping chỉ có ở 57 trên 6.632 tin. Kỹ năng này hợp để tự tạo dữ liệu cho portfolio hơn là để đáp ứng JD. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Use cases:**
 
 - Price monitoring & comparison

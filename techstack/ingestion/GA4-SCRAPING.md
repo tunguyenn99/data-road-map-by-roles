@@ -7,6 +7,8 @@
 
 ## Tổng quan
 
+> 📊 **Tin tuyển dụng 2026:** GA4 có ở 82 và web scraping có ở 57 trên 6.632 tin. Cả hai hợp để làm portfolio hoặc đi hướng marketing, product. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 Guide này gồm 2 phần:
 
 1. **Google Analytics 4 (GA4):** Web/app analytics platform — track user behavior, conversions, engagement

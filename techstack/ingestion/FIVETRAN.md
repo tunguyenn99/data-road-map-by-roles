@@ -8,6 +8,8 @@
 
 **Fivetran** là managed ELT platform (SaaS), chuyên replicate data từ sources → warehouse với zero maintenance. Connectors được Fivetran build và maintain — bạn chỉ cần configure và data flows tự động.
 
+> 📊 **Tin tuyển dụng 2026:** Fivetran chỉ có ở 29 trên 6.632 tin, chủ yếu là Data Engineer. Biết khái niệm là đủ, trừ khi công ty bạn nhắm tới đang dùng. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Use cases:**
 
 - SaaS data integration (Salesforce, HubSpot, Stripe → warehouse)

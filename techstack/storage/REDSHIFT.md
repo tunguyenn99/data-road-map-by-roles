@@ -8,6 +8,8 @@
 
 Amazon Redshift là cloud data warehouse (columnar, MPP). Optimized cho analytics queries trên large datasets (TB-PB scale).
 
+> 📊 **Tin tuyển dụng 2026:** Redshift có ở 17% tin AE và 13% tin Data Engineer, sau BigQuery và Snowflake ở cả hai nhóm. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Dùng cho:** AE, BI Eng, DG (RBAC), DA (query)
 
 ---

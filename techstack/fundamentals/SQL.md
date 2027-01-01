@@ -8,6 +8,8 @@
 
 SQL (Structured Query Language) là ngôn ngữ nền tảng cho mọi data role. Dùng để query, manipulate, và quản lý dữ liệu trong relational databases.
 
+> 📊 **Tin tuyển dụng 2026:** SQL có ở 76% tin Data Analyst, 84% tin BI, 91% tin AE và 80% tin Data Engineer. Đây là kỹ năng nên học đầu tiên. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Dùng cho:** DA, BI, AE, BI Eng, DG, DE — tất cả roles
 
 ---

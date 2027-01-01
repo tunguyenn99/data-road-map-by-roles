@@ -205,6 +205,18 @@ SKILLS = {
 }
 SKILLS = {k: re.compile(p) for k, p in SKILLS.items()}
 
+# từng công cụ có guide trong techstack/. Thư viện dlt không đếm được: "DLT" trong JD hầu hết là Delta Live Tables
+TOOLS = {
+    "SQL": SKILLS["SQL"].pattern, "Python": SKILLS["Python"].pattern, "Git": SKILLS["Git"].pattern, "Airbyte": r"airbyte",
+    "Fivetran": r"fivetran", "Web scraping": r"scrap(e|ing)|crawl|selenium|beautiful ?soup", "GA4": r"google analytics|\bga4?\b",
+    "dbt": r"\bdbt\b", "Airflow": r"airflow", "Dagster": r"dagster", "Kestra": r"kestra", "Mage": r"\bmage\b",
+    "BigQuery": r"big ?query", "Redshift": r"redshift", "Snowflake": r"snowflake", "MongoDB": r"mongo", "Power BI": r"power ?bi\b",
+    "Tableau": r"\btableau\b", "Metabase": r"metabase", "Superset": r"superset", "Data Studio": r"(looker|data) studio",
+    "OpenMetadata": r"open ?metadata", "Data quality": r"data quality|chat luong du lieu",
+    "Great Expectations/Soda": r"great expectations|\bsoda\b", "Docker": r"docker", "Terraform": r"terraform",
+}
+TOOLS = {k: re.compile(p) for k, p in TOOLS.items()}
+
 
 # ---------------------------------------------------------------- chạy
 def load():
@@ -285,6 +297,13 @@ def main():
     sk.index = [i[2:] for i in sk.index]
     sk = sk[[r for r in ORDER if r != "other"]].rename_axis("skill").reset_index()
     save(sk, "skills")
+
+    texts = has.t + " " + has.d
+    rows = []
+    for k, p in TOOLS.items():
+        hit = texts.map(lambda x: bool(p.search(x)))
+        rows.append([k, int(hit.sum()), *[round(float(hit[has.role == r].mean() * 100), 1) for r in ["DA", "BI", "BIE", "AE", "DE"]]])
+    save(pd.DataFrame(rows, columns=["tool", "ads", "DA", "BI", "BIE", "AE", "DE"]), "tools")
 
     lv = pd.crosstab(data.role, data.level.fillna("unknown")).reindex(columns=[*LV, "unknown"], fill_value=0)
     lv = lv.reindex([r for r in ORDER if r != "other"]).reset_index()

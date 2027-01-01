@@ -8,6 +8,8 @@
 
 **Dagster** là một modern data orchestrator theo hướng **asset-oriented** — thay vì nghĩ về "tasks chạy theo thứ tự" (như Airflow), bạn nghĩ về "data assets cần được tạo ra". Dagster giúp bạn định nghĩa, test, và monitor toàn bộ data pipeline một cách declarative.
 
+> 📊 **Tin tuyển dụng 2026:** Dagster có ở 5% tin Data Engineer, so với 43% của Airflow. Nên học sau khi đã biết Airflow. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Use cases:**
 
 - Orchestrate ETL/ELT pipelines

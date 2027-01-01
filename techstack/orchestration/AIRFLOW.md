@@ -8,6 +8,8 @@
 
 Apache Airflow là orchestration platform. Schedule, monitor, và quản lý data pipelines (DAGs). Airflow không xử lý data trực tiếp mà trigger và giám sát các tasks.
 
+> 📊 **Tin tuyển dụng 2026:** Airflow có ở 43% tin Data Engineer và 22% tin AE, vượt xa mọi orchestrator khác có guide ở đây. Nếu chỉ học một, hãy chọn Airflow. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Dùng cho:** AE, BI Eng, DE
 
 > **Cập nhật 01/2027:** Airflow 2 đã hết hỗ trợ từ 22/04/2026 ([lịch phiên bản](https://airflow.apache.org/docs/apache-airflow/stable/installation/supported-versions.html)). Code trong guide này viết cho **Airflow 3**. Nếu công ty bạn vẫn chạy Airflow 2, xem [hướng dẫn nâng cấp](https://airflow.apache.org/docs/apache-airflow/stable/installation/upgrading_to_airflow3.html).

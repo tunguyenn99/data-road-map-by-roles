@@ -11,6 +11,8 @@
 
 **Data Quality** là tập hợp tools & frameworks đảm bảo data đáp ứng tiêu chuẩn chất lượng trước khi sử dụng. Bao gồm: dbt tests, Great Expectations, Soda, Elementary, và data contracts.
 
+> 📊 **Tin tuyển dụng 2026:** cụm "data quality" có ở 55% tin Data Engineer, 49% tin AE và 27% tin Data Analyst, nhưng Great Expectations hoặc Soda chỉ có ở 50 tin. Nhà tuyển dụng cần tư duy chất lượng dữ liệu hơn là một công cụ cụ thể. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **6 Dimensions of Data Quality:**
 
 - **Accuracy** — Data phản ánh đúng thực tế

@@ -8,6 +8,8 @@
 
 Terraform là Infrastructure as Code (IaC) tool. Quản lý cloud resources (Redshift clusters, S3 buckets, IAM roles, VPCs...) bằng code thay vì click console.
 
+> 📊 **Tin tuyển dụng 2026:** Terraform có ở 13% tin Data Engineer và 2% tin AE. Nên học sau Docker và một nền tảng cloud. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Dùng cho:** BI Engineer (Senior), DE, Platform Eng  
 **Why:** Reproducible infrastructure, version-controlled, team collaboration
 

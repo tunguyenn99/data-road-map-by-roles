@@ -8,6 +8,8 @@
 
 Git là version control system cho code. Bắt buộc cho mọi role muốn làm việc chuyên nghiệp trong data team.
 
+> 📊 **Tin tuyển dụng 2026:** Git được nhắc ở 31% tin AE và 31% tin Data Engineer, nhưng chỉ 4% tin Data Analyst. JD ít ghi ra không có nghĩa là không cần khi vào làm. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Dùng cho:** Tất cả roles (AE, BI Eng bắt buộc; DA, BI, DG nên biết)
 
 ---

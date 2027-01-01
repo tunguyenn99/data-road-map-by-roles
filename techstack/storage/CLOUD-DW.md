@@ -9,6 +9,8 @@
 
 Ngoài Redshift (xem [REDSHIFT.md](./REDSHIFT.md)), hai cloud DW phổ biến khác là **Snowflake** và **Google BigQuery**. Hiểu cả 3 giúp linh hoạt trong career.
 
+> 📊 **Tin tuyển dụng 2026:** ở nhóm AE, BigQuery có ở 34% tin, Snowflake 25%, Redshift 17%. Ở nhóm Data Engineer, Snowflake nhỉnh hơn (19% so với 17% và 13%). ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Dùng cho:** AE, BI Engineer, DE
 
 ---

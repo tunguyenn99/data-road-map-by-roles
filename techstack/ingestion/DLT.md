@@ -8,6 +8,8 @@
 
 **dlt** là Python-first ELT library — chỉ cần `pip install dlt` là có thể build data pipelines. Không cần infrastructure riêng, không cần UI phức tạp. dlt tự động handle schema evolution, typing, và incremental loading.
 
+> 📊 **Tin tuyển dụng 2026:** gần như không tin nào nhắc thư viện dlt. Chữ "DLT" trong JD thường là **Delta Live Tables** của Databricks, một công cụ khác. Hãy xem dlt như cách làm project nhanh hơn, không phải từ khóa cho CV. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Use cases:**
 
 - API data ingestion (REST APIs → warehouse/lake)

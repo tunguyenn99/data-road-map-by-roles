@@ -8,6 +8,8 @@
 
 **Apache Superset** là open-source modern BI platform, hỗ trợ explore data qua SQL Lab, tạo charts & dashboards interactive. Superset kết nối hầu hết databases qua SQLAlchemy và có thể deploy on-premise hoặc cloud.
 
+> 📊 **Tin tuyển dụng 2026:** Superset có ở 11% tin AE và 8% tin Data Analyst. Nên học sau Power BI hoặc Tableau. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Use cases:**
 
 - Self-service BI dashboards

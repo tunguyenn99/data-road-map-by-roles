@@ -8,6 +8,8 @@
 
 **Airbyte** là open-source EL(T) platform cho data integration. Với 300+ pre-built connectors, Airbyte giúp replicate data từ sources (APIs, DBs, SaaS) sang destinations (warehouses, lakes) mà không cần viết custom code.
 
+> 📊 **Tin tuyển dụng 2026:** Airbyte chỉ có ở 26 trên 6.632 tin. Học để hiểu cách nạp dữ liệu, còn khi tìm việc thì SQL, Python và Airflow được hỏi nhiều hơn hẳn. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Use cases:**
 
 - Data replication từ production DBs → data warehouse

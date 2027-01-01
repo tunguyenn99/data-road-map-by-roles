@@ -8,6 +8,8 @@
 
 **Google BigQuery** là serverless data warehouse trên Google Cloud Platform. Bạn không cần quản lý infrastructure — chỉ cần write SQL và trả tiền theo data scanned (on-demand) hoặc reserved slots.
 
+> 📊 **Tin tuyển dụng 2026:** BigQuery có ở 34% tin AE, 17% tin Data Engineer và 11% tin Data Analyst, nhiều nhất trong ba cloud data warehouse ở cả nhóm AE và DA. ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Use cases:**
 
 - Analytics data warehouse (petabyte-scale)

@@ -8,6 +8,8 @@
 
 dbt là transformation framework cho analytics. Biến raw data → trusted models bằng SQL + software engineering practices (testing, docs, CI/CD, version control).
 
+> 📊 **Tin tuyển dụng 2026:** dbt có ở 52% tin Analytics Engineer và 24% tin Data Engineer, nhưng chỉ 8% tin Data Analyst và 7% tin BI Engineer (mẫu BI Engineer chỉ có 28 tin). ([cách đếm](../../research/README.md#4-nhà-tuyển-dụng-cần-kỹ-năng-gì))
+
 **Dùng cho:** AE (core tool), BI Engineer, DE
 
 > **Cập nhật 01/2027:** dbt v2.0 (engine Fusion) ra bản chính thức ngày 14/09/2026, v1.x vẫn được liệt kê song song ([bảng phiên bản](https://docs.getdbt.com/docs/dbt-versions/core)). dbt Labs và Fivetran đã hoàn tất sáp nhập ngày 01/06/2026. "dbt Cloud" nay gọi là **dbt platform**. Chứng chỉ Analytics Engineering hiện thi theo dbt 1.11, nên học chắc v1.x trước rồi mới xem điểm khác của v2.
