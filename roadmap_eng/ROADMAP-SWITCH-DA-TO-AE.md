@@ -1,6 +1,21 @@
 # 🔄 Switch from Data Analyst → Analytics Engineer — Transition Roadmap
 
-> *Maybe you're sitting there, writing SQL queries better than anyone else on the team, yet feeling like something's missing. Every person queries a metric differently. SQL files are scattered everywhere. Nobody reviews code. You ask yourself: isn't there a better way? If you're a DA and you feel like "I keep querying the same logic over and over — why hasn't anyone built this for me already?" — congratulations, you're thinking like an Analytics Engineer. Good news: 80% of the skills you need for AE, you already have from being a DA. Transitioning from DA to AE isn't jumping into a different world — it's going deeper into the world you're already in. You already have SQL, you already understand the business, you already know what end-users need. Now you just need to add engineering discipline to turn those ad-hoc queries into a reliable system.*
+<p align="center">
+  <img src="../assets/en/role-switch.svg" alt="A six-step staircase from DA to AE" width="100%">
+</p>
+
+<p align="center">
+  <a href="../techstack/fundamentals/SQL.md"><img src="../assets/logos/postgresql.svg" alt="SQL" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/GIT.md"><img src="../assets/logos/git.svg" alt="Git" height="44"></a>&nbsp;
+  <a href="../techstack/transformation/DBT.md"><img src="../assets/logos/dbt.svg" alt="dbt" height="44"></a>&nbsp;
+  <a href="../techstack/orchestration/AIRFLOW.md"><img src="../assets/logos/airflow.svg" alt="Apache Airflow" height="44"></a>
+</p>
+
+> *Maybe you're sitting there, writing SQL queries better than anyone else on the team, yet feeling like something's missing. Every person queries a metric differently. SQL files are scattered everywhere. Nobody reviews code. You ask yourself: isn't there a better way? If you're a DA and you feel like "I keep querying the same logic over and over — why hasn't anyone built this for me already?" — congratulations, you're thinking like an Analytics Engineer. Good news: about half of what you need for AE, you already have from being a DA. Transitioning from DA to AE isn't jumping into a different world — it's going deeper into the world you're already in. You already have SQL, you already understand the business, you already know what end-users need. Now you just need to add engineering discipline to turn those ad-hoc queries into a reliable system.*
+
+<!-- -->
+
+> 💬 **Personal view:** Everything here is based on my own experience and perspective, and doesn't represent every point of view. If it doesn't match yours, please just let it slide, haha 😄
 
 ## 1. Transition Overview
 
@@ -44,6 +59,10 @@ Analytics Engineer is the natural evolution of DA because:
 
 > 6-12 months sounds like a lot, but in reality you'll "level up" noticeably every single month. In month 1 you're afraid of Git; in month 3 you're comfortable creating PRs; in month 6 you're deploying models to production. Every small milestone is a win — celebrate it. And remember: you're not starting from zero — you're starting from the DA foundation you already have. 6 months from now, you could be the one deploying your team's first dbt model.
 
+<p align="center">
+  <img src="../assets/en/journey-switch.svg" alt="A 12-month route with 6 stops" width="100%">
+</p>
+
 ### Month 1-2: Git + Software Engineering Fundamentals
 
 **Goal:** Move from "writing scripts" to "writing maintainable code"
@@ -59,7 +78,7 @@ Analytics Engineer is the natural evolution of DA because:
 
 **Resources:**
 
-- [Git for Data People (free)](https://github.com/DataTalksClub/data-engineering-zoomcamp)
+- [Learn Git Branching (free, visual)](https://learngitbranching.js.org/)
 - [Oh Shit, Git!?!](https://ohshitgit.com/)
 - [sqlfluff docs](https://docs.sqlfluff.com/)
 
@@ -78,9 +97,9 @@ Analytics Engineer is the natural evolution of DA because:
 
 **Resources:**
 
-- [dbt Fundamentals (free course)](https://courses.getdbt.com/courses/fundamentals)
+- [dbt Fundamentals (free course)](https://learn.getdbt.com/courses/dbt-fundamentals)
 - [dbt Best Practices](https://docs.getdbt.com/best-practices)
-- [Jaffle Shop tutorial](https://github.com/dbt-labs/jaffle_shop)
+- [Jaffle Shop tutorial](https://github.com/dbt-labs/jaffle-shop)
 
 ### Month 5-6: Formal Data Modeling
 
@@ -116,7 +135,7 @@ Analytics Engineer is the natural evolution of DA because:
 
 **Resources:**
 
-- [dbt-expectations package](https://github.com/calogica/dbt-expectations)
+- [dbt-expectations package](https://github.com/metaplane/dbt-expectations)
 - [dbt testing best practices](https://docs.getdbt.com/docs/build/tests)
 
 ### Month 9-10: CI/CD & Automation
@@ -237,14 +256,10 @@ Analytics Engineer is the natural evolution of DA because:
 
 1. **Blog post / Write-up**
 
-- "How I transitioned from DA to AE"
-- Technical post about a modeling decision
-- A dbt tip/trick you discovered
+2. **dbt Certification**
 
-1. **dbt Certification**
-
-- [dbt Analytics Engineering Certification](https://www.getdbt.com/certifications/analytics-engineer-certification)
-- Strongest signal for a role transition
+- [dbt Analytics Engineering Certification](https://www.getdbt.com/certifications/analytics-engineer-certification-exam) — based on dbt 1.11, USD 200
+- A good signal when your CV has no AE title yet, but the repo in item 1 matters more
 
 ---
 
@@ -283,11 +298,11 @@ Analytics Engineer is the natural evolution of DA because:
 
 ## 7. Common Challenges & Solutions
 
-> Everyone who switches careers hits obstacles — you're no exception. "I don't have production access," "My company doesn't use dbt," "Git scares me" — they all have solutions. What matters is not letting an obstacle turn into an excuse. Below are real problems and how those before you overcame them.
+> Everyone who switches careers hits obstacles — you're no exception. "I don't have production access," "My company doesn't use dbt," "Git scares me" — they all have solutions. What matters is not letting an obstacle turn into an excuse. Below are common blockers and ways around them.
 
 | Challenge | Solution |
 |---|---|
-| "I don't have access to production" | Use dbt Cloud IDE (free tier) + public datasets |
+| "I don't have access to production" | Use dbt platform (formerly dbt Cloud, free tier) + public datasets |
 | "My company doesn't use dbt" | Build a personal project, propose a pilot |
 | "I don't have an AE mentor" | dbt Community Slack, Locally Optimistic |
 | "Git/CLI scares me" | Start small: commit daily, GUI first (GitHub Desktop) |
@@ -327,21 +342,33 @@ Analytics Engineer is the natural evolution of DA because:
 
 ## 9. Salary Comparison: DA vs AE (VN 2025-2026)
 
-> Spoiler: AE pays more than DA at every level. The 20-40% premium is real — because supply is low and the technical bar is higher. Even if you make a lateral move (same salary), AE growth potential is significantly higher over the next 1-2 years. Investing 6 months in the transition = a clear ROI in salary and career options.
+> Spoiler: AE pays more than DA at every level. By the estimates in this roadmap set, the gap is about 25–40% at Junior and Mid, because candidates are fewer and the technical bar is higher. Even if you make a lateral move (same salary), you open up a technical path for the next 1-2 years.
+
+<p align="center">
+  <img src="../assets/en/salary-switch.svg" alt="DA and AE salary ranges compared" width="100%">
+</p>
 
 | Level | DA Salary | AE Salary | Premium |
 |---|---|---|---|
-| Junior | 12-22 million | 15-30 million | +20-35% |
-| Mid | 20-40 million | 28-55 million | +30-40% |
-| Senior | 35-70 million | 45-90 million | +25-30% |
+| Junior | 12-22 million | 15-30 million | +25-36% |
+| Mid | 20-40 million | 28-55 million | +38-40% |
+| Senior | 28-55 million | 45-90 million | about +60%, uncertain |
 
-> *AE premium due to: lower supply, higher technical bar, direct infrastructure impact. Banking/fintech pays highest.*
+> *AE premium due to: lower supply, higher technical bar, direct infrastructure impact.*
+
+<!-- -->
+
+> Market cross-check (Jan 2027): Senior DA was lowered to fit public sources, while the upper part of the Mid/Senior AE ranges still runs above general-market sources. So don't count on the +60% at Senior when you switch. See the source tables in [ROADMAP-DA section 7](./ROADMAP-DA.md) and [ROADMAP-AE section 7](./ROADMAP-AE.md) before negotiating.
 
 ---
 
-## 11. Day-in-the-Life: Before vs After the transition
+## 10. Day-in-the-Life: Before vs After the transition
 
 > Nothing illustrates the transition better than a "before vs after" comparison. The same person, the same passion for data — but a completely different way of working. From "copy logic from an old report" to "single source of truth, tested, deployed, monitored." That's the power of engineering discipline. And the feeling when CI turns green, a model deploys to production, and DAs use the data you modeled — it's hard to describe.
+
+<p align="center">
+  <img src="../assets/en/before-after.svg" alt="Before and after moving from DA to AE" width="100%">
+</p>
 
 ### Before (DA) — Typical day
 
@@ -388,11 +415,11 @@ Analytics Engineer is the natural evolution of DA because:
 
 ---
 
-## 12. Vietnam Job Market: DA → AE transition
+## 11. Vietnam Job Market: DA → AE transition
 
-> The VN market is at a "very favorable" point for the DA → AE transition. Many companies are building AE teams and prefer candidates with business context (from DA) over pure engineers. If you already understand the banking/fintech domain + add dbt skills, you're the "unicorn" the market is looking for. Don't wait — the timing is now.
+> In early 2027 the market favors experienced people over newcomers, and that works for you: a DA who knows the banking/fintech domain and adds dbt plus engineering habits is more convincing than a fresher with only a cert. The lowest-risk route is usually to do AE work inside your current company first, then change the title.
 
-### VN companies building AE teams (2025-2026)
+### VN companies with AE-like work (for reference, check the latest JDs)
 
 | Company | Context | Transition-friendly? |
 |---|---|---|
@@ -409,10 +436,10 @@ Analytics Engineer is the natural evolution of DA because:
 |---|---|---|---|
 | Junior DA → Junior AE | 15-20M | 18-28M | +20-40%, 6-12 months |
 | Mid DA → Junior AE (new role) | 25-35M | 22-30M | Slight dip initially |
-| Mid DA → Mid AE (proven) | 25-35M | 35-50M | +30-40%, 12+ months |
-| Senior DA → Mid AE | 40-60M | 40-55M | Lateral, growth potential |
+| Mid DA → Mid AE (proven) | 25-35M | 35-50M | about +40%, 12+ months |
+| Senior DA → Mid AE | 40-55M | 40-55M | Lateral, growth potential |
 
-> **Note:** A salary dip when switching is very rare if you already have a portfolio + cert. Most cases = salary increase.
+> **Note:** Two of the four scenarios above bring no immediate raise: a Mid DA taking a Junior AE title may see a slight dip, and Senior DA to Mid AE is usually lateral. These figures are estimates. To avoid a dip, have a working dbt project before you change jobs.
 
 ### JD keywords to look for (DA → AE transition-friendly):
 
@@ -424,9 +451,9 @@ Analytics Engineer is the natural evolution of DA because:
 
 ---
 
-## 13. Learning Schedule for the Transition
+## 12. Learning Schedule for the Transition
 
-> 6 months, 17h/week — it sounds like a lot but it's really just 2h in the evening + 3h on the weekend. You still work your normal DA job, you still have a life. The key is consistency: every evening open the laptop for 2h, every morning commute read one blog post. 6 months later you won't recognize how far you've come.
+> 6 months, about 18h/week: 2h each evening, 3h on the weekend, plus a spare hour a day while commuting and at lunch. You still work your normal DA job, you still have a life. The key is consistency: every evening open the laptop for 2h, every morning commute read one blog post. 6 months later you won't recognize how far you've come.
 
 ### Template: Part-time while working as a DA (2h/day)
 
@@ -452,7 +479,7 @@ Analytics Engineer is the natural evolution of DA because:
 | 20:00-22:00 | Evening: deep learning + practice |
 | Weekend 9:00-12:00 | Project work (3h focused) |
 
-**Total: ~17h/week** — Enough to transition in 6 months
+**Total: ~18h/week** — Enough to transition in 6 months
 
 ---
 
