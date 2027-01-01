@@ -1,6 +1,22 @@
 # 📈 Business Intelligence (BI Analyst/Developer) — Career Roadmap
 
+<p align="center">
+  <img src="../assets/en/role-bi.svg" alt="BI Developer: building the bridge from data to decisions" width="100%">
+</p>
+
+<p align="center">
+  <a href="../techstack/bi-tools/POWERBI.md"><img src="../assets/logos/powerbi.svg" alt="Power BI" height="44"></a>&nbsp;
+  <a href="../techstack/bi-tools/TABLEAU.md"><img src="../assets/logos/tableau.svg" alt="Tableau" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/SQL.md"><img src="../assets/logos/postgresql.svg" alt="SQL" height="44"></a>&nbsp;
+  <a href="../techstack/bi-tools/METABASE.md"><img src="../assets/logos/metabase.svg" alt="Metabase" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/GIT.md"><img src="../assets/logos/git.svg" alt="Git" height="44"></a>
+</p>
+
 > *Have you ever looked at a beautiful, smoothly interactive dashboard and wondered who built it? Behind every dashboard the CEO opens each morning, behind every real-time number the operations team constantly monitors — there's a BI Developer who spent weeks designing the data model, tuning performance, and choosing just the right colors. A good dashboard can change the way 500 people in an organization make decisions every morning. BI isn't "the person who drags and drops charts" — it's the architect of the information system, the one who turns data chaos into visual clarity for the whole organization. If a DA finds insights, then BI builds the entire road so everyone can find insights themselves. BI is the bridge between data and decisions — and you're the one who builds that bridge.*
+
+<!-- -->
+
+> 💬 **Personal view:** Everything here is based on my own experience and perspective, and doesn't represent every point of view. If it doesn't match yours, please just let it slide, haha 😄
 
 ## 1. Role Overview
 
@@ -36,15 +52,16 @@
 
 | Skill | Intern | Fresher | Junior | Mid | Senior |
 |---|:---:|:---:|:---:|:---:|:---:|
-| BI Platform (Power BI/Tableau/Looker) | Explore reports | Basic dashboard | Multi-page, filters | Composite model, RLS | Governance, deployment |
+| BI Platform (Power BI/Tableau/Looker) | Explore reports | Basic dashboard | Multi-page, filters, basic RLS | Composite model, dynamic RLS | Governance, deployment |
 | SQL | SELECT, JOIN | Aggregation, subquery | Window fn, CTEs | Optimization, profiling | Architecture awareness |
-| Data Modeling | - | Star schema concept | Build dim/fact tables | Complex models, SCD | Enterprise model design |
+| Data Modeling | - | Star schema concept | Dim/fact tables, SCD | Bridge, many-to-many, multi-fact | Enterprise model design |
 | DAX / Calculated Fields | - | Basic measures | Time intelligence | Advanced patterns | Optimization |
 | ETL/Data Pipeline | - | Understand flow | Power Query / Dataflows | Design pipelines | Orchestration strategy |
 | Semantic Layer | - | - | Understand measures | Design metrics layer | Enterprise semantic layer |
 | Performance Tuning | - | - | Query folding | Incremental refresh | At-scale optimization |
 | Version Control | - | - | Basic Git | Branching, CI/CD | DevOps for BI |
 | Cloud (AWS/Azure/GCP) | - | - | Basic concepts | Specific services | Multi-cloud |
+| AI in BI (Copilot…) | - | Ask Copilot, double-check numbers | Write DAX with AI, verify it | Prepare semantic models for AI | Copilot policy, cost, access |
 
 ### Soft Skills
 
@@ -61,6 +78,10 @@
 ## 3. Detailed Learning Path
 
 > Learning BI is like learning to cook: you start with fried eggs (a basic dashboard), then move up to pho (a multi-source model), and finally to fine dining (an enterprise platform). Each phase needs time to sink in — don't rush to skip phase 1 just because "it looks easy." Only someone who can cook a great fried egg can go on to cook a great bowl of pho.
+
+<p align="center">
+  <img src="../assets/en/journey-bi.svg" alt="Four learning stages from Intern to Senior" width="100%">
+</p>
 
 ### Phase 1: Foundation (Intern → Fresher) — 0-6 months
 
@@ -96,7 +117,7 @@
 | Month | Topic | Output |
 |---|---|---|
 | 1-2 | Enterprise data modeling: conformed dimensions | Enterprise model |
-| 3-4 | Semantic layer design (Looker LookML / dbt metrics) | Metrics layer |
+| 3-4 | Semantic layer design (Looker LookML / dbt Semantic Layer) | Metrics layer |
 | 5-6 | CI/CD for BI: Git, deployment pipelines | DevOps pipeline |
 | 7-8 | Cloud warehousing: Redshift/BigQuery/Snowflake | Cloud architecture |
 | 9-10 | Advanced viz: custom visuals, embedded analytics | Custom solutions |
@@ -124,13 +145,13 @@
 
 | Course | Platform | Level | Link |
 |---|---|---|---|
-| Microsoft Power BI Data Analyst (PL-300) | Microsoft Learn | Mid | [Link](https://learn.microsoft.com/en-us/certifications/power-bi-data-analyst-associate/) |
-| Tableau Desktop Specialist | Tableau eLearning | Beginner | [Link](https://www.tableau.com/learn/certification/desktop-specialist) |
+| Microsoft Power BI Data Analyst (PL-300) | Microsoft Learn | Mid | [Link](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/) |
+| Tableau Desktop Foundations | Salesforce Trailhead | Beginner | [Link](https://trailhead.salesforce.com/credentials/tableaudesktopfoundations) |
 | Google Business Intelligence Certificate | Coursera | Beginner-Mid | [Link](https://www.coursera.org/professional-certificates/google-business-intelligence) |
 | DAX Patterns | SQLBI | Mid-Senior | [Link](https://www.daxpatterns.com/) |
 | Power BI Guided Learning | Microsoft | Beginner | [Link](https://learn.microsoft.com/en-us/power-bi/guided-learning/) |
 | Looker & LookML | Google Cloud Skills Boost | Mid | [Link](https://www.cloudskillsboost.google/paths/28) |
-| Data Modeling for Power BI | SQLBI | Mid | [Link](https://www.sqlbi.com/courses/) |
+| Data Modeling for Power BI | SQLBI | Mid | [Link](https://www.sqlbi.com/training/) |
 
 ### Books
 
@@ -147,12 +168,14 @@
 
 | Cert | Organization | Value |
 |---|---|---|
-| Microsoft PL-300 (Power BI Data Analyst) | Microsoft | ⭐ Industry standard |
-| Tableau Desktop Specialist | Salesforce | Visualization focus |
+| Microsoft PL-300 (Power BI Data Analyst) | Microsoft | ⭐ Most common; the exam covers Copilot since Apr 2026 |
+| Microsoft DP-600 (Fabric Analytics Engineer) | Microsoft | Next step after PL-300 |
+| Tableau Desktop Foundations (formerly Desktop Specialist) | Salesforce | Visualization focus |
 | Tableau Certified Data Analyst | Salesforce | Advanced |
 | Google Business Intelligence Certificate | Google | Comprehensive |
-| AWS Certified Data Analytics - Specialty | AWS | Cloud BI |
-| Looker Developer Certificate | Google Cloud | Modern BI |
+| AWS Certified Data Engineer – Associate | AWS | Cloud data, only if your company runs on AWS |
+
+> Two older certs are gone: AWS Data Analytics – Specialty (retired Apr 2024) and Looker LookML Developer (retired 2022).
 
 ### Communities & Practice
 
@@ -169,7 +192,7 @@
 
 ## 5. Suggested Portfolio Projects
 
-> A BI portfolio is visual — let people "see" it before they read it. Publish your dashboard to Power BI Service or Tableau Public, along with a write-up explaining the data model behind it. A beautiful + performant + RLS-enabled dashboard = a 90% chance of passing the technical round. BI recruiters want to "watch" — not just "read."
+> A BI portfolio is visual — let people "see" it before they read it. Publish your dashboard to Power BI Service or Tableau Public, along with a write-up explaining the data model behind it. A dashboard that looks good, runs fast and has RLS gives you plenty to talk about in the technical round. BI recruiters want to "watch" — not just "read."
 
 ### Intern/Fresher Level
 
@@ -236,7 +259,11 @@
 
 ## 7. Salary Benchmark (VN Market 2025-2026)
 
-> BI in the VN banking sector is "hot" right now. Power BI is the de facto standard, and the PL-300 cert is nearly mandatory for mid+. Good news: BI salaries are competitive with DA, and if you add dbt/engineering skills, you can jump straight into the BI Engineer range. Investing 3 months to get PL-300 = an extremely high ROI for your career.
+> Power BI is very common in Vietnamese banks and large enterprises. PL-300 helps at the CV screening stage, but it is not sufficient on its own. From Fresher to Mid, BI pay is on par with DA or slightly higher, and adding dbt/engineering skills lets you aim for the BI Engineer range.
+
+<p align="center">
+  <img src="../assets/en/salary-bi.svg" alt="Salary range by level" width="100%">
+</p>
 
 | Level | YoE | Salary Range (VND/month) | Note |
 |---|---|---|---|
@@ -248,6 +275,15 @@
 | Lead/Manager | 7+ | 55-110+ million | Team + Architecture |
 
 > *Power BI has the highest demand in VN (banking, enterprise). Tableau is popular at MNCs. Looker/Metabase are growing in startups.*
+
+### Market cross-check (checked Jan 2027)
+
+| Source | Comparison group | Published range (million VND/month) |
+|---|---|---|
+| [Talent Hunter](https://talenthunter.asia/blog/salary-insights/luong-data-analyst-va-data-scientist-tai-viet-nam) | Mid-level BI Analyst (Mid DA in the same source: 25–40) | 28–42 |
+| ITviec 2025–2026, via [TechData](https://techdata.ai/muc-luong-data-analyst-2026-va-du-bao-2027-ai-dang-thay-doi-gia-tri-cua-nghe-phan-tich-du-lieu/) | Median of a combined DA, Data Scientist and BI group: 1–2 yrs / 5–8 yrs | 23.8 / 42.5 |
+
+> **How to read this:** Mid matches. We found no public Vietnamese source that separates BI for Fresher, Senior and Lead, so those rows remain estimates. When negotiating, also check the cross-check table in [ROADMAP-DA](./ROADMAP-DA.md).
 
 ---
 
@@ -323,18 +359,20 @@ BI Senior ─┬─→ BI Manager → Head of BI/Analytics
 
 ## 10. Vietnam Job Market Analysis
 
-> Power BI is "dominating" the VN banking sector. If you target banking/enterprise, PL-300 is almost your ticket in. If you prefer startups/fintech, Looker or Metabase + dbt will be more relevant. Choose your tool based on your target market, not the trend.
+> Power BI is very common in VN banking. If you target banking/enterprise, learn Power BI first and consider PL-300. If you prefer startups/fintech, Looker or Metabase + dbt will be more relevant. Choose your tool based on your target market, not the trend.
 
 ### Top Companies Hiring BI in VN
 
 | Tier | Companies | Stack |
 |---|---|---|
 | Banking | VPBank, Techcombank, MBBank, VIB, ACB | Power BI + Redshift/Oracle |
-| Fintech | MoMo, VNPay, ZaloPay | Looker/Metabase + BigQuery |
+| Fintech | MoMo, VNPay, ZaloPay | Looker/Metabase + cloud DW |
 | E-commerce | Shopee, Lazada, Tiki | Tableau/Looker + BigQuery |
 | Enterprise | Vingroup, Masan, FPT | Power BI + SQL Server |
 | MNCs | Unilever, Nestlé, Samsung | Tableau/Power BI |
 | Consulting | Deloitte, PwC, EY | Power BI + various |
+
+> The Stack column is a rough summary: it varies by team and may have changed. Always check the latest JD.
 
 ### Sample JD — Mid BI Developer (Banking)
 
@@ -368,13 +406,15 @@ Salary: 30-45 million + 2-4 months bonus
 | Tableau User Group Vietnam | Tableau-specific |
 | TopDev | Startup/tech companies |
 
-### BI Hiring Trends (2025-2026)
+### BI Hiring Trends (2026-2027)
+
+> A survey published on December 24, 2026 found that **57.9%** of IT companies plan to scale back hiring of people with 0–2 years of experience, 17.6% are keeping numbers but making AI proficiency mandatory, and only 5.4% are hiring more ([VietnamNet](https://vietnamnet.vn/en/ai-pushes-nearly-60-of-vietnam-s-it-firms-to-cut-entry-level-hiring-2588045.html)). This covers IT as a whole, not data roles specifically.
 
 | Trend | Impact |
 |---|---|
 | Power BI dominant in VN banking | PL-300 cert = strong advantage |
-| AI Copilot in Power BI | Need to understand NLQ, prompt design |
-| Fabric adoption starting | Early adopters have a competitive edge |
+| Copilot replaces Q&A in Power BI | Microsoft says Q&A goes away in Feb 2027. Names, descriptions and synonyms in the semantic model decide whether Copilot answers correctly |
+| Microsoft Fabric | Learn Fabric after PL-300, aiming for DP-600 |
 | Self-service demand rising | BI shifts from "build" to "enable" |
 | Semantic model standard | LookML/MetricFlow/Cube becoming popular |
 
