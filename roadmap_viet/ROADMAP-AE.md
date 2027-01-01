@@ -1,6 +1,25 @@
 # 🔧 Analytics Engineer (AE) — Career Roadmap
 
+<p align="center">
+  <img src="../assets/vi/role-ae.svg" alt="Analytics Engineer: nhà máy lọc dữ liệu" width="100%">
+</p>
+
+<p align="center">
+  <a href="../techstack/fundamentals/SQL.md"><img src="../assets/logos/postgresql.svg" alt="SQL" height="44"></a>&nbsp;
+  <a href="../techstack/transformation/DBT.md"><img src="../assets/logos/dbt.svg" alt="dbt" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/GIT.md"><img src="../assets/logos/git.svg" alt="Git" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/PYTHON.md"><img src="../assets/logos/python.svg" alt="Python" height="44"></a>&nbsp;
+  <a href="../techstack/orchestration/AIRFLOW.md"><img src="../assets/logos/airflow.svg" alt="Apache Airflow" height="44"></a>&nbsp;
+  <a href="../techstack/storage/REDSHIFT.md"><img src="../assets/logos/redshift.svg" alt="Amazon Redshift" height="44"></a>&nbsp;
+  <a href="../techstack/storage/BIGQUERY.md"><img src="../assets/logos/bigquery.svg" alt="BigQuery" height="44"></a>&nbsp;
+  <a href="../techstack/storage/CLOUD-DW.md"><img src="../assets/logos/snowflake.svg" alt="Snowflake" height="44"></a>
+</p>
+
 > *Analytics Engineer là role mới nhất trong thế giới data — sinh ra từ nỗi đau thực sự. Trước đây, DA viết query ad-hoc, DE build pipeline — không ai sở hữu cái ở giữa. Kết quả? Metric không nhất quán, logic trùng lặp, bugs phát hiện muộn. AE ra đời để giải quyết đúng vấn đề đó. Nếu Data Engineer xây đường ống, Data Analyst tìm vàng cuối đường ống — thì Analytics Engineer là người xây nhà máy lọc: biến quặng thô thành vàng ròng, có kiểm định chất lượng, có quy trình, có documentation. AE là role trẻ nhất trong data nhưng đang trở thành "backbone" của mọi modern data team. Bạn không chỉ viết SQL — bạn xây hệ thống mà cả tổ chức tin tưởng.*
+
+<!-- -->
+
+> 💬 **Góc nhìn cá nhân:** Nội dung ở đây dựa trên kinh nghiệm và góc nhìn của bản thân mình, không đại diện cho tất cả mọi quan điểm. Nếu thấy lệch so với góc nhìn của bạn thì vui lòng bỏ qua nhé, haha 😄
 
 ## 1. Tổng quan vai trò
 
@@ -48,7 +67,7 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 | Skill | Intern | Fresher | Junior | Mid | Senior |
 |---|:---:|:---:|:---:|:---:|:---:|
 | SQL | Basics | JOINs, CTEs, Window fn | Optimization, advanced | Architecture-aware | Design patterns |
-| dbt | - | Project structure, models | Tests, docs, sources | Macros, packages, incremental | Framework design, custom materializations |
+| dbt | - | Models, sources, basic tests | Incremental, macros, packages | Testing strategy, slim CI | Framework design, custom materializations |
 | Data Modeling | - | Star schema concept | Kimball, SCD | Data Vault, advanced patterns | Enterprise modeling |
 | Python | Basics | Scripting | dbt packages, automation | Testing frameworks | Platform tools |
 | Git & CI/CD | - | Commit, push | Branching, PR | Pipeline design | GitOps strategy |
@@ -57,6 +76,7 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 | Semantic Layer | - | - | Use metrics | Design MetricFlow/Cube | Enterprise metrics |
 | Orchestration (Airflow) | - | - | Understand DAGs | Configure, troubleshoot | Design patterns |
 | Data Governance | - | - | Docs, lineage | Ownership, classification | Framework design |
+| Dùng AI khi code | Hỏi để hiểu lỗi | Viết nháp model, test | AI viết, bạn review và test | Semantic layer, metadata cho AI agent | Chuẩn AI cho cả team, kiểm soát quyền |
 
 ### Soft Skills
 
@@ -74,6 +94,10 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 
 > Con đường của AE giống như xây một tòa nhà: trước tiên phải đổ móng SQL + dbt, rồi dựng khung testing + CI/CD, rồi mới bắt đầu thiết kế kiến trúc. Đừng vội nhảy vào Data Vault khi còn chưa viết nổi một incremental model chạy đúng. Solid foundation > fancy patterns. Và nhớ: "dbt is just SQL" — nhưng discipline xung quanh nó mới là thứ thay đổi cuộc chơi.
 
+<p align="center">
+  <img src="../assets/vi/journey-ae.svg" alt="Bốn chặng học từ Intern tới Senior" width="100%">
+</p>
+
 ### Phase 1: Foundation (Intern → Fresher) — 0-6 tháng
 
 **Mục tiêu:** SQL mastery, dbt basics, understand data pipeline
@@ -82,8 +106,8 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 |---|---|---|
 | 1-3 | SQL deep-dive: JOINs, window fn, CTEs, subqueries | 30+ practice queries |
 | 4-6 | Git workflow: branches, PRs, merge conflicts | Collaborative project |
-| 7-9 | dbt fundamentals: models, sources, refs, fresh | dbt Learn certificate |
-| 10-12 | Data warehouse concepts: facts, dimensions, star schema | Model diagram |
+| 7-9 | Data warehouse concepts: facts, dimensions, star schema | Model diagram |
+| 10-12 | dbt fundamentals: models, sources, refs, freshness | dbt Learn certificate |
 | 13-16 | dbt testing: schema tests, data tests, custom tests | Test suite |
 | 17-20 | dbt docs: descriptions, docs blocks, lineage | Documented project |
 | 21-24 | Mini project: build staging + marts layer from raw | Portfolio piece #1 |
@@ -108,7 +132,7 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 | Tháng | Chủ đề | Output |
 |---|---|---|
 | 1-2 | Advanced modeling: Data Vault 2.0, activity schema | Pattern library |
-| 3-4 | Semantic layer: MetricFlow, dbt metrics, Cube.js | Metrics layer |
+| 3-4 | Semantic layer: dbt Semantic Layer (MetricFlow), Cube | Metrics layer |
 | 5-6 | Performance: warehouse-specific optimization | Performance playbook |
 | 7-8 | Orchestration: Airflow/Dagster + dbt integration | Production pipeline |
 | 9-10 | Data governance: lineage, catalog, quality SLAs | Governance setup |
@@ -136,10 +160,9 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 
 | Course | Platform | Level | Link |
 |---|---|---|---|
-| dbt Fundamentals | dbt Learn | Beginner | [Link](https://courses.getdbt.com/courses/fundamentals) |
-| dbt Advanced Materializations | dbt Learn | Mid | [Link](https://courses.getdbt.com/courses/advanced-materializations) |
-| Jinja, Macros, Packages | dbt Learn | Mid | [Link](https://courses.getdbt.com/courses/jinja-macros-packages) |
-| Analytics Engineering with dbt | Udemy | Beginner-Mid | [Link](https://www.udemy.com/course/complete-dbt-data-build-tool-bootcamp/) |
+| dbt Fundamentals | dbt Learn | Beginner | [Link](https://learn.getdbt.com/courses/dbt-fundamentals) |
+| dbt Advanced Materializations | dbt Learn | Mid | [Link](https://learn.getdbt.com/courses/advanced-materializations) |
+| Jinja, Macros, Packages | dbt Learn | Mid | [Link](https://learn.getdbt.com/courses/jinja-macros-packages) |
 | Data Warehouse Fundamentals | Udemy | Beginner | [Link](https://www.udemy.com/course/data-warehouse-fundamentals-for-beginners/) |
 | The Complete dbt Bootcamp | Udemy | All | [Link](https://www.udemy.com/course/complete-dbt-data-build-tool-bootcamp/) |
 | Data Engineering Zoomcamp | DataTalks.Club | All (Free) | [Link](https://github.com/DataTalksClub/data-engineering-zoomcamp) |
@@ -160,9 +183,9 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 
 | Cert | Tổ chức | Giá trị |
 |---|---|---|
-| dbt Analytics Engineering Certification | dbt Labs | ⭐⭐ Must-have |
+| [dbt Analytics Engineering Certification](https://www.getdbt.com/certifications/analytics-engineer-certification-exam) | dbt Labs | ⭐⭐ Nên có. Thi theo dbt 1.11: 65 câu, 2 giờ, đạt từ 65%, 200 USD |
 | Snowflake SnowPro Core | Snowflake | Cloud DW |
-| AWS Data Analytics Specialty | AWS | Cloud platform |
+| [AWS Certified Data Engineer – Associate](https://aws.amazon.com/certification/certified-data-engineer-associate/) | AWS | Cloud platform |
 | Google Professional Data Engineer | GCP | Platform breadth |
 | Astronomer Certification (Airflow) | Astronomer | Orchestration |
 
@@ -176,7 +199,7 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 | Locally Optimistic | [locallyoptimistic.com](https://locallyoptimistic.com/) |
 | The Analytics Engineering Roundup (newsletter) | Substack |
 | analyticsengineering.com | [analyticsengineering.com](https://www.analyticsengineering.com/) |
-| State of Analytics Engineering (annual report) | [getdbt.com/resources](https://www.getdbt.com/resources/state-of-analytics-engineering-2025) |
+| State of Analytics Engineering 2026 (annual report) | [getdbt.com/resources](https://www.getdbt.com/resources/state-of-analytics-engineering-2026) |
 
 ### Communities
 
@@ -257,7 +280,11 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 
 ## 7. Salary Benchmark (VN Market 2025-2026)
 
-> AE là role "khan hiếm" nhất trong data tại VN lúc này. Supply thấp, demand cao — nghĩa là bạn có bargaining power. Nhưng salary chỉ reflect đúng khi bạn có portfolio chứng minh. Một cert dbt + GitHub repo solid = lời mời phỏng vấn không ngừng. Đầu tư 3-6 tháng nghiêm túc, ROI sẽ rất rõ ràng.
+> Ít người có đủ cả SQL, modeling lẫn thói quen kỹ sư, nên AE có lợi thế khi thương lượng. Nhưng mức lương chỉ tới khi bạn có bằng chứng: một repo dbt chạy được, có test, có CI, và bạn giải thích được vì sao thiết kế như vậy. Cert giúp hồ sơ nổi hơn, không thay được project.
+
+<p align="center">
+  <img src="../assets/vi/salary-ae.svg" alt="Biểu đồ khoảng lương theo level" width="100%">
+</p>
 
 | Level | YoE | Salary Range (VND/tháng) | Note |
 |---|---|---|---|
@@ -268,7 +295,17 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 | Senior | 4-7+ | 45-90 triệu | Platform strategy |
 | Staff/Principal | 7+ | 65-130+ triệu | Org-wide influence |
 
-> *AE là role mới nhất trong data, supply cực thấp → salary premium 20-40% so với DA cùng level. dbt certification là strong signal. Banking/fintech/e-commerce trả cao nhất.*
+> *Theo bảng của bộ roadmap này, AE cao hơn DA cùng level khoảng 25–40% ở Junior và Mid. Ở Senior, chênh lệch trong bảng lớn hơn (khoảng 60%), nhưng mức Senior AE chưa có khảo sát lớn nào xác nhận.*
+
+### Đối chiếu với thị trường (kiểm tra 01/2027)
+
+| Nguồn | Nhóm so sánh | Mức công bố (triệu VND/tháng) |
+|---|---|---|
+| [INDA](https://indaacademy.vn/cau-chuyen-nganh-data/muc-luong-analytics-engineer/) (trung tâm đào tạo, số tham khảo) | Analytics Engineer: Junior / Mid / Senior–Lead | 15–25 / 25–40 / 40–70+ |
+| [CareerLink 05/2026](https://www.careerlink.vn/cam-nang-viec-lam/tu-van-nghe-nghiep/nhu-cau-tuyen-dung-data-engineer) | Data Engineer: Junior / Mid / Senior / Lead | 15–25 / 25–45 / 40–70 / 60–120 |
+| ITviec 2025–2026, dẫn qua [TechData](https://techdata.ai/muc-luong-data-engineer-2026-va-du-bao-2027-cloud-ai-va-data-platform-dang-day-gia-tri-nghe-ky-su-du-lieu-len-dau/) | Trung vị Data Engineer 3–4 năm | 56,9 |
+
+> **Cách đọc:** Phần dưới của mỗi khoảng khớp thị trường, phần trên thì lạc quan hơn: Mid trên 40–45 triệu và Senior trên 70 triệu chỉ nên kỳ vọng ở công ty công nghệ, công ty nước ngoài hoặc remote. Chưa có khảo sát lớn nào ở VN tách riêng AE.
 
 ---
 
@@ -286,11 +323,11 @@ AE Senior ─┬─→ Staff/Principal AE
 
 ---
 
-## 9. AE trong 2026 và beyond
+## 9. AE trong 2027 và beyond
 
-> Năm 2026, AE không chỉ viết SQL nữa — họ thiết kế hệ thống cho cả con người lẫn AI consume. Tương lai không đợi ai. AI đang thay đổi cách chúng ta code, test, và thậm chí design models. Nếu bạn bắt đầu bây giờ, bạn sẽ là người định hình role này — chứ không phải người chạy theo. "dbt changed the game once. Context engineering is changing it again."
+> Giờ đây, AE không chỉ viết SQL nữa — họ thiết kế hệ thống cho cả con người lẫn AI consume. Tương lai không đợi ai. AI đang thay đổi cách chúng ta code, test, và thậm chí design models. Nếu bạn bắt đầu bây giờ, bạn sẽ là người định hình role này — chứ không phải người chạy theo. "dbt changed the game once. Context engineering is changing it again."
 
-Theo [dbt Labs State of Analytics Engineering 2025-2026](https://www.getdbt.com/resources/state-of-analytics-engineering-2025):
+Dựa trên [dbt Labs State of Analytics Engineering 2026](https://www.getdbt.com/resources/state-of-analytics-engineering-2026) và thay đổi công cụ trong năm qua:
 
 ### 3 responsibilities mới của AE
 
@@ -298,15 +335,18 @@ Theo [dbt Labs State of Analytics Engineering 2025-2026](https://www.getdbt.com/
 2. **Governance Owner** — Data contracts, quality SLAs, lineage
 3. **AI Context Provider** — Cung cấp trusted context cho LLM/AI systems
 
-### AI impact
+### AI impact:
 
-- 72% AE đã dùng AI-assisted coding (copilot, AI PR review)
+- 72% người được khảo sát (363 người) **ưu tiên** AI hỗ trợ viết code, nhưng chỉ 24% ưu tiên AI để quản lý pipeline. Tức là code sinh ra nhanh hơn, còn test và giám sát vẫn là việc của bạn
 - AI handles boilerplate → AE focuses on design & governance
 - Mới: **Context Engineering** — design models cho AI consumption
 
-### Key trends
+### Key trends:
 
-- Semantic layer adoption tăng mạnh
+- **dbt v2.0 (Fusion)** ra chính thức 14/09/2026, v1.x vẫn song hành. dbt Labs và Fivetran hoàn tất sáp nhập 01/06/2026
+- **SQLMesh** về Linux Foundation (03/2026), là lựa chọn mã nguồn mở đáng biết ngoài dbt
+- **Airflow 2** hết hỗ trợ từ 22/04/2026, học Airflow 3
+- Semantic layer adoption tăng
 - Data contracts between domains
 - Shift from model production → system design
 - Data quality = product quality
@@ -361,7 +401,7 @@ Theo [dbt Labs State of Analytics Engineering 2025-2026](https://www.getdbt.com/
 
 | Thời gian | Hoạt động | Tools |
 |---|---|---|
-| 8:00 | Review: dbt Cloud job failures across 5 domains | dbt Cloud |
+| 8:00 | Review: dbt platform job failures across 5 domains | dbt platform |
 | 8:30 | Design: data contract between payment & customer domains | YAML, Notion |
 | 9:30 | Architecture decision: mono-repo vs multi-repo for data mesh | Miro |
 | 10:30 | Implement: custom materialization for slowly-updating dims | Jinja, Python |
@@ -383,7 +423,8 @@ Theo [dbt Labs State of Analytics Engineering 2025-2026](https://www.getdbt.com/
 ### AE Demand tại VN (2025-2026)
 
 - AE là role **newest** trong data — JD xuất hiện ~2022 tại VN
-- Supply cực thấp → **premium salary** so với DA/DE cùng YoE
+- Ít ứng viên đủ kỹ năng → lương thường cao hơn DA cùng YoE, gần với DE
+- Khảo sát đăng ngày 24/12/2026: **57,9%** công ty IT định giảm tuyển người 0–2 năm kinh nghiệm, 17,6% giữ nguyên số lượng nhưng bắt buộc biết dùng AI, chỉ 5,4% tuyển thêm ([VietnamNet](https://vietnamnet.vn/en/ai-pushes-nearly-60-of-vietnam-s-it-firms-to-cut-entry-level-hiring-2588045.html)). Đây là số của ngành IT nói chung, không riêng data. Vì vậy, vào AE từ DA/BI/DE thường dễ hơn vào thẳng từ fresher
 - Nhiều companies gọi role khác (BI Engineer, Data Engineer) nhưng làm AE work
 
 ### Top Companies tuyển AE/dbt
@@ -393,10 +434,12 @@ Theo [dbt Labs State of Analytics Engineering 2025-2026](https://www.getdbt.com/
 | Infinite Lambda (VN) | Analytics Engineer | dbt + BQ/Snowflake |
 | Holistics | Analytics Engineer | dbt + Holistics platform |
 | Grab | Analytics Engineer | dbt + BigQuery |
-| MoMo | Data Engineer (AE work) | dbt + Redshift |
+| MoMo | Data Engineer (AE work) | dbt + cloud DW |
 | Techcombank | BI/Analytics Engineer | dbt + Redshift + Airflow |
 | Shopee | Data Analyst (modeling) | dbt-like + BigQuery |
 | Remote global | AE (full-remote VN) | dbt + Snowflake + Fivetran |
+
+> Cột Stack là tổng hợp tham khảo, mỗi team một khác và có thể đã đổi. Luôn kiểm tra JD mới nhất.
 
 ### JD mẫu — Analytics Engineer (Remote, global)
 
@@ -421,12 +464,12 @@ Compensation: $2,000-4,000 USD/month (remote for global client)
 = 50-100 triệu VND
 ```
 
-### Hiring Trends
+### Hiring Trends (2026-2027)
 
 | Trend | Impact |
 |---|---|
-| dbt certification demand | Must-have for serious AE candidates |
-| Remote work boom | VN AE can work for EU/US companies |
+| dbt certification | Helps your CV stand out; the project still decides |
+| Remote work | VN AE can work for EU/US companies |
 | AI + AE convergence | Context engineering = new skill |
 | Data contracts emerging | AE owns interface definitions |
 | Semantic layer standardization | MetricFlow/Cube.js knowledge valuable |
@@ -439,7 +482,7 @@ Compensation: $2,000-4,000 USD/month (remote for global client)
 
 ### Template A: Part-time (2h/ngày) — DA transitioning to AE
 
-**20 tuần plan (xem chi tiết tại ROADMAP-SWITCH-DA-TO-AE.md)**
+**Bản rút gọn 20 tuần (bản 24 tuần chi tiết hơn: [ROADMAP-SWITCH-DA-TO-AE.md](./ROADMAP-SWITCH-DA-TO-AE.md))**
 
 | Tuần | Focus (2h/ngày weekday + 3h weekend) | Milestone |
 |---|---|---|

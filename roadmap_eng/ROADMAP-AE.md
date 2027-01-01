@@ -1,6 +1,25 @@
 # 🔧 Analytics Engineer (AE) — Career Roadmap
 
+<p align="center">
+  <img src="../assets/en/role-ae.svg" alt="Analytics Engineer: the data refinery" width="100%">
+</p>
+
+<p align="center">
+  <a href="../techstack/fundamentals/SQL.md"><img src="../assets/logos/postgresql.svg" alt="SQL" height="44"></a>&nbsp;
+  <a href="../techstack/transformation/DBT.md"><img src="../assets/logos/dbt.svg" alt="dbt" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/GIT.md"><img src="../assets/logos/git.svg" alt="Git" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/PYTHON.md"><img src="../assets/logos/python.svg" alt="Python" height="44"></a>&nbsp;
+  <a href="../techstack/orchestration/AIRFLOW.md"><img src="../assets/logos/airflow.svg" alt="Apache Airflow" height="44"></a>&nbsp;
+  <a href="../techstack/storage/REDSHIFT.md"><img src="../assets/logos/redshift.svg" alt="Amazon Redshift" height="44"></a>&nbsp;
+  <a href="../techstack/storage/BIGQUERY.md"><img src="../assets/logos/bigquery.svg" alt="BigQuery" height="44"></a>&nbsp;
+  <a href="../techstack/storage/CLOUD-DW.md"><img src="../assets/logos/snowflake.svg" alt="Snowflake" height="44"></a>
+</p>
+
 > *Analytics Engineer is the newest role in the data world — born out of real pain. In the past, DAs wrote ad-hoc queries and DEs built pipelines — nobody owned the layer in between. The result? Inconsistent metrics, duplicated logic, bugs caught too late. AE emerged to solve exactly that problem. If Data Engineers build the pipes and Data Analysts find the gold at the end of the pipe — then Analytics Engineers are the ones who build the refinery: turning raw ore into pure gold, with quality control, process, and documentation. AE is the youngest role in data, but it's becoming the "backbone" of every modern data team. You don't just write SQL — you build the system the whole organization trusts.*
+
+<!-- -->
+
+> 💬 **Personal view:** Everything here is based on my own experience and perspective, and doesn't represent every point of view. If it doesn't match yours, please just let it slide, haha 😄
 
 ## 1. Role Overview
 
@@ -48,7 +67,7 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 | Skill | Intern | Fresher | Junior | Mid | Senior |
 |---|:---:|:---:|:---:|:---:|:---:|
 | SQL | Basics | JOINs, CTEs, Window fn | Optimization, advanced | Architecture-aware | Design patterns |
-| dbt | - | Project structure, models | Tests, docs, sources | Macros, packages, incremental | Framework design, custom materializations |
+| dbt | - | Models, sources, basic tests | Incremental, macros, packages | Testing strategy, slim CI | Framework design, custom materializations |
 | Data Modeling | - | Star schema concept | Kimball, SCD | Data Vault, advanced patterns | Enterprise modeling |
 | Python | Basics | Scripting | dbt packages, automation | Testing frameworks | Platform tools |
 | Git & CI/CD | - | Commit, push | Branching, PR | Pipeline design | GitOps strategy |
@@ -57,6 +76,7 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 | Semantic Layer | - | - | Use metrics | Design MetricFlow/Cube | Enterprise metrics |
 | Orchestration (Airflow) | - | - | Understand DAGs | Configure, troubleshoot | Design patterns |
 | Data Governance | - | - | Docs, lineage | Ownership, classification | Framework design |
+| Coding with AI | Ask to understand errors | Draft models and tests | AI writes, you review and test | Semantic layer, metadata for AI agents | Team-wide AI standards, access control |
 
 ### Soft Skills
 
@@ -74,6 +94,10 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 
 > The AE journey is like constructing a building: first you pour the SQL + dbt foundation, then you erect the testing + CI/CD framework, and only then do you start designing the architecture. Don't rush into Data Vault when you can't yet write an incremental model that runs correctly. Solid foundation > fancy patterns. And remember: "dbt is just SQL" — but the discipline around it is what changes the game.
 
+<p align="center">
+  <img src="../assets/en/journey-ae.svg" alt="Four learning stages from Intern to Senior" width="100%">
+</p>
+
 ### Phase 1: Foundation (Intern → Fresher) — 0-6 months
 
 **Goal:** SQL mastery, dbt basics, understand data pipeline
@@ -82,8 +106,8 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 |---|---|---|
 | 1-3 | SQL deep-dive: JOINs, window fn, CTEs, subqueries | 30+ practice queries |
 | 4-6 | Git workflow: branches, PRs, merge conflicts | Collaborative project |
-| 7-9 | dbt fundamentals: models, sources, refs, fresh | dbt Learn certificate |
-| 10-12 | Data warehouse concepts: facts, dimensions, star schema | Model diagram |
+| 7-9 | Data warehouse concepts: facts, dimensions, star schema | Model diagram |
+| 10-12 | dbt fundamentals: models, sources, refs, freshness | dbt Learn certificate |
 | 13-16 | dbt testing: schema tests, data tests, custom tests | Test suite |
 | 17-20 | dbt docs: descriptions, docs blocks, lineage | Documented project |
 | 21-24 | Mini project: build staging + marts layer from raw | Portfolio piece #1 |
@@ -108,7 +132,7 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 | Month | Topic | Output |
 |---|---|---|
 | 1-2 | Advanced modeling: Data Vault 2.0, activity schema | Pattern library |
-| 3-4 | Semantic layer: MetricFlow, dbt metrics, Cube.js | Metrics layer |
+| 3-4 | Semantic layer: dbt Semantic Layer (MetricFlow), Cube | Metrics layer |
 | 5-6 | Performance: warehouse-specific optimization | Performance playbook |
 | 7-8 | Orchestration: Airflow/Dagster + dbt integration | Production pipeline |
 | 9-10 | Data governance: lineage, catalog, quality SLAs | Governance setup |
@@ -136,10 +160,9 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 
 | Course | Platform | Level | Link |
 |---|---|---|---|
-| dbt Fundamentals | dbt Learn | Beginner | [Link](https://courses.getdbt.com/courses/fundamentals) |
-| dbt Advanced Materializations | dbt Learn | Mid | [Link](https://courses.getdbt.com/courses/advanced-materializations) |
-| Jinja, Macros, Packages | dbt Learn | Mid | [Link](https://courses.getdbt.com/courses/jinja-macros-packages) |
-| Analytics Engineering with dbt | Udemy | Beginner-Mid | [Link](https://www.udemy.com/course/complete-dbt-data-build-tool-bootcamp/) |
+| dbt Fundamentals | dbt Learn | Beginner | [Link](https://learn.getdbt.com/courses/dbt-fundamentals) |
+| dbt Advanced Materializations | dbt Learn | Mid | [Link](https://learn.getdbt.com/courses/advanced-materializations) |
+| Jinja, Macros, Packages | dbt Learn | Mid | [Link](https://learn.getdbt.com/courses/jinja-macros-packages) |
 | Data Warehouse Fundamentals | Udemy | Beginner | [Link](https://www.udemy.com/course/data-warehouse-fundamentals-for-beginners/) |
 | The Complete dbt Bootcamp | Udemy | All | [Link](https://www.udemy.com/course/complete-dbt-data-build-tool-bootcamp/) |
 | Data Engineering Zoomcamp | DataTalks.Club | All (Free) | [Link](https://github.com/DataTalksClub/data-engineering-zoomcamp) |
@@ -160,9 +183,9 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 
 | Cert | Organization | Value |
 |---|---|---|
-| dbt Analytics Engineering Certification | dbt Labs | ⭐⭐ Must-have |
+| [dbt Analytics Engineering Certification](https://www.getdbt.com/certifications/analytics-engineer-certification-exam) | dbt Labs | ⭐⭐ Recommended. Based on dbt 1.11: 65 questions, 2 hours, 65% to pass, USD 200 |
 | Snowflake SnowPro Core | Snowflake | Cloud DW |
-| AWS Data Analytics Specialty | AWS | Cloud platform |
+| [AWS Certified Data Engineer – Associate](https://aws.amazon.com/certification/certified-data-engineer-associate/) | AWS | Cloud platform |
 | Google Professional Data Engineer | GCP | Platform breadth |
 | Astronomer Certification (Airflow) | Astronomer | Orchestration |
 
@@ -176,7 +199,7 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 | Locally Optimistic | [locallyoptimistic.com](https://locallyoptimistic.com/) |
 | The Analytics Engineering Roundup (newsletter) | Substack |
 | analyticsengineering.com | [analyticsengineering.com](https://www.analyticsengineering.com/) |
-| State of Analytics Engineering (annual report) | [getdbt.com/resources](https://www.getdbt.com/resources/state-of-analytics-engineering-2025) |
+| State of Analytics Engineering 2026 (annual report) | [getdbt.com/resources](https://www.getdbt.com/resources/state-of-analytics-engineering-2026) |
 
 ### Communities
 
@@ -257,7 +280,11 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 
 ## 7. Salary Benchmark (VN Market 2025-2026)
 
-> AE is the most "scarce" role in data in Vietnam right now. Low supply, high demand — meaning you have bargaining power. But salary only reflects your true value when you have a portfolio to prove it. A dbt cert + a solid GitHub repo = endless interview invitations. Invest 3-6 months seriously, and the ROI will be crystal clear.
+> Few people combine SQL, modeling and engineering habits, so AEs have some leverage in negotiations. But the pay only comes with proof: a dbt repo that runs, with tests and CI, and the ability to explain why you designed it that way. A cert helps your CV stand out; it does not replace the project.
+
+<p align="center">
+  <img src="../assets/en/salary-ae.svg" alt="Salary range by level" width="100%">
+</p>
 
 | Level | YoE | Salary Range (VND/month) | Note |
 |---|---|---|---|
@@ -268,7 +295,17 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 | Senior | 4-7+ | 45-90 million | Platform strategy |
 | Staff/Principal | 7+ | 65-130+ million | Org-wide influence |
 
-> *AE is the newest role in data with extremely low supply → a salary premium of 20-40% over DA at the same level. dbt certification is a strong signal. Banking/fintech/e-commerce pay the highest.*
+> *By the tables in this roadmap set, an AE earns about 25–40% more than a DA at Junior and Mid. At Senior the gap in the tables is larger (about 60%), but no large survey confirms the Senior AE range.*
+
+### Market cross-check (checked Jan 2027)
+
+| Source | Comparison group | Published range (million VND/month) |
+|---|---|---|
+| [INDA](https://indaacademy.vn/cau-chuyen-nganh-data/muc-luong-analytics-engineer/) (training center, reference figures) | Analytics Engineer: Junior / Mid / Senior–Lead | 15–25 / 25–40 / 40–70+ |
+| [CareerLink May 2026](https://www.careerlink.vn/cam-nang-viec-lam/tu-van-nghe-nghiep/nhu-cau-tuyen-dung-data-engineer) | Data Engineer: Junior / Mid / Senior / Lead | 15–25 / 25–45 / 40–70 / 60–120 |
+| ITviec 2025–2026, via [TechData](https://techdata.ai/muc-luong-data-engineer-2026-va-du-bao-2027-cloud-ai-va-data-platform-dang-day-gia-tri-nghe-ky-su-du-lieu-len-dau/) | Data Engineer median, 3–4 yrs | 56.9 |
+
+> **How to read this:** The lower part of each range matches the market; the upper part is more optimistic. Expect Mid above 40–45 million and Senior above 70 million only at tech companies, foreign companies or remote jobs. No large Vietnamese survey separates AE yet.
 
 ---
 
@@ -286,11 +323,11 @@ AE Senior ─┬─→ Staff/Principal AE
 
 ---
 
-## 9. AE in 2026 and Beyond
+## 9. AE in 2027 and Beyond
 
-> In 2026, AEs no longer just write SQL — they design systems for both humans and AI to consume. The future waits for no one. AI is changing how we code, test, and even design models. If you start now, you'll be the one shaping this role — not the one chasing it. "dbt changed the game once. Context engineering is changing it again."
+> Today, AEs no longer just write SQL — they design systems for both humans and AI to consume. The future waits for no one. AI is changing how we code, test, and even design models. If you start now, you'll be the one shaping this role — not the one chasing it. "dbt changed the game once. Context engineering is changing it again."
 
-According to the [dbt Labs State of Analytics Engineering 2025-2026](https://www.getdbt.com/resources/state-of-analytics-engineering-2025):
+Based on the [dbt Labs State of Analytics Engineering 2026](https://www.getdbt.com/resources/state-of-analytics-engineering-2026) and the past year's tooling changes:
 
 ### 3 new responsibilities of AE
 
@@ -300,13 +337,16 @@ According to the [dbt Labs State of Analytics Engineering 2025-2026](https://www
 
 ### AI impact
 
-- 72% of AEs already use AI-assisted coding (copilot, AI PR review)
+- 72% of the 363 respondents **prioritize** AI-assisted coding, but only 24% prioritize AI for managing pipelines. Code gets written faster, while testing and monitoring are still on you
 - AI handles boilerplate → AE focuses on design & governance
 - New: **Context Engineering** — design models for AI consumption
 
 ### Key trends
 
-- Semantic layer adoption growing strongly
+- **dbt v2.0 (Fusion)** went GA on September 14, 2026, with v1.x still alongside. dbt Labs and Fivetran completed their merger on June 1, 2026
+- **SQLMesh** moved to the Linux Foundation (March 2026) and is an open-source option worth knowing besides dbt
+- **Airflow 2** reached end of life on April 22, 2026; learn Airflow 3
+- Semantic layer adoption growing
 - Data contracts between domains
 - Shift from model production → system design
 - Data quality = product quality
@@ -361,7 +401,7 @@ According to the [dbt Labs State of Analytics Engineering 2025-2026](https://www
 
 | Time | Activity | Tools |
 |---|---|---|
-| 8:00 | Review: dbt Cloud job failures across 5 domains | dbt Cloud |
+| 8:00 | Review: dbt platform job failures across 5 domains | dbt platform |
 | 8:30 | Design: data contract between payment & customer domains | YAML, Notion |
 | 9:30 | Architecture decision: mono-repo vs multi-repo for data mesh | Miro |
 | 10:30 | Implement: custom materialization for slowly-updating dims | Jinja, Python |
@@ -383,7 +423,8 @@ According to the [dbt Labs State of Analytics Engineering 2025-2026](https://www
 ### AE Demand in Vietnam (2025-2026)
 
 - AE is the **newest** role in data — JDs appeared ~2022 in Vietnam
-- Extremely low supply → **premium salary** compared to DA/DE at the same YoE
+- Few candidates have the full skill set → pay is usually higher than DA at the same YoE, and close to DE
+- A survey published on December 24, 2026 found that **57.9%** of IT companies plan to scale back hiring of people with 0–2 years of experience, 17.6% are keeping numbers but making AI proficiency mandatory, and only 5.4% are hiring more ([VietnamNet](https://vietnamnet.vn/en/ai-pushes-nearly-60-of-vietnam-s-it-firms-to-cut-entry-level-hiring-2588045.html)). This covers IT as a whole, not data roles specifically. So moving into AE from DA/BI/DE is usually easier than entering as a fresher
 - Many companies use a different role title (BI Engineer, Data Engineer) but do AE work
 
 ### Top Companies Hiring AE/dbt
@@ -393,10 +434,12 @@ According to the [dbt Labs State of Analytics Engineering 2025-2026](https://www
 | Infinite Lambda (VN) | Analytics Engineer | dbt + BQ/Snowflake |
 | Holistics | Analytics Engineer | dbt + Holistics platform |
 | Grab | Analytics Engineer | dbt + BigQuery |
-| MoMo | Data Engineer (AE work) | dbt + Redshift |
+| MoMo | Data Engineer (AE work) | dbt + cloud DW |
 | Techcombank | BI/Analytics Engineer | dbt + Redshift + Airflow |
 | Shopee | Data Analyst (modeling) | dbt-like + BigQuery |
 | Remote global | AE (full-remote VN) | dbt + Snowflake + Fivetran |
+
+> The Stack column is a rough summary: it varies by team and may have changed. Always check the latest JD.
 
 ### Sample JD — Analytics Engineer (Remote, global)
 
@@ -421,12 +464,12 @@ Compensation: $2,000-4,000 USD/month (remote for global client)
 = 50-100 million VND
 ```
 
-### Hiring Trends
+### Hiring Trends (2026-2027)
 
 | Trend | Impact |
 |---|---|
-| dbt certification demand | Must-have for serious AE candidates |
-| Remote work boom | VN AE can work for EU/US companies |
+| dbt certification | Helps your CV stand out; the project still decides |
+| Remote work | VN AE can work for EU/US companies |
 | AI + AE convergence | Context engineering = new skill |
 | Data contracts emerging | AE owns interface definitions |
 | Semantic layer standardization | MetricFlow/Cube.js knowledge valuable |
@@ -439,7 +482,7 @@ Compensation: $2,000-4,000 USD/month (remote for global client)
 
 ### Template A: Part-time (2h/day) — DA transitioning to AE
 
-**20-week plan (see details in ROADMAP-SWITCH-DA-TO-AE.md)**
+**Condensed 20-week plan (a more detailed 24-week version: [ROADMAP-SWITCH-DA-TO-AE.md](./ROADMAP-SWITCH-DA-TO-AE.md))**
 
 | Week | Focus (2h/day weekday + 3h weekend) | Milestone |
 |---|---|---|
