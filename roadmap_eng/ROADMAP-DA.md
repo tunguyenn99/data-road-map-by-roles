@@ -280,8 +280,9 @@
 | [CareerLink 2026](https://www.careerlink.vn/cam-nang-luong/muc-luong-data-analyst/) | Fresher / 1–3 yrs / Senior / Lead | 10–15 / 15–25 / 25–40 / 40–60 |
 | [Talent Hunter](https://talenthunter.asia/blog/salary-insights/luong-data-analyst-va-data-scientist-tai-viet-nam) | Junior 1–2 yrs / Mid 2–4 yrs | 15–25 / 25–40 |
 | ITviec 2025–2026, via [TechData](https://techdata.ai/muc-luong-data-analyst-2026-va-du-bao-2027-ai-dang-thay-doi-gia-tri-cua-nghe-phan-tich-du-lieu/) | Median of a combined DA, Data Scientist and BI group: 1–2 yrs / 5–8 yrs | 23.8 / 42.5 |
+| [2026 job ads](../research/README.en.md#10-advertised-salaries) (my own collection) | Combined DA + BI: Junior / Mid / Senior, median floor to 75th-percentile ceiling | 12–30 / 17–43 / 30–65 |
 
-> **How to read this:** Fresher and Junior match the market. Mid matches too, though TopCV sits in the lower half. Senior was lowered from 35–70 to 28–55 million (Jan 2027) because the two general-market sources stop at around 36–40 million. Expect the part above 40 million only at tech, fintech or foreign companies. Lead/Principal is unchanged, but CareerLink lists only 40–60 million for Lead.
+> **How to read this:** Fresher and Junior match the market. Mid matches too, though TopCV sits in the lower half. Senior was lowered from 35–70 to 28–55 million (Jan 2027) because the two general-market sources stop at around 36–40 million. Expect the part above 40 million only at tech, fintech or foreign companies. Lead/Principal is unchanged, but CareerLink lists only 40–60 million for Lead. The 2026 job ads tell the same story: the median Senior ceiling for DA/BI is 40 million (19 offers).
 
 ---
 
@@ -366,6 +367,18 @@ DA Senior ─┬─→ Analytics Manager → Head of Analytics
 - **Demand is still growing:** Data/AI/ML postings rose 42.1% and Python 36.1% year over year ([ITviec Q3/2025](https://itviec.com/blog/vietnam-it-job-market-q3-2025-shifting-skill-requirements/)). The Q2/2025 figure was 64%
 - **The entry door is narrower:** A survey published on December 24, 2026 found that **57.9%** of IT companies plan to scale back hiring of people with 0–2 years of experience, 17.6% are keeping numbers but making AI proficiency mandatory, and only 5.4% are hiring more ([VietnamNet](https://vietnamnet.vn/en/ai-pushes-nearly-60-of-vietnam-s-it-firms-to-cut-entry-level-hiring-2588045.html)). This covers IT as a whole, not data roles specifically.
 - **What it means for you:** DA is still a familiar way into data, but "I know SQL and can build a dashboard" is no longer enough. A fresher portfolio should have 1–2 projects where you defined the problem yourself, and show how you verify what AI writes
+
+### What the 2026 job ads say
+
+<p align="center">
+  <img src="../research/images/en/05-roadmap-skills.svg" alt="Top skills in DA, BI, BI Engineer and AE ads" width="100%">
+</p>
+
+- **1,149 Data Analyst ads**, third after AI Engineer and Data Engineer. HCMC 53%, Hanoi 40%.
+- **Most requested skills:** SQL 76%, Power BI 63%, Python 58%, statistics 45%, Tableau 41%, Excel 38%. GenAI appears in only 11% of ads.
+- **Entry level:** 20% of ads take an Intern, Fresher or Junior, the widest door among the data roles I counted. But across the whole dataset, 82% of ads tagged "Fresher" ask for 2 or more years, so read the requirements instead of filtering by tag.
+
+> I collected these ads myself and extracted the numbers automatically. 93% come from LinkedIn, so treat them as a reference. Method, charts and limits are in the [market report](../research/README.en.md).
 
 ### Top Companies Hiring DAs in VN
 

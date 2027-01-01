@@ -271,7 +271,7 @@
 | Fresher | 0-1 | 8-15 triệu | Basic dashboarding |
 | Junior | 1-2 | 13-25 triệu | Independent delivery |
 | Mid | 2-4 | 22-45 triệu | Complex solutions |
-| Senior | 4-7+ | 40-75 triệu | Platform strategy |
+| Senior | 4-7+ | 30-65 triệu | Platform strategy |
 | Lead/Manager | 7+ | 55-110+ triệu | Team + Architecture |
 
 > *Power BI demand cao nhất tại VN (banking, enterprise). Tableau phổ biến ở MNCs. Looker/Metabase growing trong startups.*
@@ -282,8 +282,9 @@
 |---|---|---|
 | [Talent Hunter](https://talenthunter.asia/blog/salary-insights/luong-data-analyst-va-data-scientist-tai-viet-nam) | BI Analyst level Mid (DA Mid cùng nguồn: 25–40) | 28–42 |
 | ITviec 2025–2026, dẫn qua [TechData](https://techdata.ai/muc-luong-data-analyst-2026-va-du-bao-2027-ai-dang-thay-doi-gia-tri-cua-nghe-phan-tich-du-lieu/) | Trung vị nhóm gộp DA, Data Scientist, BI: 1–2 năm / 5–8 năm | 23,8 / 42,5 |
+| [Tin tuyển dụng 2026](../research/README.md#10-lương-công-bố) (mình tự thu thập) | Nhóm gộp DA + BI: Junior / Mid / Senior, từ sàn trung vị tới trần phân vị 75 | 12–30 / 17–43 / 30–65 |
 
-> **Cách đọc:** Mid khớp. Chúng tôi chưa tìm được nguồn công khai tách riêng BI cho Fresher, Senior và Lead tại VN, nên các dòng đó vẫn là ước tính. Nếu đàm phán, hãy xem thêm bảng đối chiếu ở [ROADMAP-DA](./ROADMAP-DA.md).
+> **Cách đọc:** Mid khớp. Senior đã được hạ từ 40–75 xuống 30–65 triệu (01/2027) theo tin tuyển dụng: trần trung vị của nhóm DA/BI là 40 triệu, và phần trên 50 triệu chỉ nên kỳ vọng ở công ty trả cao. Mẫu Senior chỉ có 19 mức lương. Fresher và Lead chưa có nguồn nào đủ mẫu tách riêng BI, nên vẫn là ước tính. Nếu đàm phán, hãy xem thêm bảng đối chiếu ở [ROADMAP-DA](./ROADMAP-DA.md).
 
 ---
 
@@ -360,6 +361,18 @@ BI Senior ─┬─→ BI Manager → Head of BI/Analytics
 ## 10. Vietnam Job Market Analysis
 
 > Power BI rất phổ biến ở banking VN. Nếu bạn target banking/enterprise, học Power BI trước và cân nhắc PL-300. Nếu bạn thích startup/fintech, Looker hoặc Metabase + dbt sẽ relevant hơn. Chọn tool theo target market, không theo trend.
+
+### Số liệu từ tin tuyển dụng 2026
+
+<p align="center">
+  <img src="../research/images/vi/05-roadmap-skills.svg" alt="Top kỹ năng trong tin tuyển DA, BI, BI Engineer và AE" width="100%">
+</p>
+
+- **261 tin BI Analyst/Developer.** TP.HCM chiếm 63%, Hà Nội 31%.
+- **Kỹ năng hay gặp nhất:** SQL 84%, Power BI 71%, làm việc với stakeholder 61%, data modeling 53%, Python 52%, Excel 41%, Tableau 28%.
+- **Cửa vào:** chỉ 11% tin nhận Intern, Fresher hoặc Junior, hẹp hơn Data Analyst (20%). Vào từ vị trí DA trước là một đường thực tế.
+
+> Số này do mình tự thu thập và trích tự động, 93% từ LinkedIn, nên chỉ xem là tham khảo. Cách làm, biểu đồ và giới hạn nằm ở [báo cáo thị trường](../research/README.md).
 
 ### Top Companies tuyển BI tại VN
 

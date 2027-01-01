@@ -265,7 +265,7 @@
 
 ## 7. Salary Benchmark (VN Market 2025-2026)
 
-> BI Engineer là "sweet spot" về salary — technical depth cao hơn BI Developer, nhưng không cần deep Spark/Kafka như Data Engineer. dbt skill là differentiator lớn nhất tại VN. Bộ ba dbt, cloud data warehouse và Airflow là tổ hợp hay gặp trong JD, nên ưu tiên học trước.
+> BI Engineer là "sweet spot" về salary — technical depth cao hơn BI Developer, nhưng không cần deep Spark/Kafka như Data Engineer. Tin mang đúng title "BI Engineer" đòi SQL, data modeling và Power BI trước tiên. dbt và Airflow ít được nhắc ở title này, nhưng là thứ mở thêm cửa sang Data Engineer và Analytics Engineer.
 
 <p align="center">
   <img src="../assets/vi/salary-bi-engineer.svg" alt="Biểu đồ khoảng lương theo level" width="100%">
@@ -277,10 +277,10 @@
 | Fresher | 0-1 | 10-18 triệu | SQL + basic tools |
 | Junior | 1-2 | 15-28 triệu | dbt + pipeline |
 | Mid | 2-4 | 25-50 triệu | Architecture |
-| Senior | 4-7+ | 45-85 triệu | Platform ownership |
+| Senior | 4-7+ | 35-80 triệu | Platform ownership |
 | Lead/Principal | 7+ | 60-120+ triệu | Strategy + team |
 
-> *Theo bảng của bộ roadmap này, BI Engineer cao hơn BI Developer khoảng 11–15% từ Junior tới Senior, nhờ technical depth. dbt là kỹ năng tạo khác biệt rõ nhất.*
+> *Theo bảng của bộ roadmap này, BI Engineer cao hơn BI Developer khoảng 12–13% ở Junior và Mid, khoảng 20% ở Senior, nhờ technical depth.*
 
 ### Đối chiếu với thị trường (kiểm tra 01/2027)
 
@@ -289,8 +289,9 @@
 | [CareerLink 05/2026](https://www.careerlink.vn/cam-nang-viec-lam/tu-van-nghe-nghiep/nhu-cau-tuyen-dung-data-engineer) | Data Engineer: Junior / Mid / Senior / Lead | 15–25 / 25–45 / 40–70 / 60–120 |
 | ITviec 2025–2026, dẫn qua [TechData](https://techdata.ai/muc-luong-data-engineer-2026-va-du-bao-2027-cloud-ai-va-data-platform-dang-day-gia-tri-nghe-ky-su-du-lieu-len-dau/) | Trung vị Data Engineer: toàn bộ / 3–4 năm | 41,3 / 56,9 |
 | TopCV, dẫn qua [TechData](https://techdata.ai/muc-luong-data-engineer-2026-va-du-bao-2027-cloud-ai-va-data-platform-dang-day-gia-tri-nghe-ky-su-du-lieu-len-dau/) | Khoảng phổ biến của Data Engineer | 20–30 |
+| [Tin tuyển dụng 2026](../research/README.md#10-lương-công-bố) (mình tự thu thập) | Nhóm gộp DE + AE + BI Engineer: Junior / Mid / Senior, từ sàn trung vị tới trần phân vị 75 | 13–29 / 20–60 / 35–78 |
 
-> **Cách đọc:** Không có nguồn nào tách riêng "BI Engineer" tại VN, nên bảng trên so với Data Engineer, nghề gần nhất về kỹ năng. Junior, Mid và Lead khớp. Senior của chúng tôi cao hơn CareerLink ở phần trên 70 triệu.
+> **Cách đọc:** Không có nguồn nào tách riêng "BI Engineer" tại VN, nên bảng trên so với Data Engineer, nghề gần nhất về kỹ năng. Junior, Mid và Lead khớp. Senior đã được hạ từ 45–85 xuống 35–80 triệu (01/2027) theo tin tuyển dụng (50 mức lương, hầu hết là Data Engineer): trần trung vị là 60 triệu. Phần trên 70 triệu vẫn cao hơn CareerLink.
 
 ---
 
@@ -355,6 +356,18 @@ BI Engineer Senior ─┬─→ Staff/Principal BI Engineer
 ## 10. Vietnam Job Market Analysis
 
 > "BI Engineer" tại VN thường ẩn dưới nhiều title: "Analytics Engineer", "Data Engineer (BI)", hoặc đơn giản là "BI Developer" nhưng JD đòi dbt + Airflow. Đọc kỹ JD, đừng chỉ nhìn title. Nếu thấy "dbt + warehouse + CI/CD" — đó là BI Engineer job.
+
+### Số liệu từ tin tuyển dụng 2026
+
+<p align="center">
+  <img src="../research/images/vi/05-roadmap-skills.svg" alt="Top kỹ năng trong tin tuyển DA, BI, BI Engineer và AE" width="100%">
+</p>
+
+- **Chỉ 28 trong 7.140 tin mang đúng title "BI Engineer".** Hãy tìm thêm "Data Engineer" (1.568 tin), "BI Developer" và "Analytics Engineer". Với 28 tin, các tỷ lệ dưới đây chỉ là gợi ý.
+- **Kỹ năng hay gặp nhất:** SQL 93%, data modeling 75%, Power BI 64%, ETL/ELT 50%, Python 43%.
+- **dbt và Airflow mỗi thứ chỉ có ở 7% tin BI Engineer**, nhưng ở Data Engineer là 24% và 43%, ở Analytics Engineer là 52% và 22%. Học chúng để mở rộng lựa chọn, sau khi đã chắc SQL, modeling và một BI tool.
+
+> Số này do mình tự thu thập và trích tự động, 93% từ LinkedIn, nên chỉ xem là tham khảo. Cách làm, biểu đồ và giới hạn nằm ở [báo cáo thị trường](../research/README.md).
 
 ### Top Companies tuyển BI Engineer tại VN
 

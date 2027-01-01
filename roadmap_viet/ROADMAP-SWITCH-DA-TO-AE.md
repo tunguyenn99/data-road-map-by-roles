@@ -342,7 +342,7 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 
 ## 9. Salary Comparison: DA vs AE (VN 2025-2026)
 
-> Spoiler: AE trả nhiều hơn DA ở mọi level. Theo ước tính của bộ roadmap này, chênh lệch khoảng 25–40% ở Junior và Mid, do ít ứng viên và yêu cầu kỹ thuật cao hơn. Ngay cả khi bạn lateral move (cùng salary), bạn vẫn mở thêm được hướng đi kỹ thuật cho 1-2 năm tiếp theo.
+> Spoiler: AE trả nhiều hơn DA ở mọi level. Theo ước tính của bộ roadmap này, chênh lệch khoảng 25–45% từ Junior tới Senior, do ít ứng viên và yêu cầu kỹ thuật cao hơn. Ngay cả khi bạn lateral move (cùng salary), bạn vẫn mở thêm được hướng đi kỹ thuật cho 1-2 năm tiếp theo.
 
 <p align="center">
   <img src="../assets/vi/salary-switch.svg" alt="So sánh khoảng lương DA và AE" width="100%">
@@ -352,13 +352,13 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 |---|---|---|---|
 | Junior | 12-22 triệu | 15-30 triệu | +25-36% |
 | Mid | 20-40 triệu | 28-55 triệu | +38-40% |
-| Senior | 28-55 triệu | 45-90 triệu | khoảng +60%, chưa chắc chắn |
+| Senior | 28-55 triệu | 35-80 triệu | +25-45%, chưa chắc chắn |
 
 > *AE premium do: lower supply, higher technical bar, direct infrastructure impact.*
 
 <!-- -->
 
-> Đối chiếu thị trường (01/2027): Senior DA đã được hạ theo nguồn công khai, còn phần trên của Mid/Senior AE vẫn cao hơn các nguồn phổ thông. Vì vậy đừng dùng mức +60% ở Senior làm kỳ vọng khi chuyển nghề. Xem bảng nguồn ở [ROADMAP-DA mục 7](./ROADMAP-DA.md) và [ROADMAP-AE mục 7](./ROADMAP-AE.md) trước khi đàm phán.
+> Đối chiếu thị trường (01/2027): Senior DA và Senior AE đều đã được hạ theo nguồn công khai và [tin tuyển dụng 2026](../research/README.md). Phần trên của Mid/Senior AE vẫn cao hơn các nguồn phổ thông, và chỉ có 1 tin Senior AE ghi lương, nên đừng coi mức chênh ở Senior là chắc chắn khi chuyển nghề. Xem bảng nguồn ở [ROADMAP-DA mục 7](./ROADMAP-DA.md) và [ROADMAP-AE mục 7](./ROADMAP-AE.md) trước khi đàm phán.
 
 ---
 
@@ -418,6 +418,19 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 ## 11. Vietnam Job Market: DA → AE transition
 
 > Thị trường đầu 2027 chuộng người đã có kinh nghiệm hơn người mới, và đó là lợi thế của bạn: một DA hiểu domain banking/fintech, có thêm dbt và thói quen kỹ sư, dễ thuyết phục hơn một fresher chỉ có cert. Con đường ít rủi ro nhất thường là làm việc của AE ngay trong công ty hiện tại trước, rồi mới đổi title.
+
+### Khoảng cách kỹ năng trong tin tuyển dụng 2026
+
+| Kỹ năng | Tin DA | Tin AE | Khoảng cách |
+|---|---|---|---|
+| dbt | 8% | 52% | +44 điểm |
+| Data modeling | 31% | 69% | +38 điểm |
+| ETL/ELT | 17% | 46% | +29 điểm |
+| Git | 4% | 31% | +27 điểm |
+| Python | 58% | 74% | +16 điểm |
+| SQL | 76% | 91% | +15 điểm |
+
+> Bảng này cho bạn thứ tự ưu tiên: dbt và modeling trước, rồi ETL và Git. Tính trên 1.149 tin DA và 88 tin AE, cách làm ở [báo cáo thị trường](../research/README.md).
 
 ### Công ty VN có việc gần với AE (tham khảo, kiểm tra JD mới nhất)
 

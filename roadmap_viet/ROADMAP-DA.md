@@ -280,8 +280,9 @@
 | [CareerLink 2026](https://www.careerlink.vn/cam-nang-luong/muc-luong-data-analyst/) | Fresher / 1–3 năm / Senior / Lead | 10–15 / 15–25 / 25–40 / 40–60 |
 | [Talent Hunter](https://talenthunter.asia/blog/salary-insights/luong-data-analyst-va-data-scientist-tai-viet-nam) | Junior 1–2 năm / Mid 2–4 năm | 15–25 / 25–40 |
 | ITviec 2025–2026, dẫn qua [TechData](https://techdata.ai/muc-luong-data-analyst-2026-va-du-bao-2027-ai-dang-thay-doi-gia-tri-cua-nghe-phan-tich-du-lieu/) | Trung vị nhóm gộp DA, Data Scientist, BI: 1–2 năm / 5–8 năm | 23,8 / 42,5 |
+| [Tin tuyển dụng 2026](../research/README.md#10-lương-công-bố) (mình tự thu thập) | Nhóm gộp DA + BI: Junior / Mid / Senior, từ sàn trung vị tới trần phân vị 75 | 12–30 / 17–43 / 30–65 |
 
-> **Cách đọc:** Fresher và Junior khớp thị trường. Mid khớp, nhưng TopCV nằm ở nửa dưới. Senior đã được hạ từ 35–70 xuống 28–55 triệu (01/2027), vì hai nguồn phổ thông dừng ở khoảng 36–40 triệu. Phần trên 40 triệu chỉ nên kỳ vọng ở công ty công nghệ, fintech hoặc công ty nước ngoài. Lead/Principal giữ nguyên, nhưng CareerLink chỉ ghi 40–60 triệu cho Lead.
+> **Cách đọc:** Fresher và Junior khớp thị trường. Mid khớp, nhưng TopCV nằm ở nửa dưới. Senior đã được hạ từ 35–70 xuống 28–55 triệu (01/2027), vì hai nguồn phổ thông dừng ở khoảng 36–40 triệu. Phần trên 40 triệu chỉ nên kỳ vọng ở công ty công nghệ, fintech hoặc công ty nước ngoài. Lead/Principal giữ nguyên, nhưng CareerLink chỉ ghi 40–60 triệu cho Lead. Tin tuyển dụng 2026 cho cùng bức tranh: trần trung vị của Senior nhóm DA/BI là 40 triệu (19 mức lương).
 
 ---
 
@@ -366,6 +367,18 @@ DA Senior ─┬─→ Analytics Manager → Head of Analytics
 - **Nhu cầu vẫn tăng:** tin tuyển Data/AI/ML tăng 42,1% và Python tăng 36,1% so với cùng kỳ ([ITviec Q3/2025](https://itviec.com/blog/vietnam-it-job-market-q3-2025-shifting-skill-requirements/)). Quý 2/2025 là 64%
 - **Cửa vào hẹp lại:** Khảo sát đăng ngày 24/12/2026: **57,9%** công ty IT định giảm tuyển người 0–2 năm kinh nghiệm, 17,6% giữ nguyên số lượng nhưng bắt buộc biết dùng AI, chỉ 5,4% tuyển thêm ([VietnamNet](https://vietnamnet.vn/en/ai-pushes-nearly-60-of-vietnam-s-it-firms-to-cut-entry-level-hiring-2588045.html)). Đây là số của ngành IT nói chung, không riêng data.
 - **Nghĩa là gì với bạn:** DA vẫn là lối vào data quen thuộc, nhưng "biết SQL và làm được dashboard" không còn đủ. Hồ sơ fresher nên có 1–2 project tự định nghĩa bài toán, và cho thấy bạn kiểm chứng kết quả AI viết như thế nào
+
+### Số liệu từ tin tuyển dụng 2026
+
+<p align="center">
+  <img src="../research/images/vi/05-roadmap-skills.svg" alt="Top kỹ năng trong tin tuyển DA, BI, BI Engineer và AE" width="100%">
+</p>
+
+- **1.149 tin Data Analyst**, đứng thứ ba sau AI Engineer và Data Engineer. TP.HCM 53%, Hà Nội 40%.
+- **Kỹ năng hay gặp nhất:** SQL 76%, Power BI 63%, Python 58%, thống kê 45%, Tableau 41%, Excel 38%. GenAI mới có ở 11% tin.
+- **Cửa vào:** 20% tin nhận Intern, Fresher hoặc Junior, rộng nhất trong các nghề data mình đếm. Nhưng 82% tin gắn nhãn "Fresher" trên toàn bộ dữ liệu lại đòi từ 2 năm kinh nghiệm, nên hãy đọc phần yêu cầu thay vì chỉ lọc theo nhãn.
+
+> Số này do mình tự thu thập và trích tự động, 93% từ LinkedIn, nên chỉ xem là tham khảo. Cách làm, biểu đồ và giới hạn nằm ở [báo cáo thị trường](../research/README.md).
 
 ### Top Companies tuyển DA tại VN
 

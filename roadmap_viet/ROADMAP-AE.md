@@ -292,10 +292,10 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 | Fresher | 0-1 | 10-18 triệu | dbt basics |
 | Junior | 1-2 | 15-30 triệu | Independent models |
 | Mid | 2-4 | 28-55 triệu | Architecture ownership |
-| Senior | 4-7+ | 45-90 triệu | Platform strategy |
+| Senior | 4-7+ | 35-80 triệu | Platform strategy |
 | Staff/Principal | 7+ | 65-130+ triệu | Org-wide influence |
 
-> *Theo bảng của bộ roadmap này, AE cao hơn DA cùng level khoảng 25–40% ở Junior và Mid. Ở Senior, chênh lệch trong bảng lớn hơn (khoảng 60%), nhưng mức Senior AE chưa có khảo sát lớn nào xác nhận.*
+> *Theo bảng của bộ roadmap này, AE cao hơn DA cùng level khoảng 25–45% từ Junior tới Senior. Mức Senior AE chưa có khảo sát lớn nào xác nhận.*
 
 ### Đối chiếu với thị trường (kiểm tra 01/2027)
 
@@ -304,8 +304,9 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 | [INDA](https://indaacademy.vn/cau-chuyen-nganh-data/muc-luong-analytics-engineer/) (trung tâm đào tạo, số tham khảo) | Analytics Engineer: Junior / Mid / Senior–Lead | 15–25 / 25–40 / 40–70+ |
 | [CareerLink 05/2026](https://www.careerlink.vn/cam-nang-viec-lam/tu-van-nghe-nghiep/nhu-cau-tuyen-dung-data-engineer) | Data Engineer: Junior / Mid / Senior / Lead | 15–25 / 25–45 / 40–70 / 60–120 |
 | ITviec 2025–2026, dẫn qua [TechData](https://techdata.ai/muc-luong-data-engineer-2026-va-du-bao-2027-cloud-ai-va-data-platform-dang-day-gia-tri-nghe-ky-su-du-lieu-len-dau/) | Trung vị Data Engineer 3–4 năm | 56,9 |
+| [Tin tuyển dụng 2026](../research/README.md#10-lương-công-bố) (mình tự thu thập) | Nhóm gộp DE + AE + BI Engineer: Junior / Mid / Senior, từ sàn trung vị tới trần phân vị 75 | 13–29 / 20–60 / 35–78 |
 
-> **Cách đọc:** Phần dưới của mỗi khoảng khớp thị trường, phần trên thì lạc quan hơn: Mid trên 40–45 triệu và Senior trên 70 triệu chỉ nên kỳ vọng ở công ty công nghệ, công ty nước ngoài hoặc remote. Chưa có khảo sát lớn nào ở VN tách riêng AE.
+> **Cách đọc:** Phần dưới của mỗi khoảng khớp thị trường, phần trên thì lạc quan hơn: Mid trên 40–45 triệu và Senior trên 70 triệu chỉ nên kỳ vọng ở công ty công nghệ, công ty nước ngoài hoặc remote. Senior đã được hạ từ 45–90 xuống 35–80 triệu (01/2027) theo tin tuyển dụng nhóm Data Engineer và AE, có trần trung vị 60 triệu. Nhóm này chỉ có 1 tin Senior AE ghi lương, và chưa có khảo sát lớn nào ở VN tách riêng AE.
 
 ---
 
@@ -426,6 +427,18 @@ Dựa trên [dbt Labs State of Analytics Engineering 2026](https://www.getdbt.co
 - Ít ứng viên đủ kỹ năng → lương thường cao hơn DA cùng YoE, gần với DE
 - Khảo sát đăng ngày 24/12/2026: **57,9%** công ty IT định giảm tuyển người 0–2 năm kinh nghiệm, 17,6% giữ nguyên số lượng nhưng bắt buộc biết dùng AI, chỉ 5,4% tuyển thêm ([VietnamNet](https://vietnamnet.vn/en/ai-pushes-nearly-60-of-vietnam-s-it-firms-to-cut-entry-level-hiring-2588045.html)). Đây là số của ngành IT nói chung, không riêng data. Vì vậy, vào AE từ DA/BI/DE thường dễ hơn vào thẳng từ fresher
 - Nhiều companies gọi role khác (BI Engineer, Data Engineer) nhưng làm AE work
+
+### Số liệu từ tin tuyển dụng 2026
+
+<p align="center">
+  <img src="../research/images/vi/05-roadmap-skills.svg" alt="Top kỹ năng trong tin tuyển DA, BI, BI Engineer và AE" width="100%">
+</p>
+
+- **88 tin mang title "Analytics Engineer"**, khoảng 1,2% tổng số. TP.HCM chiếm 64%. Title còn hiếm, nên hãy tìm cả "Data Engineer" có nhắc dbt.
+- **Kỹ năng hay gặp nhất:** SQL 91%, Python 74%, data modeling 69%, Power BI 53%, dbt 52%, Git 31%. Gần một nửa số tin không nhắc dbt, vì vậy SQL và modeling vẫn là nền.
+- **Cửa vào:** chỉ 5% tin nhận Fresher hoặc Junior, và không có tin Intern nào. Đi từ DA, BI hoặc DE sang là đường thực tế hơn.
+
+> Số này do mình tự thu thập và trích tự động, 93% từ LinkedIn, nên chỉ xem là tham khảo. Cách làm, biểu đồ và giới hạn nằm ở [báo cáo thị trường](../research/README.md).
 
 ### Top Companies tuyển AE/dbt
 

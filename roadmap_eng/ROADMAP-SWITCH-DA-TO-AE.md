@@ -342,7 +342,7 @@ Analytics Engineer is the natural evolution of DA because:
 
 ## 9. Salary Comparison: DA vs AE (VN 2025-2026)
 
-> Spoiler: AE pays more than DA at every level. By the estimates in this roadmap set, the gap is about 25–40% at Junior and Mid, because candidates are fewer and the technical bar is higher. Even if you make a lateral move (same salary), you open up a technical path for the next 1-2 years.
+> Spoiler: AE pays more than DA at every level. By the estimates in this roadmap set, the gap is about 25–45% from Junior to Senior, because candidates are fewer and the technical bar is higher. Even if you make a lateral move (same salary), you open up a technical path for the next 1-2 years.
 
 <p align="center">
   <img src="../assets/en/salary-switch.svg" alt="DA and AE salary ranges compared" width="100%">
@@ -352,13 +352,13 @@ Analytics Engineer is the natural evolution of DA because:
 |---|---|---|---|
 | Junior | 12-22 million | 15-30 million | +25-36% |
 | Mid | 20-40 million | 28-55 million | +38-40% |
-| Senior | 28-55 million | 45-90 million | about +60%, uncertain |
+| Senior | 28-55 million | 35-80 million | +25-45%, uncertain |
 
 > *AE premium due to: lower supply, higher technical bar, direct infrastructure impact.*
 
 <!-- -->
 
-> Market cross-check (Jan 2027): Senior DA was lowered to fit public sources, while the upper part of the Mid/Senior AE ranges still runs above general-market sources. So don't count on the +60% at Senior when you switch. See the source tables in [ROADMAP-DA section 7](./ROADMAP-DA.md) and [ROADMAP-AE section 7](./ROADMAP-AE.md) before negotiating.
+> Market cross-check (Jan 2027): both Senior DA and Senior AE were lowered to fit public sources and the [2026 job ads](../research/README.en.md). The upper part of the Mid/Senior AE ranges still runs above general-market sources, and only 1 Senior AE ad states pay, so don't treat the Senior gap as certain when you switch. See the source tables in [ROADMAP-DA section 7](./ROADMAP-DA.md) and [ROADMAP-AE section 7](./ROADMAP-AE.md) before negotiating.
 
 ---
 
@@ -418,6 +418,19 @@ Analytics Engineer is the natural evolution of DA because:
 ## 11. Vietnam Job Market: DA → AE transition
 
 > In early 2027 the market favors experienced people over newcomers, and that works for you: a DA who knows the banking/fintech domain and adds dbt plus engineering habits is more convincing than a fresher with only a cert. The lowest-risk route is usually to do AE work inside your current company first, then change the title.
+
+### Skill Gap in the 2026 Job Ads
+
+| Skill | DA ads | AE ads | Gap |
+|---|---|---|---|
+| dbt | 8% | 52% | +44 pts |
+| Data modeling | 31% | 69% | +38 pts |
+| ETL/ELT | 17% | 46% | +29 pts |
+| Git | 4% | 31% | +27 pts |
+| Python | 58% | 74% | +16 pts |
+| SQL | 76% | 91% | +15 pts |
+
+> This gives you an order of priority: dbt and modeling first, then ETL and Git. Based on 1,149 DA ads and 88 AE ads; the method is in the [market report](../research/README.en.md).
 
 ### VN companies with AE-like work (for reference, check the latest JDs)
 

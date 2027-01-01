@@ -292,10 +292,10 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 | Fresher | 0-1 | 10-18 million | dbt basics |
 | Junior | 1-2 | 15-30 million | Independent models |
 | Mid | 2-4 | 28-55 million | Architecture ownership |
-| Senior | 4-7+ | 45-90 million | Platform strategy |
+| Senior | 4-7+ | 35-80 million | Platform strategy |
 | Staff/Principal | 7+ | 65-130+ million | Org-wide influence |
 
-> *By the tables in this roadmap set, an AE earns about 25–40% more than a DA at Junior and Mid. At Senior the gap in the tables is larger (about 60%), but no large survey confirms the Senior AE range.*
+> *By the tables in this roadmap set, an AE earns about 25–45% more than a DA from Junior to Senior. No large survey confirms the Senior AE range.*
 
 ### Market cross-check (checked Jan 2027)
 
@@ -304,8 +304,9 @@ Ingestion, Platform          Transform, Model, Test              Analysis, Insig
 | [INDA](https://indaacademy.vn/cau-chuyen-nganh-data/muc-luong-analytics-engineer/) (training center, reference figures) | Analytics Engineer: Junior / Mid / Senior–Lead | 15–25 / 25–40 / 40–70+ |
 | [CareerLink May 2026](https://www.careerlink.vn/cam-nang-viec-lam/tu-van-nghe-nghiep/nhu-cau-tuyen-dung-data-engineer) | Data Engineer: Junior / Mid / Senior / Lead | 15–25 / 25–45 / 40–70 / 60–120 |
 | ITviec 2025–2026, via [TechData](https://techdata.ai/muc-luong-data-engineer-2026-va-du-bao-2027-cloud-ai-va-data-platform-dang-day-gia-tri-nghe-ky-su-du-lieu-len-dau/) | Data Engineer median, 3–4 yrs | 56.9 |
+| [2026 job ads](../research/README.en.md#10-advertised-salaries) (my own collection) | Combined DE + AE + BI Engineer: Junior / Mid / Senior, median floor to 75th-percentile ceiling | 13–29 / 20–60 / 35–78 |
 
-> **How to read this:** The lower part of each range matches the market; the upper part is more optimistic. Expect Mid above 40–45 million and Senior above 70 million only at tech companies, foreign companies or remote jobs. No large Vietnamese survey separates AE yet.
+> **How to read this:** The lower part of each range matches the market; the upper part is more optimistic. Expect Mid above 40–45 million and Senior above 70 million only at tech companies, foreign companies or remote jobs. Senior was lowered from 45–90 to 35–80 million (Jan 2027) based on Data Engineer and AE job ads, whose median ceiling is 60 million. Only 1 Senior AE ad in that group states pay, and no large Vietnamese survey separates AE yet.
 
 ---
 
@@ -426,6 +427,18 @@ Based on the [dbt Labs State of Analytics Engineering 2026](https://www.getdbt.c
 - Few candidates have the full skill set → pay is usually higher than DA at the same YoE, and close to DE
 - A survey published on December 24, 2026 found that **57.9%** of IT companies plan to scale back hiring of people with 0–2 years of experience, 17.6% are keeping numbers but making AI proficiency mandatory, and only 5.4% are hiring more ([VietnamNet](https://vietnamnet.vn/en/ai-pushes-nearly-60-of-vietnam-s-it-firms-to-cut-entry-level-hiring-2588045.html)). This covers IT as a whole, not data roles specifically. So moving into AE from DA/BI/DE is usually easier than entering as a fresher
 - Many companies use a different role title (BI Engineer, Data Engineer) but do AE work
+
+### What the 2026 job ads say
+
+<p align="center">
+  <img src="../research/images/en/05-roadmap-skills.svg" alt="Top skills in DA, BI, BI Engineer and AE ads" width="100%">
+</p>
+
+- **88 ads carry the title "Analytics Engineer"**, about 1.2% of the total. HCMC has 64%. The title is still rare, so also search "Data Engineer" ads that mention dbt.
+- **Most requested skills:** SQL 91%, Python 74%, data modeling 69%, Power BI 53%, dbt 52%, Git 31%. Nearly half the ads never mention dbt, so SQL and modeling are still the base.
+- **Entry level:** only 5% of ads take a Fresher or Junior, and none take an Intern. Moving over from DA, BI or DE is the more realistic route.
+
+> I collected these ads myself and extracted the numbers automatically. 93% come from LinkedIn, so treat them as a reference. Method, charts and limits are in the [market report](../research/README.en.md).
 
 ### Top Companies Hiring AE/dbt
 

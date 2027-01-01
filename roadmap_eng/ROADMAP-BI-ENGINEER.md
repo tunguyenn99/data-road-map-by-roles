@@ -265,7 +265,7 @@
 
 ## 7. Salary Benchmark (VN Market 2025-2026)
 
-> BI Engineer is the "sweet spot" for salary — higher technical depth than a BI Developer, but without needing the deep Spark/Kafka of a Data Engineer. The dbt skill is the biggest differentiator in Vietnam. dbt, a cloud data warehouse and Airflow are a combination you'll often see in JDs, so learn those three first.
+> BI Engineer is the "sweet spot" for salary — higher technical depth than a BI Developer, but without needing the deep Spark/Kafka of a Data Engineer. Ads with the exact title "BI Engineer" ask for SQL, data modeling and Power BI first. dbt and Airflow are rarely mentioned under this title, but they open more doors into Data Engineer and Analytics Engineer roles.
 
 <p align="center">
   <img src="../assets/en/salary-bi-engineer.svg" alt="Salary range by level" width="100%">
@@ -277,10 +277,10 @@
 | Fresher | 0-1 | 10-18 million | SQL + basic tools |
 | Junior | 1-2 | 15-28 million | dbt + pipeline |
 | Mid | 2-4 | 25-50 million | Architecture |
-| Senior | 4-7+ | 45-85 million | Platform ownership |
+| Senior | 4-7+ | 35-80 million | Platform ownership |
 | Lead/Principal | 7+ | 60-120+ million | Strategy + team |
 
-> *By the tables in this roadmap set, a BI Engineer earns about 11–15% more than a BI Developer from Junior to Senior, thanks to the technical depth. dbt is the clearest differentiator.*
+> *By the tables in this roadmap set, a BI Engineer earns about 12–13% more than a BI Developer at Junior and Mid, and about 20% more at Senior, thanks to the technical depth.*
 
 ### Market cross-check (checked Jan 2027)
 
@@ -289,8 +289,9 @@
 | [CareerLink May 2026](https://www.careerlink.vn/cam-nang-viec-lam/tu-van-nghe-nghiep/nhu-cau-tuyen-dung-data-engineer) | Data Engineer: Junior / Mid / Senior / Lead | 15–25 / 25–45 / 40–70 / 60–120 |
 | ITviec 2025–2026, via [TechData](https://techdata.ai/muc-luong-data-engineer-2026-va-du-bao-2027-cloud-ai-va-data-platform-dang-day-gia-tri-nghe-ky-su-du-lieu-len-dau/) | Data Engineer median: overall / 3–4 yrs | 41.3 / 56.9 |
 | TopCV, via [TechData](https://techdata.ai/muc-luong-data-engineer-2026-va-du-bao-2027-cloud-ai-va-data-platform-dang-day-gia-tri-nghe-ky-su-du-lieu-len-dau/) | Common Data Engineer range | 20–30 |
+| [2026 job ads](../research/README.en.md#10-advertised-salaries) (my own collection) | Combined DE + AE + BI Engineer: Junior / Mid / Senior, median floor to 75th-percentile ceiling | 13–29 / 20–60 / 35–78 |
 
-> **How to read this:** No source separates "BI Engineer" in Vietnam, so this compares against Data Engineer, the closest role by skill set. Junior, Mid and Lead match. Our Senior range runs above CareerLink beyond 70 million.
+> **How to read this:** No source separates "BI Engineer" in Vietnam, so this compares against Data Engineer, the closest role by skill set. Junior, Mid and Lead match. Senior was lowered from 45–85 to 35–80 million (Jan 2027) based on job ads (50 offers, almost all Data Engineer): the median ceiling is 60 million. The part above 70 million is still higher than CareerLink.
 
 ---
 
@@ -355,6 +356,18 @@ BI Engineer Senior ─┬─→ Staff/Principal BI Engineer
 ## 10. Vietnam Job Market Analysis
 
 > "BI Engineer" in Vietnam often hides under many titles: "Analytics Engineer", "Data Engineer (BI)", or simply "BI Developer" but with a JD demanding dbt + Airflow. Read the JD carefully, don't just look at the title. If you see "dbt + warehouse + CI/CD" — that's a BI Engineer job.
+
+### What the 2026 job ads say
+
+<p align="center">
+  <img src="../research/images/en/05-roadmap-skills.svg" alt="Top skills in DA, BI, BI Engineer and AE ads" width="100%">
+</p>
+
+- **Only 28 of 7,140 ads carry the exact title "BI Engineer".** Also search "Data Engineer" (1,568 ads), "BI Developer" and "Analytics Engineer". With 28 ads, the percentages below are only a hint.
+- **Most requested skills:** SQL 93%, data modeling 75%, Power BI 64%, ETL/ELT 50%, Python 43%.
+- **dbt and Airflow each appear in just 7% of BI Engineer ads**, but in 24% and 43% of Data Engineer ads, and 52% and 22% of Analytics Engineer ads. Learn them to widen your options, once SQL, modeling and one BI tool are solid.
+
+> I collected these ads myself and extracted the numbers automatically. 93% come from LinkedIn, so treat them as a reference. Method, charts and limits are in the [market report](../research/README.en.md).
 
 ### Top Companies Hiring BI Engineers in Vietnam
 

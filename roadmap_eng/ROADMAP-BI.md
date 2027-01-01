@@ -271,7 +271,7 @@
 | Fresher | 0-1 | 8-15 million | Basic dashboarding |
 | Junior | 1-2 | 13-25 million | Independent delivery |
 | Mid | 2-4 | 22-45 million | Complex solutions |
-| Senior | 4-7+ | 40-75 million | Platform strategy |
+| Senior | 4-7+ | 30-65 million | Platform strategy |
 | Lead/Manager | 7+ | 55-110+ million | Team + Architecture |
 
 > *Power BI has the highest demand in VN (banking, enterprise). Tableau is popular at MNCs. Looker/Metabase are growing in startups.*
@@ -282,8 +282,9 @@
 |---|---|---|
 | [Talent Hunter](https://talenthunter.asia/blog/salary-insights/luong-data-analyst-va-data-scientist-tai-viet-nam) | Mid-level BI Analyst (Mid DA in the same source: 25–40) | 28–42 |
 | ITviec 2025–2026, via [TechData](https://techdata.ai/muc-luong-data-analyst-2026-va-du-bao-2027-ai-dang-thay-doi-gia-tri-cua-nghe-phan-tich-du-lieu/) | Median of a combined DA, Data Scientist and BI group: 1–2 yrs / 5–8 yrs | 23.8 / 42.5 |
+| [2026 job ads](../research/README.en.md#10-advertised-salaries) (my own collection) | Combined DA + BI: Junior / Mid / Senior, median floor to 75th-percentile ceiling | 12–30 / 17–43 / 30–65 |
 
-> **How to read this:** Mid matches. We found no public Vietnamese source that separates BI for Fresher, Senior and Lead, so those rows remain estimates. When negotiating, also check the cross-check table in [ROADMAP-DA](./ROADMAP-DA.md).
+> **How to read this:** Mid matches. Senior was lowered from 40–75 to 30–65 million (Jan 2027) based on job ads: the median ceiling for DA/BI is 40 million, and you should expect the part above 50 million only at high-paying companies. The Senior sample has just 19 offers. No source has enough data to separate BI for Fresher and Lead, so those rows remain estimates. When negotiating, also check the cross-check table in [ROADMAP-DA](./ROADMAP-DA.md).
 
 ---
 
@@ -360,6 +361,18 @@ BI Senior ─┬─→ BI Manager → Head of BI/Analytics
 ## 10. Vietnam Job Market Analysis
 
 > Power BI is very common in VN banking. If you target banking/enterprise, learn Power BI first and consider PL-300. If you prefer startups/fintech, Looker or Metabase + dbt will be more relevant. Choose your tool based on your target market, not the trend.
+
+### What the 2026 job ads say
+
+<p align="center">
+  <img src="../research/images/en/05-roadmap-skills.svg" alt="Top skills in DA, BI, BI Engineer and AE ads" width="100%">
+</p>
+
+- **261 BI Analyst/Developer ads.** HCMC has 63%, Hanoi 31%.
+- **Most requested skills:** SQL 84%, Power BI 71%, stakeholder work 61%, data modeling 53%, Python 52%, Excel 41%, Tableau 28%.
+- **Entry level:** only 11% of ads take an Intern, Fresher or Junior, a narrower door than Data Analyst (20%). Starting as a DA first is a realistic route into BI.
+
+> I collected these ads myself and extracted the numbers automatically. 93% come from LinkedIn, so treat them as a reference. Method, charts and limits are in the [market report](../research/README.en.md).
 
 ### Top Companies Hiring BI in VN
 
