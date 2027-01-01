@@ -1,5 +1,10 @@
 # 🌐 Google Analytics 4 & Web Scraping — Learning Guide
 
+<p>
+  <img src="../../assets/logos/google-analytics.svg" alt="Google Analytics 4" height="64">
+  <img src="../../assets/logos/selenium.svg" alt="Selenium" height="64">
+</p>
+
 ## Tổng quan
 
 Guide này gồm 2 phần:

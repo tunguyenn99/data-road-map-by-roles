@@ -1,5 +1,9 @@
 # 🐳 Docker — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/docker.svg" alt="Docker" height="64">
+</p>
+
 ## Tổng quan
 
 Docker là containerization platform. Đóng gói ứng dụng + dependencies vào container chạy consistent trên mọi môi trường. Trong data: chạy Airflow, dbt, OpenMetadata locally.
@@ -87,41 +91,41 @@ docker run my-data-app
 ### Docker Compose (multi-container)
 
 ```yaml
-# docker-compose.yml — Airflow local dev
-version: '3.8'
+# docker-compose.yml — Airflow 3 local dev (không dùng cho production)
 services:
   postgres:
-    image: postgres:14
+    image: postgres:16
     environment:
       POSTGRES_USER: airflow
       POSTGRES_PASSWORD: airflow
       POSTGRES_DB: airflow
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "airflow"]
+      interval: 5s
+      retries: 10
     volumes:
       - postgres_data:/var/lib/postgresql/data
 
-  airflow-webserver:
-    image: apache/airflow:2.8.0
+  airflow:
+    image: apache/airflow:3.4.1
+    # standalone = api-server + scheduler + dag-processor + triggerer trong 1 container
+    command: standalone
     depends_on:
-      - postgres
+      postgres:
+        condition: service_healthy
     environment:
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
+      AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_ALL_ADMINS: "true"   # bỏ màn đăng nhập, chỉ dùng trên máy cá nhân
     ports:
       - "8080:8080"
-    volumes:
-      - ./dags:/opt/airflow/dags
-
-  airflow-scheduler:
-    image: apache/airflow:2.8.0
-    depends_on:
-      - postgres
-    environment:
-      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
     volumes:
       - ./dags:/opt/airflow/dags
 
 volumes:
   postgres_data:
 ```
+
+> Airflow 3 thay `webserver` bằng `api-server` và tách `dag-processor` thành service riêng. Muốn tách từng service như production, dùng [file compose chính thức](https://airflow.apache.org/docs/apache-airflow/stable/howto/docker-compose/index.html).
 
 ```bash
 docker compose up -d          # Start all services
@@ -162,7 +166,7 @@ docker run -d --network data-network --name app my-app
 
 ### Bài tập
 
-1. Create docker-compose for Airflow (webserver + scheduler + DB)
+1. Create docker-compose for Airflow 3 (api-server + scheduler + dag-processor + DB)
 2. Multi-stage build for dbt project
 3. Set up local OpenMetadata with Docker
 4. Network: Python app connecting to PostgreSQL container

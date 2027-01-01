@@ -1,5 +1,9 @@
 # 📉 Tableau — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/tableau.svg" alt="Tableau" height="64">
+</p>
+
 ## Tổng quan
 
 Tableau là BI/visualization platform mạnh, nổi tiếng về khả năng tạo visualizations đẹp và tương tác cao. Phổ biến ở MNCs, e-commerce, tech companies tại VN.
@@ -50,7 +54,7 @@ Customer Segment = IF [Revenue] > 10000 THEN "High" ELSE "Low" END
 |---|---|---|
 | Tableau Free Training | [tableau.com/learn](https://www.tableau.com/learn/training) | Free |
 | Tableau Public Gallery | [public.tableau.com](https://public.tableau.com/app/discover) | Free |
-| Tableau Desktop Specialist Prep | [tableau.com/learn/certification](https://www.tableau.com/learn/certification/desktop-specialist) | Paid |
+| Tableau Desktop Foundations Prep (tên cũ: Desktop Specialist) | [trailhead.salesforce.com](https://trailhead.salesforce.com/credentials/tableaudesktopfoundations) | Paid |
 
 ---
 
@@ -184,7 +188,7 @@ ETL in Tableau:
 | Resource | Link | Type |
 |---|---|---|
 | Tableau Server Admin | [help.tableau.com](https://help.tableau.com/current/server/en-us/admin.htm) | Free |
-| Tableau Embedding API | [tableau.github.io](https://tableau.github.io/embedding-api-v3-guide/) | Free |
+| Tableau Embedding API | [help.tableau.com](https://help.tableau.com/current/api/embedding_api/en-us/index.html) | Free |
 | The Big Book of Dashboards | Steve Wexler | Paid |
 | Information Dashboard Design | Stephen Few | Paid |
 

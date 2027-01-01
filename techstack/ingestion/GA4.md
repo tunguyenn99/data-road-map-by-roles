@@ -1,5 +1,9 @@
 # 📈 Google Analytics 4 (GA4) — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/google-analytics.svg" alt="Google Analytics 4" height="64">
+</p>
+
 ## Tổng quan
 
 **Google Analytics 4** là web/app analytics platform của Google, thay thế Universal Analytics. GA4 dùng event-based model (mọi interaction = event), hỗ trợ cross-platform tracking (web + app), và tích hợp mạnh với BigQuery.
@@ -248,10 +252,10 @@ WHERE event_name = 'page_view'
 LIMIT 100;
 ```
 
-### Looker Studio Integration
+### Data Studio Integration
 
 ```text
-1. Looker Studio > New Report > Add Data
+1. Data Studio > New Report > Add Data
 2. Choose "Google Analytics" connector
 3. Select GA4 property
 4. Build dashboard:
@@ -267,7 +271,7 @@ LIMIT 100;
 1. **Custom events** — Implement 5 custom events (signup, search, download, share, error)
 2. **Audiences** — Create 3 audiences, use in Explorations to compare
 3. **BigQuery export** — Enable export, write 5 SQL queries on GA4 data
-4. **Dashboard** — Build Looker Studio dashboard from GA4 data
+4. **Dashboard** — Build Data Studio dashboard from GA4 data
 
 ### Resources
 

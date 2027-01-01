@@ -1,5 +1,9 @@
 # 🐍 dlt (data load tool) — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/dlt.png" alt="dlt" height="64">
+</p>
+
 ## Tổng quan
 
 **dlt** là Python-first ELT library — chỉ cần `pip install dlt` là có thể build data pipelines. Không cần infrastructure riêng, không cần UI phức tạp. dlt tự động handle schema evolution, typing, và incremental loading.
@@ -480,7 +484,7 @@ load_info = pipeline.run(source)
 - 📖 [Custom Destinations](https://dlthub.com/docs/dlt-ecosystem/destinations/destination)
 - 📖 [REST API Source](https://dlthub.com/docs/dlt-ecosystem/verified-sources/rest_api)
 - 📖 [State & Incremental](https://dlthub.com/docs/general-usage/state)
-- 💻 [dlt Examples](https://github.com/dlt-hub/dlt/tree/devel/docs/examples)
+- 💻 [dlt Examples](https://dlthub.com/docs/examples)
 
 ---
 

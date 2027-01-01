@@ -1,8 +1,12 @@
-# 📊 Looker Studio — Learning Guide (Beginner → Advanced)
+# 📊 Data Studio (Looker Studio) — Learning Guide (Beginner → Advanced)
+
+<p>
+  <img src="../../assets/logos/looker.svg" alt="Looker" height="64">
+</p>
 
 ## Tổng quan
 
-**Looker Studio** (trước đây là Google Data Studio) là công cụ BI/visualization miễn phí của Google. Cho phép kết nối nhiều data sources, tạo interactive reports và dashboards chia sẻ dễ dàng.
+**Data Studio** (tên cũ: Looker Studio, 2022–04/2026) là công cụ BI/visualization miễn phí của Google. Cho phép kết nối nhiều data sources, tạo interactive reports và dashboards chia sẻ dễ dàng.
 
 **Use cases:**
 
@@ -12,6 +16,8 @@
 - Embedded analytics
 
 **Ai dùng:** Data Analysts, Marketing Analysts, Business Users, Product Managers
+
+> **Cập nhật 01/2027:** Google đổi tên Looker Studio về lại **Data Studio** từ 10/04/2026, bản trả phí là **Data Studio Pro** ([thông báo](https://cloud.google.com/blog/products/data-analytics/looker-studio-is-data-studio)). JD và tài liệu cũ vẫn ghi "Looker Studio". Sản phẩm **Looker** (LookML) là sản phẩm khác, không đổi tên.
 
 ---
 
@@ -90,9 +96,9 @@ Geo Map:
 
 ### Resources
 
-- 📖 [Looker Studio Help](https://support.google.com/looker-studio)
+- 📖 [Data Studio Help](https://support.google.com/looker-studio)
 - 📖 [Getting Started Guide](https://support.google.com/looker-studio/answer/6283323)
-- 🎬 [Google Analytics YouTube — Looker Studio](https://www.youtube.com/playlist?list=PLI5YfMzCfRtZY5FKpIMFNq8aR5dEQCpKi)
+- 🎬 [Google Analytics YouTube — Data Studio](https://www.youtube.com/playlist?list=PLI5YfMzCfRtZY5FKpIMFNq8aR5dEQCpKi)
 - 📖 [Report Gallery (templates)](https://lookerstudio.google.com/gallery)
 
 ---
@@ -213,12 +219,12 @@ function getData(request) {
 
 ## Level 3: Advanced (4–8 tuần)
 
-### Looker Studio Pro Features
+### Data Studio Pro Features
 
 ```text
 Pro features (Google Workspace):
 - Team workspaces (organize reports by team)
-- Linked Looker Studio assets (shared data sources)
+- Linked Data Studio assets (shared data sources)
 - Google Cloud admin controls
 - SLA & support
 - Scheduled delivery customization
@@ -250,7 +256,7 @@ Pro features (Google Workspace):
 ### BigQuery BI Engine Integration
 
 ```sql
--- BI Engine: in-memory acceleration cho Looker Studio
+-- BI Engine: in-memory acceleration cho Data Studio
 -- Configure trong BigQuery Console:
 -- 1. BigQuery > BI Engine > Create Reservation
 -- 2. Chọn project + region + GB capacity
@@ -267,7 +273,7 @@ WHERE creation_time > TIMESTAMP_SUB(CURRENT_TIMESTAMP(), INTERVAL 1 HOUR)
 ### Link API (programmatic report management)
 
 ```python
-# Looker Studio Link API — generate report links with pre-configured data sources
+# Data Studio Link API — generate report links with pre-configured data sources
 import urllib.parse
 
 base_url = "https://lookerstudio.google.com/reporting/create"
@@ -295,7 +301,7 @@ print(f"Report creation link: {link}")
 
 ### Resources
 
-- 📖 [Looker Studio Pro](https://cloud.google.com/looker-studio)
+- 📖 [Data Studio Pro](https://cloud.google.com/looker-studio)
 - 📖 [Embedding Reports](https://support.google.com/looker-studio/answer/7450249)
 - 📖 [Link API Reference](https://developers.google.com/looker-studio/integrate/linking-api)
 - 📖 [BI Engine Overview](https://cloud.google.com/bigquery/docs/bi-engine-intro)
@@ -306,7 +312,7 @@ print(f"Report creation link: {link}")
 
 | Tool | Type | Strengths | Weaknesses |
 |------|------|-----------|------------|
-| **Looker Studio** | Free BI | Free, Google ecosystem, easy share | Limited customization, slow |
+| **Data Studio** | Free BI | Free, Google ecosystem, easy share | Limited customization, slow |
 | **Power BI** | Enterprise BI | DAX power, Microsoft ecosystem | License cost, Windows-centric |
 | **Tableau** | Enterprise BI | Best visualizations, flexible | Expensive, heavy client |
 | **Metabase** | Open-source BI | Self-hosted, easy, SQL-friendly | Less enterprise features |
@@ -314,7 +320,7 @@ print(f"Report creation link: {link}")
 
 ### Khi nào chọn gì?
 
-- **Looker Studio** → Google ecosystem, free tier đủ dùng, sharing dễ, non-technical users
+- **Data Studio** → Google ecosystem, free tier đủ dùng, sharing dễ, non-technical users
 - **Power BI** → Microsoft/Azure stack, complex DAX calculations, enterprise governance
 - **Tableau** → Premium visualizations, complex analytics, large enterprise
 - **Metabase** → Self-hosted, developer-friendly, quick setup, embedded analytics

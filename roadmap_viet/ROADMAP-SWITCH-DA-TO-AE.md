@@ -1,6 +1,21 @@
 # 🔄 Switch từ Data Analyst → Analytics Engineer — Transition Roadmap
 
-> *Có lẽ bạn đang ngồi đó, viết query SQL giỏi hơn ai hết trong team, nhưng thấy thiếu gì đó. Metric mỗi người query một kiểu. File SQL nằm scattered. Không ai review code. Bạn tự hỏi: có cách nào tốt hơn không? Nếu bạn đang là DA và cảm thấy "mình cứ query hoài cùng một logic, sao không ai build sẵn cho mình?" — chúc mừng, bạn đang nghĩ như một Analytics Engineer. Tin tốt: 80% kỹ năng bạn cần cho AE, bạn đã có sẵn từ DA. Transition từ DA sang AE không phải nhảy sang thế giới khác — mà là đi sâu hơn vào thế giới bạn đã ở. Bạn đã có SQL, đã hiểu business, đã biết end-user cần gì. Bây giờ bạn chỉ cần thêm engineering discipline để biến những query ad-hoc thành một hệ thống đáng tin cậy.*
+<p align="center">
+  <img src="../assets/vi/role-switch.svg" alt="Cầu thang sáu bậc từ DA lên AE" width="100%">
+</p>
+
+<p align="center">
+  <a href="../techstack/fundamentals/SQL.md"><img src="../assets/logos/postgresql.svg" alt="SQL" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/GIT.md"><img src="../assets/logos/git.svg" alt="Git" height="44"></a>&nbsp;
+  <a href="../techstack/transformation/DBT.md"><img src="../assets/logos/dbt.svg" alt="dbt" height="44"></a>&nbsp;
+  <a href="../techstack/orchestration/AIRFLOW.md"><img src="../assets/logos/airflow.svg" alt="Apache Airflow" height="44"></a>
+</p>
+
+> *Có lẽ bạn đang ngồi đó, viết query SQL giỏi hơn ai hết trong team, nhưng thấy thiếu gì đó. Metric mỗi người query một kiểu. File SQL nằm scattered. Không ai review code. Bạn tự hỏi: có cách nào tốt hơn không? Nếu bạn đang là DA và cảm thấy "mình cứ query hoài cùng một logic, sao không ai build sẵn cho mình?" — chúc mừng, bạn đang nghĩ như một Analytics Engineer. Tin tốt: khoảng một nửa hành trang cho AE, bạn đã có sẵn từ DA. Transition từ DA sang AE không phải nhảy sang thế giới khác — mà là đi sâu hơn vào thế giới bạn đã ở. Bạn đã có SQL, đã hiểu business, đã biết end-user cần gì. Bây giờ bạn chỉ cần thêm engineering discipline để biến những query ad-hoc thành một hệ thống đáng tin cậy.*
+
+<!-- -->
+
+> 💬 **Góc nhìn cá nhân:** Nội dung ở đây dựa trên kinh nghiệm và góc nhìn của bản thân mình, không đại diện cho tất cả mọi quan điểm. Nếu thấy lệch so với góc nhìn của bạn thì vui lòng bỏ qua nhé, haha 😄
 
 ## 1. Tổng quan transition
 
@@ -44,6 +59,10 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 
 > 6-12 tháng nghe nhiều, nhưng thực ra mỗi tháng bạn sẽ "level up" rõ rệt. Tháng 1 bạn sợ Git, tháng 3 bạn thoải mái tạo PR, tháng 6 bạn deploy model production. Mỗi milestone nhỏ đều là chiến thắng — hãy celebrate nó. Và nhớ: bạn không bắt đầu từ zero — bạn bắt đầu từ nền tảng DA đã có. 6 tháng từ giờ, bạn có thể là người deploy dbt model đầu tiên của team.
 
+<p align="center">
+  <img src="../assets/vi/journey-switch.svg" alt="Lộ trình 12 tháng, 6 trạm dừng" width="100%">
+</p>
+
 ### Month 1-2: Git + Software Engineering Fundamentals
 
 **Mục tiêu:** Chuyển từ "write scripts" sang "write maintainable code"
@@ -59,7 +78,7 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 
 **Resources:**
 
-- [Git for Data People (free)](https://github.com/DataTalksClub/data-engineering-zoomcamp)
+- [Learn Git Branching (free, học qua hình)](https://learngitbranching.js.org/)
 - [Oh Shit, Git!?!](https://ohshitgit.com/)
 - [sqlfluff docs](https://docs.sqlfluff.com/)
 
@@ -78,9 +97,9 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 
 **Resources:**
 
-- [dbt Fundamentals (free course)](https://courses.getdbt.com/courses/fundamentals)
+- [dbt Fundamentals (free course)](https://learn.getdbt.com/courses/dbt-fundamentals)
 - [dbt Best Practices](https://docs.getdbt.com/best-practices)
-- [Jaffle Shop tutorial](https://github.com/dbt-labs/jaffle_shop)
+- [Jaffle Shop tutorial](https://github.com/dbt-labs/jaffle-shop)
 
 ### Month 5-6: Data Modeling Formal
 
@@ -116,7 +135,7 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 
 **Resources:**
 
-- [dbt-expectations package](https://github.com/calogica/dbt-expectations)
+- [dbt-expectations package](https://github.com/metaplane/dbt-expectations)
 - [dbt testing best practices](https://docs.getdbt.com/docs/build/tests)
 
 ### Month 9-10: CI/CD & Automation
@@ -237,14 +256,10 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 
 1. **Blog post / Write-up**
 
-- "How I transitioned from DA to AE"
-- Technical post về modeling decision
-- dbt tip/trick bạn discovered
+2. **dbt Certification**
 
-1. **dbt Certification**
-
-- [dbt Analytics Engineering Certification](https://www.getdbt.com/certifications/analytics-engineer-certification)
-- Strongest signal cho role transition
+- [dbt Analytics Engineering Certification](https://www.getdbt.com/certifications/analytics-engineer-certification-exam) — thi theo dbt 1.11, 200 USD
+- Tín hiệu tốt khi CV chưa có title AE, nhưng repo ở mục 1 quan trọng hơn
 
 ---
 
@@ -283,11 +298,11 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 
 ## 7. Common Challenges & Solutions
 
-> Mọi người chuyển career đều gặp obstacles — bạn không phải ngoại lệ. "Không có access production", "Company không dùng dbt", "Git scares me" — tất cả đều có solution. Quan trọng là đừng để obstacle trở thành excuse. Dưới đây là real problems và cách người đi trước đã vượt qua.
+> Mọi người chuyển career đều gặp obstacles — bạn không phải ngoại lệ. "Không có access production", "Company không dùng dbt", "Git scares me" — tất cả đều có solution. Quan trọng là đừng để obstacle trở thành excuse. Dưới đây là những vướng mắc hay gặp và cách xử lý.
 
 | Challenge | Solution |
 |---|---|
-| "Tôi không có access vào production" | Use dbt Cloud IDE (free tier) + public datasets |
+| "Tôi không có access vào production" | Dùng dbt platform (tên cũ: dbt Cloud, có gói miễn phí) + public datasets |
 | "Company không dùng dbt" | Build personal project, propose pilot |
 | "Không có mentor AE" | dbt Community Slack, Locally Optimistic |
 | "Git/CLI scares me" | Start small: commit daily, GUI first (GitHub Desktop) |
@@ -327,21 +342,33 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 
 ## 9. Salary Comparison: DA vs AE (VN 2025-2026)
 
-> Spoiler: AE trả nhiều hơn DA ở mọi level. Premium 20-40% là real — do supply thấp và technical bar cao hơn. Ngay cả khi bạn lateral move (cùng salary), growth potential AE cao hơn đáng kể trong 1-2 năm tiếp theo. Đầu tư 6 tháng transition = ROI rõ ràng trong salary và career options.
+> Spoiler: AE trả nhiều hơn DA ở mọi level. Theo ước tính của bộ roadmap này, chênh lệch khoảng 25–45% từ Junior tới Senior, do ít ứng viên và yêu cầu kỹ thuật cao hơn. Ngay cả khi bạn lateral move (cùng salary), bạn vẫn mở thêm được hướng đi kỹ thuật cho 1-2 năm tiếp theo.
+
+<p align="center">
+  <img src="../assets/vi/salary-switch.svg" alt="So sánh khoảng lương DA và AE" width="100%">
+</p>
 
 | Level | DA Salary | AE Salary | Premium |
 |---|---|---|---|
-| Junior | 12-22 triệu | 15-30 triệu | +20-35% |
-| Mid | 20-40 triệu | 28-55 triệu | +30-40% |
-| Senior | 35-70 triệu | 45-90 triệu | +25-30% |
+| Junior | 12-22 triệu | 15-30 triệu | +25-36% |
+| Mid | 20-40 triệu | 28-55 triệu | +38-40% |
+| Senior | 28-55 triệu | 35-80 triệu | +25-45%, chưa chắc chắn |
 
-> *AE premium do: lower supply, higher technical bar, direct infrastructure impact. Banking/fintech pays highest.*
+> *AE premium do: lower supply, higher technical bar, direct infrastructure impact.*
+
+<!-- -->
+
+> Đối chiếu thị trường (01/2027): Senior DA và Senior AE đều đã được hạ theo nguồn công khai và [tin tuyển dụng 2026](../research/README.md). Phần trên của Mid/Senior AE vẫn cao hơn các nguồn phổ thông, và chỉ có 1 tin Senior AE ghi lương, nên đừng coi mức chênh ở Senior là chắc chắn khi chuyển nghề. Xem bảng nguồn ở [ROADMAP-DA mục 7](./ROADMAP-DA.md) và [ROADMAP-AE mục 7](./ROADMAP-AE.md) trước khi đàm phán.
 
 ---
 
-## 11. Day-in-the-Life: Trước vs Sau transition
+## 10. Day-in-the-Life: Trước vs Sau transition
 
 > Không gì minh họa transition tốt hơn so sánh "trước vs sau." Cùng một người, cùng đam mê data — nhưng cách làm việc hoàn toàn khác. Từ "copy logic từ report cũ" sang "single source of truth, tested, deployed, monitored." Đó là sức mạnh của engineering discipline. Và cảm giác khi CI xanh, model deploy production, DA dùng data bạn model — rất khó diễn tả.
+
+<p align="center">
+  <img src="../assets/vi/before-after.svg" alt="Trước và sau khi chuyển từ DA sang AE" width="100%">
+</p>
 
 ### Trước (DA) — Typical day
 
@@ -388,11 +415,24 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 
 ---
 
-## 12. Vietnam Job Market: DA → AE transition
+## 11. Vietnam Job Market: DA → AE transition
 
-> VN market đang ở điểm "rất thuận lợi" cho DA → AE transition. Nhiều companies đang build AE team, prefer candidates có business context (từ DA) hơn pure engineers. Nếu bạn đã hiểu banking/fintech domain + thêm dbt skills, bạn là "unicorn" mà market đang tìm. Đừng đợi — timing is now.
+> Thị trường đầu 2027 chuộng người đã có kinh nghiệm hơn người mới, và đó là lợi thế của bạn: một DA hiểu domain banking/fintech, có thêm dbt và thói quen kỹ sư, dễ thuyết phục hơn một fresher chỉ có cert. Con đường ít rủi ro nhất thường là làm việc của AE ngay trong công ty hiện tại trước, rồi mới đổi title.
 
-### Companies VN đang build AE team (2025-2026)
+### Khoảng cách kỹ năng trong tin tuyển dụng 2026
+
+| Kỹ năng | Tin DA | Tin AE | Khoảng cách |
+|---|---|---|---|
+| dbt | 8% | 52% | +44 điểm |
+| Data modeling | 31% | 69% | +38 điểm |
+| ETL/ELT | 17% | 46% | +29 điểm |
+| Git | 4% | 31% | +27 điểm |
+| Python | 58% | 74% | +16 điểm |
+| SQL | 76% | 91% | +15 điểm |
+
+> Bảng này cho bạn thứ tự ưu tiên: dbt và modeling trước, rồi ETL và Git. Tính trên 1.149 tin DA và 88 tin AE, cách làm ở [báo cáo thị trường](../research/README.md).
+
+### Công ty VN có việc gần với AE (tham khảo, kiểm tra JD mới nhất)
 
 | Company | Context | Transition-friendly? |
 |---|---|---|
@@ -408,11 +448,11 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 | Scenario | Before (DA) | After (AE) | Timeline |
 |---|---|---|---|
 | Junior DA → Junior AE | 15-20tr | 18-28tr | +20-40%, 6-12 months |
-| Mid DA → Junior AE (new role) | 25-35tr | 22-30tr | Slight dip initially |
-| Mid DA → Mid AE (proven) | 25-35tr | 35-50tr | +30-40%, 12+ months |
-| Senior DA → Mid AE | 40-60tr | 40-55tr | Lateral, growth potential |
+| Mid DA → Junior AE (new role) | 25-35tr | 22-30tr | Giảm nhẹ lúc đầu |
+| Mid DA → Mid AE (proven) | 25-35tr | 35-50tr | khoảng +40%, 12+ months |
+| Senior DA → Mid AE | 40-55tr | 40-55tr | Lateral, growth potential |
 
-> **Note:** Salary dip khi switch rất hiếm nếu bạn đã có portfolio + cert. Hầu hết cases = salary increase.
+> **Note:** Hai trong bốn kịch bản trên không tăng lương ngay: Mid DA nhận title Junior AE có thể giảm nhẹ, Senior DA sang Mid AE thường đi ngang. Các con số là ước tính. Muốn tránh bị giảm, hãy có project dbt chạy được trước khi đổi việc.
 
 ### JD keywords to look for (DA → AE transition-friendly):
 
@@ -424,9 +464,9 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 
 ---
 
-## 13. Learning Schedule cho Transition
+## 12. Learning Schedule cho Transition
 
-> 6 tháng, 17h/tuần — nghe như nhiều nhưng thực ra chỉ là 2h tối + 3h weekend. Bạn vẫn đi làm DA bình thường, vẫn có cuộc sống. Key là consistency: mỗi tối mở laptop 2h, mỗi sáng commute đọc 1 blog post. 6 tháng sau bạn sẽ không nhận ra mình đã đi xa đến đâu.
+> 6 tháng, khoảng 18h/tuần: 2h mỗi tối, 3h cuối tuần, cộng 1h lẻ mỗi ngày lúc đi làm và giờ trưa. Bạn vẫn đi làm DA bình thường, vẫn có cuộc sống. Key là consistency: mỗi tối mở laptop 2h, mỗi sáng commute đọc 1 blog post. 6 tháng sau bạn sẽ không nhận ra mình đã đi xa đến đâu.
 
 ### Template: Part-time while working as DA (2h/ngày)
 
@@ -452,7 +492,7 @@ Analytics Engineer là evolution tự nhiên của DA vì:
 | 20:00-22:00 | Evening: deep learning + practice |
 | Weekend 9:00-12:00 | Project work (3h focused) |
 
-**Total: ~17h/tuần** — Đủ để transition trong 6 tháng
+**Total: ~18h/tuần** — Đủ để transition trong 6 tháng
 
 ---
 

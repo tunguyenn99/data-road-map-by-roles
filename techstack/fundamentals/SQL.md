@@ -1,5 +1,9 @@
 # 🗃️ SQL — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/postgresql.svg" alt="PostgreSQL" height="64">
+</p>
+
 ## Tổng quan
 
 SQL (Structured Query Language) là ngôn ngữ nền tảng cho mọi data role. Dùng để query, manipulate, và quản lý dữ liệu trong relational databases.

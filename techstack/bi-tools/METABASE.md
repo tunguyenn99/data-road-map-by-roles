@@ -1,5 +1,9 @@
 # 💎 Metabase — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/metabase.svg" alt="Metabase" height="64">
+</p>
+
 ## Tổng quan
 
 **Metabase** là open-source BI tool nổi tiếng với minimal setup và UX thân thiện. Cho phép business users tự tạo reports mà không cần SQL, đồng thời power users vẫn có SQL editor mạnh mẽ.
@@ -25,7 +29,7 @@
 | **Dashboard** | Collection of questions + filters |
 | **Collection** | Folder-like organization cho questions/dashboards |
 | **Model** | Curated dataset (like a virtual table) |
-| **Pulse** | Scheduled report delivery (email/Slack) |
+| **Dashboard subscription** (tên cũ: Pulse) | Scheduled report delivery (email/Slack) |
 | **Filter** | Interactive parameter cho dashboard |
 
 ### Docker Install
@@ -128,7 +132,7 @@ WHERE country = {{country}}
 - 📖 [Metabase Docs](https://www.metabase.com/docs/latest/)
 - 📖 [Getting Started](https://www.metabase.com/docs/latest/getting-started)
 - 💻 [Metabase GitHub](https://github.com/metabase/metabase)
-- 🎬 [Metabase YouTube](https://www.youtube.com/@metaborase)
+- 🎬 [Metabase YouTube](https://www.youtube.com/@metabasedata)
 
 ---
 
@@ -439,7 +443,7 @@ spec:
 - 📖 [Metabase API Reference](https://www.metabase.com/docs/latest/api-documentation)
 - 📖 [Embedding SDK](https://www.metabase.com/docs/latest/embedding/sdk/introduction)
 - 📖 [Enterprise Features](https://www.metabase.com/docs/latest/paid-features)
-- 📖 [Kubernetes Deploy](https://www.metabase.com/docs/latest/installation-and-operation/running-metabase-on-kubernetes)
+- 📖 [Installing Metabase](https://www.metabase.com/docs/latest/installation-and-operation/installing-metabase)
 - 💻 [Metabase GitHub](https://github.com/metabase/metabase)
 
 ---
@@ -451,7 +455,7 @@ spec:
 | **Metabase** | Open-source BI | Easy setup, beautiful UI, embedding | Less flexible viz, Clojure codebase |
 | **Superset** | Open-source BI | SQL Lab, custom viz, scalable | Complex setup |
 | **Redash** | Open-source | Lightweight, SQL-focused, simple | Limited viz, maintenance mode |
-| **Looker Studio** | Free SaaS | Zero setup, Google ecosystem | Limited customization |
+| **Data Studio** | Free SaaS | Zero setup, Google ecosystem | Limited customization |
 | **Lightdash** | dbt-native BI | dbt metrics, git-based | Newer, smaller ecosystem |
 
 ### Khi nào chọn gì?
@@ -459,5 +463,5 @@ spec:
 - **Metabase** → Non-technical users, quick setup, embedded analytics, beautiful defaults
 - **Superset** → Power users, SQL Lab, custom visualizations, large scale
 - **Redash** → SQL-only team, lightweight, simple dashboards
-- **Looker Studio** → Free, Google ecosystem, basic reporting
+- **Data Studio** → Free, Google ecosystem, basic reporting
 - **Lightdash** → dbt-first workflow, metrics in code, version-controlled BI

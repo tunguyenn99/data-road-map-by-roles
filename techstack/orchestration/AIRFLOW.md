@@ -1,10 +1,16 @@
 # 🌬️ Apache Airflow — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/airflow.svg" alt="Apache Airflow" height="64">
+</p>
+
 ## Tổng quan
 
 Apache Airflow là orchestration platform. Schedule, monitor, và quản lý data pipelines (DAGs). Airflow không xử lý data trực tiếp mà trigger và giám sát các tasks.
 
 **Dùng cho:** AE, BI Eng, DE
+
+> **Cập nhật 01/2027:** Airflow 2 đã hết hỗ trợ từ 22/04/2026 ([lịch phiên bản](https://airflow.apache.org/docs/apache-airflow/stable/installation/supported-versions.html)). Code trong guide này viết cho **Airflow 3**. Nếu công ty bạn vẫn chạy Airflow 2, xem [hướng dẫn nâng cấp](https://airflow.apache.org/docs/apache-airflow/stable/installation/upgrading_to_airflow3.html).
 
 ---
 
@@ -25,8 +31,9 @@ Apache Airflow là orchestration platform. Schedule, monitor, và quản lý dat
 from __future__ import annotations
 from datetime import datetime, timedelta
 from airflow import DAG
-from airflow.operators.bash import BashOperator
-from airflow.operators.python import PythonOperator
+from airflow.sdk import DAG
+from airflow.providers.standard.operators.bash import BashOperator
+from airflow.providers.standard.operators.python import PythonOperator
 
 default_args = {
     "owner": "data-team",
@@ -99,11 +106,12 @@ with DAG(
 ### Task Dependencies & Branching
 
 ```python
-from airflow.operators.python import BranchPythonOperator
-from airflow.operators.empty import EmptyOperator
+from airflow.providers.standard.operators.python import BranchPythonOperator
+from airflow.providers.standard.operators.empty import EmptyOperator
 
 def choose_branch(**context):
-    day = context["execution_date"].day_of_week
+    # Airflow 3 đã bỏ execution_date, dùng logical_date
+    day = context["logical_date"].weekday()  # Mon=0 ... Sun=6
     if day < 5:
         return "weekday_task"
     return "weekend_task"
@@ -124,22 +132,22 @@ branch >> [weekday, weekend] >> join
 
 ```python
 # Connection (stored in Airflow, not in code!)
-from airflow.hooks.base import BaseHook
+from airflow.sdk import BaseHook
 
 conn = BaseHook.get_connection("redshift_default")
 host = conn.host
 password = conn.password
 
 # Variables
-from airflow.models import Variable
+from airflow.sdk import Variable
 
-env = Variable.get("environment", default_var="sit")
+env = Variable.get("environment", default="sit")
 ```
 
 ### TaskGroups
 
 ```python
-from airflow.utils.task_group import TaskGroup
+from airflow.sdk import TaskGroup
 
 with TaskGroup("transform") as transform_group:
     task_a = BashOperator(task_id="model_a", bash_command="dbt run -s model_a")
@@ -152,8 +160,8 @@ extract >> transform_group >> load
 ### Sensors (wait for conditions)
 
 ```python
-from airflow.sensors.filesystem import FileSensor
-from airflow.sensors.external_task import ExternalTaskSensor
+from airflow.providers.standard.sensors.filesystem import FileSensor
+from airflow.providers.standard.sensors.external_task import ExternalTaskSensor
 
 # Wait for file
 wait_file = FileSensor(
@@ -220,6 +228,7 @@ dbt_project = DbtTaskGroup(
     profile_config=ProfileConfig(
         profile_name="my_project",
         target_name="dev",
+        profiles_yml_filepath="/opt/airflow/dags/dbt/project/profiles.yml",
     ),
     render_config=RenderConfig(
         test_behavior=TestBehavior.AFTER_EACH,
@@ -231,27 +240,43 @@ dbt_project = DbtTaskGroup(
 )
 ```
 
-### SLA & Alerting
+### Deadline & Alerting
+
+`sla=` và `sla_miss_callback` đã bị bỏ từ Airflow 3. Thay bằng [Deadline Alerts](https://airflow.apache.org/docs/apache-airflow/stable/howto/deadline-alerts.html) (tính năng còn ở mức experimental, cú pháp có thể đổi):
 
 ```python
-from airflow.exceptions import AirflowSensorTimeout
+from datetime import datetime, timedelta
+
+from airflow.sdk import DAG, AsyncCallback, DeadlineAlert, DeadlineReference
+from airflow.providers.slack.notifications.slack_webhook import SlackWebhookNotifier
+from airflow.providers.standard.operators.bash import BashOperator
 
 with DAG(
     dag_id="critical_pipeline",
-    sla_miss_callback=sla_alert_function,
+    schedule="0 6 * * *",
+    start_date=datetime(2026, 1, 1),
+    catchup=False,
+    # Báo Slack nếu DAG run chưa xong sau 2h kể từ lúc vào hàng đợi
+    deadline=DeadlineAlert(
+        reference=DeadlineReference.DAGRUN_QUEUED_AT,
+        interval=timedelta(hours=2),
+        callback=AsyncCallback(
+            SlackWebhookNotifier,
+            kwargs={"text": "critical_pipeline quá hạn 2h"},
+        ),
+    ),
 ) as dag:
-    
     task = BashOperator(
         task_id="critical_task",
         bash_command="dbt run -s critical_model",
-        sla=timedelta(hours=2),  # Must complete within 2h
+        execution_timeout=timedelta(hours=1),  # Giới hạn cứng cho riêng task
     )
 ```
 
 ### Custom Operators
 
 ```python
-from airflow.models import BaseOperator
+from airflow.sdk import BaseOperator
 
 class DataQualityOperator(BaseOperator):
     def __init__(self, table: str, checks: list, **kwargs):
@@ -269,11 +294,13 @@ class DataQualityOperator(BaseOperator):
 
 ### Production Patterns
 
-```python
+```bash
 # Idempotent DAGs (re-runnable safely)
-# Backfill support
-airflow dags backfill -s 2024-01-01 -e 2024-01-31 my_dag
+# Backfill support (Airflow 3 đổi cú pháp, không còn `airflow dags backfill`)
+airflow backfill create --dag-id my_dag --from-date 2026-01-01 --to-date 2026-01-31
+```
 
+```python
 # Pool management (limit concurrent connections)
 # Set pool "redshift_pool" = 5 connections max
 task = BashOperator(
@@ -288,7 +315,7 @@ task = BashOperator(
 1. Implement Cosmos DbtTaskGroup with dbt project
 2. Create dynamic DAG from YAML config
 3. Build custom operator for data quality
-4. Set up SLA monitoring + Slack alerts
+4. Set up deadline monitoring + Slack alerts
 5. Configure pools for Redshift connection limits
 
 ### Resources

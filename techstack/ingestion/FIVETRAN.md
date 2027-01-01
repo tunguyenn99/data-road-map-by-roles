@@ -1,5 +1,9 @@
 # 🔌 Fivetran — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/fivetran.jpg" alt="Fivetran" height="64">
+</p>
+
 ## Tổng quan
 
 **Fivetran** là managed ELT platform (SaaS), chuyên replicate data từ sources → warehouse với zero maintenance. Connectors được Fivetran build và maintain — bạn chỉ cần configure và data flows tự động.
@@ -102,7 +106,7 @@ Destination structure:
 - 📖 [Fivetran Docs](https://fivetran.com/docs)
 - 📖 [Getting Started](https://fivetran.com/docs/getting-started)
 - 📖 [Connector List](https://fivetran.com/docs/connectors)
-- 🎬 [Fivetran YouTube](https://www.youtube.com/@fiaboretran)
+- 🎬 [Fivetran YouTube](https://www.youtube.com/@fivetran)
 - 📖 [Setup Guides](https://fivetran.com/docs/getting-started/core-concepts)
 
 ---
@@ -112,9 +116,9 @@ Destination structure:
 ### dbt Integration
 
 ```yaml
-# Fivetran + dbt Cloud:
-# 1. Settings > Transformations > Connect dbt Cloud
-# 2. Provide dbt Cloud API key + account ID
+# Fivetran + dbt platform (tên cũ: dbt Cloud):
+# 1. Settings > Transformations > Connect dbt platform
+# 2. Provide dbt platform API key + account ID
 # 3. Select dbt jobs to trigger after sync
 
 # Fivetran triggers dbt run after each successful sync
@@ -245,7 +249,7 @@ def lambda_handler(event, context):
 
 ### Bài tập
 
-1. **dbt integration** — Connect dbt Cloud, trigger transformation after sync
+1. **dbt integration** — Connect dbt platform, trigger transformation after sync
 2. **Quickstart models** — Install Fivetran dbt package (e.g., stripe/hubspot)
 3. **MAR optimization** — Audit current usage, reduce MAR by 30%
 4. **Custom connector** — Build Lambda function connector cho internal API
@@ -358,20 +362,20 @@ usage = requests.get(
 ).json()
 ```
 
-### Fivetran Lite (Self-managed)
+### Hybrid Deployment (data plane trong hạ tầng của bạn)
 
 ```text
-Fivetran Lite = self-managed deployment trong your cloud:
-- Data never leaves your VPC
-- Same connectors as cloud Fivetran
-- Deployed on your Kubernetes cluster
-- Compliance: data residency, SOC2, HIPAA
+Hybrid Deployment = control plane ở Fivetran, data plane chạy trong mạng của bạn:
+- Dữ liệu được xử lý trong mạng của bạn, không đi qua cloud của Fivetran
+- Cấu hình và giám sát vẫn qua Fivetran dashboard
+- Hợp với yêu cầu data residency / compliance
+- Cần gói Enterprise hoặc Business Critical
 
-Setup:
-1. Get Fivetran Lite license
-2. Deploy agent in your K8s cluster
-3. Configure via Fivetran dashboard (control plane)
-4. Data plane runs entirely in your infrastructure
+Các bước:
+1. Cài Hybrid Deployment agent trong môi trường container của bạn
+2. Gắn agent với destination trong Fivetran dashboard
+3. Tạo connection dùng agent đó
+4. Kiểm tra connector bạn cần có hỗ trợ Hybrid không (không phải tất cả đều có)
 ```
 
 ### Bài tập
@@ -386,7 +390,7 @@ Setup:
 - 📖 [Fivetran REST API](https://fivetran.com/docs/rest-api)
 - 📖 [Private Networking](https://fivetran.com/docs/databases/connection-options)
 - 📖 [HVR Documentation](https://fivetran.com/docs/hvr)
-- 📖 [Fivetran Lite](https://fivetran.com/docs/lite)
+- 📖 [Hybrid Deployment](https://fivetran.com/docs/core-concepts/deployment-models/hybrid-deployment)
 - 📖 [Security & Compliance](https://fivetran.com/docs/security)
 
 ---

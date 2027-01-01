@@ -1,5 +1,9 @@
 # 🕷️ Web Scraping (Selenium + BeautifulSoup4) — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/selenium.svg" alt="Selenium" height="64">
+</p>
+
 ## Tổng quan
 
 **Web Scraping** là kỹ thuật extract data từ websites tự động. Kết hợp **BeautifulSoup4** (parse HTML tĩnh) và **Selenium** (browser automation cho dynamic pages) để scrape mọi loại website.

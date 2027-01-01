@@ -1,6 +1,22 @@
 # 📈 Business Intelligence (BI Analyst/Developer) — Career Roadmap
 
+<p align="center">
+  <img src="../assets/vi/role-bi.svg" alt="BI Developer: người xây cầu từ dữ liệu tới quyết định" width="100%">
+</p>
+
+<p align="center">
+  <a href="../techstack/bi-tools/POWERBI.md"><img src="../assets/logos/powerbi.svg" alt="Power BI" height="44"></a>&nbsp;
+  <a href="../techstack/bi-tools/TABLEAU.md"><img src="../assets/logos/tableau.svg" alt="Tableau" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/SQL.md"><img src="../assets/logos/postgresql.svg" alt="SQL" height="44"></a>&nbsp;
+  <a href="../techstack/bi-tools/METABASE.md"><img src="../assets/logos/metabase.svg" alt="Metabase" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/GIT.md"><img src="../assets/logos/git.svg" alt="Git" height="44"></a>
+</p>
+
 > *Bạn có bao giờ nhìn một dashboard đẹp, tương tác mượt mà, và tự hỏi ai đã xây nó không? Đằng sau mỗi dashboard mà CEO mở mỗi sáng, đằng sau mỗi con số real-time mà team operations theo dõi liên tục — có một BI Developer đã dành hàng tuần design data model, tune performance, và chọn từng màu sắc cho phù hợp. Một dashboard tốt có thể thay đổi cách 500 người trong tổ chức ra quyết định mỗi sáng. BI không phải "người kéo thả biểu đồ" — mà là kiến trúc sư của hệ thống thông tin, người biến chaos data thành visual clarity cho cả tổ chức. Nếu DA tìm insight, thì BI xây cả con đường để mọi người tự tìm insight. BI là cầu nối giữa data và decisions — và bạn là người xây cầu đó.*
+
+<!-- -->
+
+> 💬 **Góc nhìn cá nhân:** Nội dung ở đây dựa trên kinh nghiệm và góc nhìn của bản thân mình, không đại diện cho tất cả mọi quan điểm. Nếu thấy lệch so với góc nhìn của bạn thì vui lòng bỏ qua nhé, haha 😄
 
 ## 1. Tổng quan vai trò
 
@@ -36,15 +52,16 @@
 
 | Skill | Intern | Fresher | Junior | Mid | Senior |
 |---|:---:|:---:|:---:|:---:|:---:|
-| BI Platform (Power BI/Tableau/Looker) | Explore reports | Basic dashboard | Multi-page, filters | Composite model, RLS | Governance, deployment |
+| BI Platform (Power BI/Tableau/Looker) | Explore reports | Basic dashboard | Multi-page, filters, basic RLS | Composite model, dynamic RLS | Governance, deployment |
 | SQL | SELECT, JOIN | Aggregation, subquery | Window fn, CTEs | Optimization, profiling | Architecture awareness |
-| Data Modeling | - | Star schema concept | Build dim/fact tables | Complex models, SCD | Enterprise model design |
+| Data Modeling | - | Star schema concept | Dim/fact tables, SCD | Bridge, many-to-many, multi-fact | Enterprise model design |
 | DAX / Calculated Fields | - | Basic measures | Time intelligence | Advanced patterns | Optimization |
 | ETL/Data Pipeline | - | Understand flow | Power Query / Dataflows | Design pipelines | Orchestration strategy |
 | Semantic Layer | - | - | Understand measures | Design metrics layer | Enterprise semantic layer |
 | Performance Tuning | - | - | Query folding | Incremental refresh | At-scale optimization |
 | Version Control | - | - | Basic Git | Branching, CI/CD | DevOps for BI |
 | Cloud (AWS/Azure/GCP) | - | - | Basic concepts | Specific services | Multi-cloud |
+| AI trong BI (Copilot…) | - | Hỏi Copilot, đối chiếu lại số | Viết DAX với AI, tự kiểm | Chuẩn bị semantic model cho AI | Quy định Copilot, chi phí, quyền |
 
 ### Soft Skills
 
@@ -61,6 +78,10 @@
 ## 3. Learning Path chi tiết
 
 > Học BI giống như học nấu ăn: bắt đầu từ trứng chiên (basic dashboard), rồi lên phở (multi-source model), rồi đến fine dining (enterprise platform). Mỗi phase đều cần thời gian ngấm — đừng vội skip phase 1 chỉ vì "thấy dễ." Người nấu trứng chiên ngon mới nấu được phở ngon.
+
+<p align="center">
+  <img src="../assets/vi/journey-bi.svg" alt="Bốn chặng học từ Intern tới Senior" width="100%">
+</p>
 
 ### Phase 1: Foundation (Intern → Fresher) — 0-6 tháng
 
@@ -96,7 +117,7 @@
 | Tháng | Chủ đề | Output |
 |---|---|---|
 | 1-2 | Enterprise data modeling: conformed dimensions | Enterprise model |
-| 3-4 | Semantic layer design (Looker LookML / dbt metrics) | Metrics layer |
+| 3-4 | Semantic layer design (Looker LookML / dbt Semantic Layer) | Metrics layer |
 | 5-6 | CI/CD cho BI: Git, deployment pipelines | DevOps pipeline |
 | 7-8 | Cloud warehousing: Redshift/BigQuery/Snowflake | Cloud architecture |
 | 9-10 | Advanced viz: custom visuals, embedded analytics | Custom solutions |
@@ -124,13 +145,13 @@
 
 | Course | Platform | Level | Link |
 |---|---|---|---|
-| Microsoft Power BI Data Analyst (PL-300) | Microsoft Learn | Mid | [Link](https://learn.microsoft.com/en-us/certifications/power-bi-data-analyst-associate/) |
-| Tableau Desktop Specialist | Tableau eLearning | Beginner | [Link](https://www.tableau.com/learn/certification/desktop-specialist) |
+| Microsoft Power BI Data Analyst (PL-300) | Microsoft Learn | Mid | [Link](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/) |
+| Tableau Desktop Foundations | Salesforce Trailhead | Beginner | [Link](https://trailhead.salesforce.com/credentials/tableaudesktopfoundations) |
 | Google Business Intelligence Certificate | Coursera | Beginner-Mid | [Link](https://www.coursera.org/professional-certificates/google-business-intelligence) |
 | DAX Patterns | SQLBI | Mid-Senior | [Link](https://www.daxpatterns.com/) |
 | Power BI Guided Learning | Microsoft | Beginner | [Link](https://learn.microsoft.com/en-us/power-bi/guided-learning/) |
 | Looker & LookML | Google Cloud Skills Boost | Mid | [Link](https://www.cloudskillsboost.google/paths/28) |
-| Data Modeling for Power BI | SQLBI | Mid | [Link](https://www.sqlbi.com/courses/) |
+| Data Modeling for Power BI | SQLBI | Mid | [Link](https://www.sqlbi.com/training/) |
 
 ### Books
 
@@ -147,12 +168,14 @@
 
 | Cert | Tổ chức | Giá trị |
 |---|---|---|
-| Microsoft PL-300 (Power BI Data Analyst) | Microsoft | ⭐ Industry standard |
-| Tableau Desktop Specialist | Salesforce | Visualization focus |
+| Microsoft PL-300 (Power BI Data Analyst) | Microsoft | ⭐ Phổ biến nhất, đề từ 04/2026 có phần Copilot |
+| Microsoft DP-600 (Fabric Analytics Engineer) | Microsoft | Bước tiếp sau PL-300 |
+| Tableau Desktop Foundations (tên cũ: Desktop Specialist) | Salesforce | Visualization focus |
 | Tableau Certified Data Analyst | Salesforce | Advanced |
 | Google Business Intelligence Certificate | Google | Comprehensive |
-| AWS Certified Data Analytics - Specialty | AWS | Cloud BI |
-| Looker Developer Certificate | Google Cloud | Modern BI |
+| AWS Certified Data Engineer – Associate | AWS | Cloud data, chỉ cần nếu công ty dùng AWS |
+
+> Đừng tìm hai cert cũ: AWS Data Analytics – Specialty (ngừng 04/2024) và Looker LookML Developer (ngừng 2022).
 
 ### Communities & Practice
 
@@ -169,7 +192,7 @@
 
 ## 5. Portfolio Projects gợi ý
 
-> Portfolio BI là visual — hãy cho người ta "thấy" trước khi đọc. Publish dashboard lên Power BI Service hoặc Tableau Public, kèm write-up giải thích data model phía sau. Một dashboard đẹp + performant + có RLS = 90% cơ hội pass technical round. Nhà tuyển dụng BI muốn "xem" — không chỉ "đọc."
+> Portfolio BI là visual — hãy cho người ta "thấy" trước khi đọc. Publish dashboard lên Power BI Service hoặc Tableau Public, kèm write-up giải thích data model phía sau. Một dashboard đẹp, chạy nhanh và có RLS cho bạn rất nhiều thứ để nói trong vòng technical. Nhà tuyển dụng BI muốn "xem" — không chỉ "đọc."
 
 ### Intern/Fresher Level
 
@@ -236,7 +259,11 @@
 
 ## 7. Salary Benchmark (VN Market 2025-2026)
 
-> BI tại VN banking sector đang "nóng." Power BI là de facto standard, PL-300 cert gần như bắt buộc cho mid+. Good news: salary BI competitive với DA, và nếu bạn có thêm dbt/engineering skills thì nhảy thẳng sang BI Engineer range. Đầu tư 3 tháng lấy PL-300 = ROI cực cao cho career.
+> Power BI rất phổ biến ở ngân hàng và doanh nghiệp lớn tại VN. PL-300 là lợi thế khi lọc hồ sơ, không phải điều kiện đủ. Từ Fresher tới Mid, lương BI tương đương DA hoặc nhỉnh hơn một chút, và nếu có thêm dbt/engineering skills, bạn có thể hướng tới khoảng lương BI Engineer.
+
+<p align="center">
+  <img src="../assets/vi/salary-bi.svg" alt="Biểu đồ khoảng lương theo level" width="100%">
+</p>
 
 | Level | YoE | Salary Range (VND/tháng) | Note |
 |---|---|---|---|
@@ -244,10 +271,20 @@
 | Fresher | 0-1 | 8-15 triệu | Basic dashboarding |
 | Junior | 1-2 | 13-25 triệu | Independent delivery |
 | Mid | 2-4 | 22-45 triệu | Complex solutions |
-| Senior | 4-7+ | 40-75 triệu | Platform strategy |
+| Senior | 4-7+ | 30-65 triệu | Platform strategy |
 | Lead/Manager | 7+ | 55-110+ triệu | Team + Architecture |
 
 > *Power BI demand cao nhất tại VN (banking, enterprise). Tableau phổ biến ở MNCs. Looker/Metabase growing trong startups.*
+
+### Đối chiếu với thị trường (kiểm tra 01/2027)
+
+| Nguồn | Nhóm so sánh | Mức công bố (triệu VND/tháng) |
+|---|---|---|
+| [Talent Hunter](https://talenthunter.asia/blog/salary-insights/luong-data-analyst-va-data-scientist-tai-viet-nam) | BI Analyst level Mid (DA Mid cùng nguồn: 25–40) | 28–42 |
+| ITviec 2025–2026, dẫn qua [TechData](https://techdata.ai/muc-luong-data-analyst-2026-va-du-bao-2027-ai-dang-thay-doi-gia-tri-cua-nghe-phan-tich-du-lieu/) | Trung vị nhóm gộp DA, Data Scientist, BI: 1–2 năm / 5–8 năm | 23,8 / 42,5 |
+| [Tin tuyển dụng 2026](../research/README.md#10-lương-công-bố) (mình tự thu thập) | Nhóm gộp DA + BI: Junior / Mid / Senior, từ sàn trung vị tới trần phân vị 75 | 12–30 / 17–43 / 30–65 |
+
+> **Cách đọc:** Mid khớp. Senior đã được hạ từ 40–75 xuống 30–65 triệu (01/2027) theo tin tuyển dụng: trần trung vị của nhóm DA/BI là 40 triệu, và phần trên 50 triệu chỉ nên kỳ vọng ở công ty trả cao. Mẫu Senior chỉ có 19 mức lương. Fresher và Lead chưa có nguồn nào đủ mẫu tách riêng BI, nên vẫn là ước tính. Nếu đàm phán, hãy xem thêm bảng đối chiếu ở [ROADMAP-DA](./ROADMAP-DA.md).
 
 ---
 
@@ -323,18 +360,32 @@ BI Senior ─┬─→ BI Manager → Head of BI/Analytics
 
 ## 10. Vietnam Job Market Analysis
 
-> Power BI đang "thống trị" VN banking sector. Nếu bạn target banking/enterprise, PL-300 gần như là vé vào cửa. Nếu bạn thích startup/fintech, Looker hoặc Metabase + dbt sẽ relevant hơn. Chọn tool theo target market, không theo trend.
+> Power BI rất phổ biến ở banking VN. Nếu bạn target banking/enterprise, học Power BI trước và cân nhắc PL-300. Nếu bạn thích startup/fintech, Looker hoặc Metabase + dbt sẽ relevant hơn. Chọn tool theo target market, không theo trend.
+
+### Số liệu từ tin tuyển dụng 2026
+
+<p align="center">
+  <img src="../research/images/vi/05-roadmap-skills.svg" alt="Top kỹ năng trong tin tuyển DA, BI, BI Engineer và AE" width="100%">
+</p>
+
+- **261 tin BI Analyst/Developer.** TP.HCM chiếm 63%, Hà Nội 31%.
+- **Kỹ năng hay gặp nhất:** SQL 84%, Power BI 71%, làm việc với stakeholder 61%, data modeling 53%, Python 52%, Excel 41%, Tableau 28%.
+- **Cửa vào:** chỉ 11% tin nhận Intern, Fresher hoặc Junior, hẹp hơn Data Analyst (20%). Vào từ vị trí DA trước là một đường thực tế.
+
+> Số này do mình tự thu thập và trích tự động, 93% từ LinkedIn, nên chỉ xem là tham khảo. Cách làm, biểu đồ và giới hạn nằm ở [báo cáo thị trường](../research/README.md).
 
 ### Top Companies tuyển BI tại VN
 
 | Tier | Companies | Stack |
 |---|---|---|
 | Banking | VPBank, Techcombank, MBBank, VIB, ACB | Power BI + Redshift/Oracle |
-| Fintech | MoMo, VNPay, ZaloPay | Looker/Metabase + BigQuery |
+| Fintech | MoMo, VNPay, ZaloPay | Looker/Metabase + cloud DW |
 | E-commerce | Shopee, Lazada, Tiki | Tableau/Looker + BigQuery |
 | Enterprise | Vingroup, Masan, FPT | Power BI + SQL Server |
 | MNCs | Unilever, Nestlé, Samsung | Tableau/Power BI |
 | Consulting | Deloitte, PwC, EY | Power BI + various |
+
+> Cột Stack là tổng hợp tham khảo, mỗi team một khác và có thể đã đổi. Luôn kiểm tra JD mới nhất.
 
 ### JD mẫu — Mid BI Developer (Banking)
 
@@ -368,13 +419,15 @@ Lương: 30-45 triệu + bonus 2-4 tháng
 | Tableau User Group Vietnam | Tableau-specific |
 | TopDev | Startup/tech companies |
 
-### Hiring Trends BI (2025-2026)
+### Hiring Trends BI (2026-2027)
+
+> Khảo sát đăng ngày 24/12/2026: **57,9%** công ty IT định giảm tuyển người 0–2 năm kinh nghiệm, 17,6% giữ nguyên số lượng nhưng bắt buộc biết dùng AI, chỉ 5,4% tuyển thêm ([VietnamNet](https://vietnamnet.vn/en/ai-pushes-nearly-60-of-vietnam-s-it-firms-to-cut-entry-level-hiring-2588045.html)). Đây là số của ngành IT nói chung, không riêng data.
 
 | Trend | Impact |
 |---|---|
 | Power BI dominant tại VN banking | PL-300 cert = strong advantage |
-| AI Copilot trong Power BI | Cần hiểu NLQ, prompt design |
-| Fabric adoption starting | Early adopters có competitive edge |
+| Copilot thay Q&A trong Power BI | Microsoft thông báo ngừng Q&A từ 02/2027. Cần đặt tên, mô tả, synonym trong semantic model để Copilot trả lời đúng |
+| Microsoft Fabric | Học thêm Fabric sau PL-300, hướng tới DP-600 |
 | Self-service demand tăng | BI shift từ "build" sang "enable" |
 | Semantic model standard | LookML/MetricFlow/Cube trở nên phổ biến |
 

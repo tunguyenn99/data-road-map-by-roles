@@ -1,6 +1,26 @@
 # ⚙️ BI Engineer — Career Roadmap
 
+<p align="center">
+  <img src="../assets/vi/role-bi-engineer.svg" alt="BI Engineer: nền móng bên dưới ngôi nhà dashboard" width="100%">
+</p>
+
+<p align="center">
+  <a href="../techstack/fundamentals/SQL.md"><img src="../assets/logos/postgresql.svg" alt="SQL" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/PYTHON.md"><img src="../assets/logos/python.svg" alt="Python" height="44"></a>&nbsp;
+  <a href="../techstack/transformation/DBT.md"><img src="../assets/logos/dbt.svg" alt="dbt" height="44"></a>&nbsp;
+  <a href="../techstack/orchestration/AIRFLOW.md"><img src="../assets/logos/airflow.svg" alt="Apache Airflow" height="44"></a>&nbsp;
+  <a href="../techstack/storage/REDSHIFT.md"><img src="../assets/logos/redshift.svg" alt="Amazon Redshift" height="44"></a>&nbsp;
+  <a href="../techstack/storage/BIGQUERY.md"><img src="../assets/logos/bigquery.svg" alt="BigQuery" height="44"></a>&nbsp;
+  <a href="../techstack/storage/CLOUD-DW.md"><img src="../assets/logos/snowflake.svg" alt="Snowflake" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/GIT.md"><img src="../assets/logos/git.svg" alt="Git" height="44"></a>&nbsp;
+  <a href="../techstack/infrastructure/TERRAFORM.md"><img src="../assets/logos/terraform.svg" alt="Terraform" height="44"></a>
+</p>
+
 > *Nếu BI Developer là người xây ngôi nhà đẹp, thì BI Engineer là người đặt nền móng, kéo điện nước, và đảm bảo ngôi nhà đứng vững qua mưa bão. Không ai khen BI Engineer khi pipeline chạy smooth — nhưng ai cũng tìm bạn khi dashboard load chậm 30 giây, khi data sáng nay không refresh, khi metric hôm qua bị sai. Bạn là người "đằng sau sân khấu" — khi CEO nhìn dashboard load trong 2 giây với data fresh mỗi sáng, họ không biết phía sau có ai đó đang optimize distribution keys, tune incremental refresh, và setup CI/CD cho Power BI deployments. Nếu bạn thích xây hệ thống mà người khác dựa vào mỗi ngày, nếu bạn cảm thấy thỏa mãn khi infrastructure chạy invisible nhưng reliable — BI Engineer là con đường của bạn.*
+
+<!-- -->
+
+> 💬 **Góc nhìn cá nhân:** Nội dung ở đây dựa trên kinh nghiệm và góc nhìn của bản thân mình, không đại diện cho tất cả mọi quan điểm. Nếu thấy lệch so với góc nhìn của bạn thì vui lòng bỏ qua nhé, haha 😄
 
 ## 1. Tổng quan vai trò
 
@@ -21,7 +41,7 @@
 
 - Thiết kế & maintain data warehouse schema (Kimball/Data Vault)
 - Xây dựng & optimize ETL/ELT pipelines feeding BI layer
-- Quản lý semantic layer (dbt metrics, LookML, Cube.js)
+- Quản lý semantic layer (MetricFlow, LookML, Cube)
 - Implement data quality checks & monitoring
 - CI/CD pipelines cho BI deployments (Power BI / Tableau / Looker)
 - Performance tuning: query optimization, materialization strategy
@@ -41,13 +61,14 @@
 | SQL | Basic queries | Complex JOINs, CTEs | Window fn, optimization | Query plan analysis | Architecture design |
 | Python | Basics | Scripting, Pandas | ETL scripts, APIs | Frameworks, testing | System design |
 | Data Warehouse | Concept | Star schema | SCD, bridge tables | Data Vault, modeling patterns | Enterprise architecture |
-| dbt | - | Project structure | Models, tests, docs | Macros, packages, incremental | Framework design |
+| dbt | - | Project structure | Models, tests, incremental, macros | Package design, slim CI | Framework design |
 | Cloud DW (Redshift/BQ/Snowflake) | - | Basic queries | Distribution, sort keys | Cost optimization | Multi-cluster strategy |
 | ETL/Orchestration | - | Understand concepts | Airflow DAGs | Complex orchestration | Platform design |
 | BI Tool (Power BI/Tableau) | - | Basic usage | Dataflows, datasets | Deployment pipelines | Governance & DevOps |
 | CI/CD & DevOps | - | Git basics | PR workflow | Pipeline automation | Full GitOps |
 | Data Quality | - | - | Basic tests | Framework design | Observability platform |
 | IaC (Terraform/CloudFormation) | - | - | - | Basic resources | Full infrastructure |
+| Dùng AI khi code | Hỏi để hiểu lỗi | Viết nháp SQL/Python | AI viết, bạn test và review | AI agent trong CI, có kiểm soát quyền | Chuẩn kỹ thuật và bảo mật khi dùng AI |
 
 ### Soft Skills
 
@@ -64,6 +85,10 @@
 ## 3. Learning Path chi tiết
 
 > Khác với BI Developer học tool trước, BI Engineer học infrastructure trước. SQL + Data Warehouse là nền tảng, dbt là vũ khí chính, rồi Airflow + CI/CD là thứ biến bạn từ "người viết query" thành "người vận hành platform." Kiên nhẫn — mỗi layer xây lên đều có ý nghĩa. Giống xây nhà: móng trước, tường sau, mái cuối.
+
+<p align="center">
+  <img src="../assets/vi/journey-bi-engineer.svg" alt="Bốn chặng học từ Intern tới Senior" width="100%">
+</p>
 
 ### Phase 1: Foundation (Intern → Fresher) — 0-6 tháng
 
@@ -99,9 +124,9 @@
 | Tháng | Chủ đề | Output |
 |---|---|---|
 | 1-2 | Advanced warehouse: distribution styles, sort keys, workload mgmt | Optimization report |
-| 3-4 | Semantic layer: dbt metrics, MetricFlow, Cube.js | Metrics platform |
+| 3-4 | Semantic layer: dbt Semantic Layer (MetricFlow), Cube | Metrics platform |
 | 5-6 | Data governance: lineage, catalog (OpenMetadata, Atlan) | Governance setup |
-| 7-8 | Advanced orchestration: dynamic DAGs, SLA, alerting | Production Airflow |
+| 7-8 | Advanced orchestration: dynamic DAGs, deadline alerts | Production Airflow |
 | 9-10 | BI DevOps: Power BI Git integration, Tableau migration | CI/CD for BI |
 | 11-12 | Performance at scale: materialized views, caching, query patterns | Performance playbook |
 
@@ -127,11 +152,11 @@
 
 | Course | Platform | Level | Link |
 |---|---|---|---|
-| dbt Fundamentals | dbt Learn | Beginner | [Link](https://courses.getdbt.com/courses/fundamentals) |
-| dbt Advanced Materializations | dbt Learn | Mid | [Link](https://courses.getdbt.com/courses/advanced-materializations) |
-| Analytics Engineering with dbt | DataCamp | Mid | [Link](https://www.datacamp.com/courses/introduction-to-dbt) |
+| dbt Fundamentals | dbt Learn | Beginner | [Link](https://learn.getdbt.com/courses/dbt-fundamentals) |
+| dbt Advanced Materializations | dbt Learn | Mid | [Link](https://learn.getdbt.com/courses/advanced-materializations) |
+| Introduction to dbt | DataCamp | Mid | [Link](https://www.datacamp.com/courses/introduction-to-dbt) |
 | Data Warehouse Concepts (Kimball) | Udemy | Beginner-Mid | [Link](https://www.udemy.com/course/data-warehouse-fundamentals-for-beginners/) |
-| AWS Data Analytics Specialty | AWS Training | Mid-Senior | [Link](https://aws.amazon.com/certification/certified-data-analytics-specialty/) |
+| AWS Certified Data Engineer – Associate | AWS Training | Mid | [Link](https://aws.amazon.com/certification/certified-data-engineer-associate/) |
 | Snowflake SnowPro Core | Snowflake | Mid | [Link](https://www.snowflake.com/certifications/) |
 | Apache Airflow Fundamentals | Astronomer | Mid | [Link](https://academy.astronomer.io/) |
 | Data Engineering Zoomcamp | DataTalks.Club | All (Free) | [Link](https://github.com/DataTalksClub/data-engineering-zoomcamp) |
@@ -152,11 +177,13 @@
 | Cert | Tổ chức | Giá trị |
 |---|---|---|
 | dbt Analytics Engineering Certification | dbt Labs | ⭐ Core identity |
-| AWS Data Analytics Specialty | AWS | Cloud + data |
+| AWS Certified Data Engineer – Associate | AWS | Cloud + data |
 | Snowflake SnowPro Core | Snowflake | Modern warehouse |
 | Google Professional Data Engineer | GCP | Comprehensive |
-| Microsoft DP-203 (Data Engineering) | Microsoft | Azure ecosystem |
+| Microsoft DP-700 (Fabric Data Engineer) | Microsoft | Azure/Fabric ecosystem |
 | Astronomer Certification for Apache Airflow | Astronomer | Orchestration |
+
+> DP-203 đã ngừng từ 31/03/2025 và AWS Data Analytics – Specialty từ 09/04/2024. Nếu khóa học nào còn luyện hai cert này thì nội dung đã cũ.
 
 ### Communities & Practice
 
@@ -173,7 +200,7 @@
 
 ## 5. Portfolio Projects gợi ý
 
-> Portfolio BI Engineer cần show "end-to-end pipeline thinking" — không phải chỉ 1 dashboard, mà cả flow: source → dbt → warehouse → BI tool → monitoring. Nếu bạn publish 1 repo có Airflow + dbt + dbt docs + CI/CD + performance benchmark — bạn sẽ nổi bật hơn 90% candidates. Đó là bằng chứng bạn "nghĩ hệ thống."
+> Portfolio BI Engineer cần show "end-to-end pipeline thinking" — không phải chỉ 1 dashboard, mà cả flow: source → dbt → warehouse → BI tool → monitoring. Nếu bạn publish 1 repo có Airflow + dbt + dbt docs + CI/CD + performance benchmark — đó là bằng chứng rõ ràng bạn "nghĩ hệ thống."
 
 ### Intern/Fresher Level
 
@@ -189,9 +216,9 @@
 
 ### Mid Level
 
-1. **Semantic Layer Implementation** — dbt metrics / MetricFlow + downstream consumption
+1. **Semantic Layer Implementation** — MetricFlow + downstream consumption
 2. **Data Catalog Setup** — OpenMetadata / Atlan integration với dbt
-3. **CI/CD for Analytics** — GitHub Actions + dbt Cloud + slim CI + deployment
+3. **CI/CD for Analytics** — GitHub Actions + dbt platform + slim CI + deployment
 
 ### Senior Level
 
@@ -238,7 +265,11 @@
 
 ## 7. Salary Benchmark (VN Market 2025-2026)
 
-> BI Engineer là "sweet spot" về salary — technical depth cao hơn BI Developer, nhưng không cần deep Spark/Kafka như Data Engineer. dbt skill là differentiator lớn nhất tại VN. Banking sector đang trả premium cho ai có "dbt + Redshift + Airflow" combo. Nếu bạn có cả 3, inbox LinkedIn sẽ không bao giờ yên.
+> BI Engineer là "sweet spot" về salary — technical depth cao hơn BI Developer, nhưng không cần deep Spark/Kafka như Data Engineer. Tin mang đúng title "BI Engineer" đòi SQL, data modeling và Power BI trước tiên. dbt và Airflow ít được nhắc ở title này, nhưng là thứ mở thêm cửa sang Data Engineer và Analytics Engineer.
+
+<p align="center">
+  <img src="../assets/vi/salary-bi-engineer.svg" alt="Biểu đồ khoảng lương theo level" width="100%">
+</p>
 
 | Level | YoE | Salary Range (VND/tháng) | Note |
 |---|---|---|---|
@@ -246,10 +277,21 @@
 | Fresher | 0-1 | 10-18 triệu | SQL + basic tools |
 | Junior | 1-2 | 15-28 triệu | dbt + pipeline |
 | Mid | 2-4 | 25-50 triệu | Architecture |
-| Senior | 4-7+ | 45-85 triệu | Platform ownership |
+| Senior | 4-7+ | 35-80 triệu | Platform ownership |
 | Lead/Principal | 7+ | 60-120+ triệu | Strategy + team |
 
-> *BI Engineer demand đang tăng mạnh tại VN (banking, fintech, e-commerce). dbt skill là differentiator lớn nhất. Salary cao hơn BI Developer ~20-30% do technical depth.*
+> *Theo bảng của bộ roadmap này, BI Engineer cao hơn BI Developer khoảng 12–13% ở Junior và Mid, khoảng 20% ở Senior, nhờ technical depth.*
+
+### Đối chiếu với thị trường (kiểm tra 01/2027)
+
+| Nguồn | Nhóm so sánh | Mức công bố (triệu VND/tháng) |
+|---|---|---|
+| [CareerLink 05/2026](https://www.careerlink.vn/cam-nang-viec-lam/tu-van-nghe-nghiep/nhu-cau-tuyen-dung-data-engineer) | Data Engineer: Junior / Mid / Senior / Lead | 15–25 / 25–45 / 40–70 / 60–120 |
+| ITviec 2025–2026, dẫn qua [TechData](https://techdata.ai/muc-luong-data-engineer-2026-va-du-bao-2027-cloud-ai-va-data-platform-dang-day-gia-tri-nghe-ky-su-du-lieu-len-dau/) | Trung vị Data Engineer: toàn bộ / 3–4 năm | 41,3 / 56,9 |
+| TopCV, dẫn qua [TechData](https://techdata.ai/muc-luong-data-engineer-2026-va-du-bao-2027-cloud-ai-va-data-platform-dang-day-gia-tri-nghe-ky-su-du-lieu-len-dau/) | Khoảng phổ biến của Data Engineer | 20–30 |
+| [Tin tuyển dụng 2026](../research/README.md#10-lương-công-bố) (mình tự thu thập) | Nhóm gộp DE + AE + BI Engineer: Junior / Mid / Senior, từ sàn trung vị tới trần phân vị 75 | 13–29 / 20–60 / 35–78 |
+
+> **Cách đọc:** Không có nguồn nào tách riêng "BI Engineer" tại VN, nên bảng trên so với Data Engineer, nghề gần nhất về kỹ năng. Junior, Mid và Lead khớp. Senior đã được hạ từ 45–85 xuống 35–80 triệu (01/2027) theo tin tuyển dụng (50 mức lương, hầu hết là Data Engineer): trần trung vị là 60 triệu. Phần trên 70 triệu vẫn cao hơn CareerLink.
 
 ---
 
@@ -275,7 +317,7 @@ BI Engineer Senior ─┬─→ Staff/Principal BI Engineer
 
 | Thời gian | Hoạt động | Tools |
 |---|---|---|
-| 8:30 | Check dbt run results: 2 tests failed | dbt Cloud, Slack |
+| 8:30 | Check dbt run results: 2 tests failed | dbt platform, Slack |
 | 9:00 | Debug: `unique` test fail trên customer_dim → duplicate keys | DBeaver, SQL |
 | 9:30 | Fix: add deduplication logic trong staging model | VS Code, dbt |
 | 10:00 | Standup: report blocker, ask AE about source data | Teams |
@@ -315,15 +357,29 @@ BI Engineer Senior ─┬─→ Staff/Principal BI Engineer
 
 > "BI Engineer" tại VN thường ẩn dưới nhiều title: "Analytics Engineer", "Data Engineer (BI)", hoặc đơn giản là "BI Developer" nhưng JD đòi dbt + Airflow. Đọc kỹ JD, đừng chỉ nhìn title. Nếu thấy "dbt + warehouse + CI/CD" — đó là BI Engineer job.
 
+### Số liệu từ tin tuyển dụng 2026
+
+<p align="center">
+  <img src="../research/images/vi/05-roadmap-skills.svg" alt="Top kỹ năng trong tin tuyển DA, BI, BI Engineer và AE" width="100%">
+</p>
+
+- **Chỉ 28 trong 7.140 tin mang đúng title "BI Engineer".** Hãy tìm thêm "Data Engineer" (1.568 tin), "BI Developer" và "Analytics Engineer". Với 28 tin, các tỷ lệ dưới đây chỉ là gợi ý.
+- **Kỹ năng hay gặp nhất:** SQL 93%, data modeling 75%, Power BI 64%, ETL/ELT 50%, Python 43%.
+- **dbt và Airflow mỗi thứ chỉ có ở 7% tin BI Engineer**, nhưng ở Data Engineer là 24% và 43%, ở Analytics Engineer là 52% và 22%. Học chúng để mở rộng lựa chọn, sau khi đã chắc SQL, modeling và một BI tool.
+
+> Số này do mình tự thu thập và trích tự động, 93% từ LinkedIn, nên chỉ xem là tham khảo. Cách làm, biểu đồ và giới hạn nằm ở [báo cáo thị trường](../research/README.md).
+
 ### Top Companies tuyển BI Engineer tại VN
 
 | Tier | Companies | Stack |
 |---|---|---|
 | Banking | VPBank, Techcombank, MBBank, VIB | dbt + Redshift + Airflow |
-| Fintech | MoMo, ZaloPay, Timo | dbt + BigQuery + Airflow |
+| Fintech | MoMo, ZaloPay, Timo | dbt + cloud DW + Airflow |
 | E-commerce | Shopee, Lazada, Tiki | dbt/Spark + BigQuery |
-| Tech | VNG, Grab, Gojek | dbt + Snowflake/BigQuery |
+| Tech | VNG, Grab | dbt + Snowflake/BigQuery |
 | Outsource/Consulting | Infinite Lambda, Holistics, NAB (VN) | dbt + various DW |
+
+> Cột Stack là tổng hợp tham khảo, mỗi team một khác và có thể đã đổi. Luôn kiểm tra JD mới nhất.
 
 ### JD mẫu — Middle Analytics/BI Engineer
 
@@ -349,14 +405,17 @@ Lương: 25-50 triệu (tùy level + company)
 Remote: Nhiều positions hybrid/full-remote
 ```
 
-### Hiring Trends
+### Hiring Trends (2026-2027)
+
+> Khảo sát đăng ngày 24/12/2026: **57,9%** công ty IT định giảm tuyển người 0–2 năm kinh nghiệm, 17,6% giữ nguyên số lượng nhưng bắt buộc biết dùng AI, chỉ 5,4% tuyển thêm ([VietnamNet](https://vietnamnet.vn/en/ai-pushes-nearly-60-of-vietnam-s-it-firms-to-cut-entry-level-hiring-2588045.html)). Đây là số của ngành IT nói chung, không riêng data.
 
 | Trend | Impact |
 |---|---|
-| dbt adoption tăng mạnh (banking + fintech) | dbt cert = instant interview |
+| dbt v2 (Fusion) ra tháng 9/2026, dbt Labs sáp nhập Fivetran | Học chắc dbt v1.x, theo dõi khác biệt của v2. Cert giúp hồ sơ nổi hơn, project mới là thứ được hỏi |
+| Airflow 2 hết hỗ trợ từ 04/2026 | Học Airflow 3. Kinh nghiệm nâng cấp 2 → 3 là điểm cộng |
 | Remote work từ VN cho global companies | Higher salary range (USD-based) |
 | Infinite Lambda, Indicium, etc. hiring VN | Outsource AE/BI Eng growing |
-| Modern data stack standard | Snowflake/BQ + dbt + Airflow = golden combo |
+| Modern data stack standard | Snowflake/BQ + dbt + Airflow |
 | DataOps culture | CI/CD skills differentiator |
 
 ---

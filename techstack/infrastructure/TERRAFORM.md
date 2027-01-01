@@ -1,5 +1,9 @@
 # 🏗️ Terraform — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/terraform.svg" alt="Terraform" height="64">
+</p>
+
 ## Tổng quan
 
 Terraform là Infrastructure as Code (IaC) tool. Quản lý cloud resources (Redshift clusters, S3 buckets, IAM roles, VPCs...) bằng code thay vì click console.

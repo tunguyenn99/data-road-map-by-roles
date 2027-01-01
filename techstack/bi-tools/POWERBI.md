@@ -1,11 +1,17 @@
 # 📊 Power BI — Learning Guide (Beginner → Advanced)
 
+<p>
+  <img src="../../assets/logos/powerbi.svg" alt="Power BI" height="64">
+</p>
+
 ## Tổng quan
 
 Microsoft Power BI là BI platform phổ biến nhất tại VN (đặc biệt banking/enterprise). Bao gồm: Power BI Desktop (build), Power BI Service (share), Power BI Mobile (consume).
 
 **Dùng cho:** DA, BI Analyst/Developer  
-**Certification:** Microsoft PL-300
+**Certification:** Microsoft PL-300 ([study guide](https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300))
+
+> **Cập nhật 01/2027:** Đề PL-300 (bản 20/04/2026) có thêm phần Copilot: tạo narrative visual, tạo trang report, tóm tắt semantic model. Microsoft thông báo tính năng **Q&A** sẽ ngừng vào 02/2027 và khuyên chuyển sang Copilot, nên đừng xây report mới dựa vào Q&A.
 
 ---
 
@@ -135,7 +141,7 @@ CONTAINS(SecurityTable, SecurityTable[Email], USERPRINCIPALNAME(), SecurityTable
 |---|---|---|
 | DAX Patterns (SQLBI) | [daxpatterns.com](https://www.daxpatterns.com/) | Free |
 | SQLBI courses | [sqlbi.com/courses](https://www.sqlbi.com/courses/) | Paid |
-| Microsoft PL-300 Learning Path | [Microsoft Learn](https://learn.microsoft.com/en-us/certifications/power-bi-data-analyst-associate/) | Free |
+| Microsoft PL-300 Learning Path | [Microsoft Learn](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/) | Free |
 | Curbal (YouTube) | [youtube.com/@CurbalEN](https://www.youtube.com/@CurbalEN) | Free |
 
 ---

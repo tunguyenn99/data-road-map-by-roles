@@ -1,6 +1,22 @@
 # 📊 Data Analyst (DA) — Career Roadmap
 
+<p align="center">
+  <img src="../assets/en/role-da.svg" alt="Data Analyst: a detective at the evidence board" width="100%">
+</p>
+
+<p align="center">
+  <a href="../techstack/fundamentals/SQL.md"><img src="../assets/logos/postgresql.svg" alt="SQL" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/PYTHON.md"><img src="../assets/logos/python.svg" alt="Python" height="44"></a>&nbsp;
+  <a href="../techstack/bi-tools/POWERBI.md"><img src="../assets/logos/powerbi.svg" alt="Power BI" height="44"></a>&nbsp;
+  <a href="../techstack/bi-tools/TABLEAU.md"><img src="../assets/logos/tableau.svg" alt="Tableau" height="44"></a>&nbsp;
+  <a href="../techstack/fundamentals/GIT.md"><img src="../assets/logos/git.svg" alt="Git" height="44"></a>
+</p>
+
 > *Every day, millions of business decisions are made. Behind every good decision, there is often a Data Analyst who spent hours sifting through data, asking the right questions, and telling the story the numbers wanted to tell. Have you ever looked at a table of figures and wondered "what's the story behind this?" If so, you already carry the makings of a Data Analyst within you. A DA isn't just someone who knows SQL or drags dashboards around — they are storytellers with data, the ones who ask the right questions before searching for answers. This roadmap will guide you from your very first tentative steps all the way to confidently sitting at the table with C-level executives and saying "The data shows we should..."*
+
+<!-- -->
+
+> 💬 **Personal view:** Everything here is based on my own experience and perspective, and doesn't represent every point of view. If it doesn't match yours, please just let it slide, haha 😄
 
 ## 1. Role Overview
 
@@ -37,12 +53,13 @@
 | Skill | Intern | Fresher | Junior | Mid | Senior |
 |---|:---:|:---:|:---:|:---:|:---:|
 | Excel/Google Sheets | Basic formulas | VLOOKUP, Pivot | Advanced (Power Query) | VBA/Macros | Template design |
-| SQL | SELECT, WHERE | JOINs, GROUP BY | Subquery, Window fn | CTEs, Optimization | Complex analytics |
+| SQL | SELECT, WHERE | JOINs, GROUP BY | Subquery, CTE, Window fn | Optimization, query plan | Complex analytics |
 | Python/R | - | Basic Pandas | EDA, Visualization | Statistical modeling | ML basics, Automation |
 | BI Tools (Power BI/Tableau) | - | Basic drag & drop | Calculated fields | Data modeling, DAX | Architecture, Governance |
 | Statistics | Descriptive (mean, median) | Distributions, Correlation | Hypothesis testing | Regression, A/B test | Causal inference |
 | Data Storytelling | - | Right chart type | Narrative structure | Executive summary | Strategic recommendation |
 | Git/Version Control | - | - | Basic commit/push | Branching | CI/CD awareness |
+| Working with AI (Copilot, Claude, ChatGPT…) | Ask to understand concepts | Explain SQL/Python errors | Draft with AI, verify the numbers | Review process for AI output | Team rules for AI use |
 
 ### Soft Skills
 
@@ -59,6 +76,10 @@
 ## 3. Detailed Learning Path
 
 > This is the journey most DAs have gone through. Nobody jumps from step 1 to step 10. The journey from zero to hero is not a straight line. There will be weeks when everything "clicks," and weeks when you want to smash your laptop. That's normal. The roadmap below is not a deadline — it's a map. Whether you go fast or slow is up to your own pace, as long as you don't stop.
+
+<p align="center">
+  <img src="../assets/en/journey-da.svg" alt="Four learning stages from Intern to Senior" width="100%">
+</p>
 
 ### Phase 1: Foundation (Intern → Fresher) — 0-6 months
 
@@ -80,7 +101,7 @@
 
 | Week | Topic | Output |
 |---|---|---|
-| 1-4 | SQL window functions, CTEs, performance | Optimized query set |
+| 1-4 | SQL window functions, CTEs, performance + Git (commit, push, PR) | Optimized query set on GitHub |
 | 5-8 | Python: Matplotlib, Seaborn, Plotly | Visualization portfolio |
 | 9-12 | Statistics: hypothesis testing, correlation | A/B test analysis |
 | 13-16 | Power BI/Tableau: DAX, calculated fields | Multi-page dashboard |
@@ -116,7 +137,7 @@
 
 ## 4. Resources
 
-> The good news is that free learning resources today are incredibly abundant. This era doesn't lack materials — it lacks people who know how to pick the right materials for the right stage. Don't jump into reading "Causal Inference" when you can't even write a CTE yet. Below are resources that have been filtered — each one has a real person who studied it and confirmed its value.
+> The good news is that free learning resources today are incredibly abundant. This era doesn't lack materials — it lacks people who know how to pick the right materials for the right stage. Don't jump into reading "Causal Inference" when you can't even write a CTE yet. Below are resources that have been filtered — pick the few that fit your current stage; you don't need them all.
 
 ### Courses (Verified ✓)
 
@@ -129,7 +150,7 @@
 | Statistics Fundamentals | Khan Academy | Beginner | [Link](https://www.khanacademy.org/math/statistics-probability) |
 | SQL for Data Analysis | Udacity | Beginner | [Link](https://www.udacity.com/course/sql-for-data-analysis--ud198) |
 | The Complete SQL Bootcamp | Udemy | Beginner | [Link](https://www.udemy.com/course/the-complete-sql-bootcamp/) |
-| Microsoft Power BI Data Analyst (PL-300) | Microsoft Learn | Mid | [Link](https://learn.microsoft.com/en-us/certifications/power-bi-data-analyst-associate/) |
+| Microsoft Power BI Data Analyst (PL-300) | Microsoft Learn | Mid | [Link](https://learn.microsoft.com/en-us/credentials/certifications/data-analyst-associate/) |
 
 ### Books
 
@@ -148,7 +169,7 @@
 |---|---|---|
 | Google Data Analytics Certificate | Google/Coursera | Entry-level, widely recognized |
 | Microsoft PL-300 (Power BI) | Microsoft | Industry standard for BI |
-| Tableau Desktop Specialist | Tableau/Salesforce | Visualization |
+| Tableau Desktop Foundations (formerly Desktop Specialist) | Salesforce | Visualization |
 | IBM Data Analyst | IBM/Coursera | Comprehensive |
 | AWS Certified Cloud Practitioner | AWS | Cloud fundamentals |
 
@@ -161,7 +182,7 @@
 | LeetCode Database | [leetcode.com/problemset/database](https://leetcode.com/problemset/database/) |
 | r/dataanalysis | [reddit.com/r/dataanalysis](https://www.reddit.com/r/dataanalysis/) |
 | DataTalks.Club | [datatalks.club](https://datatalks.club/) |
-| Mode SQL Tutorial | [mode.com/sql-tutorial](https://mode.com/sql-tutorial/) |
+| Mode SQL Tutorial | [thoughtspot.com/sql-tutorial](https://www.thoughtspot.com/sql-tutorial) |
 
 ---
 
@@ -234,7 +255,11 @@
 
 ## 7. Salary Benchmark (VN Market 2025-2026)
 
-> Money isn't everything, but knowing the market helps you negotiate more confidently. The numbers below are based on real market data — not for you to compare yourself with others, but so you can negotiate at your true value when you're sitting across from HR.
+> Money isn't everything, but knowing the market helps you negotiate more confidently. The numbers below are estimated ranges, with a cross-check against public sources — not for you to compare yourself with others, but so you can negotiate at your true value when you're sitting across from HR.
+
+<p align="center">
+  <img src="../assets/en/salary-da.svg" alt="Salary range by level" width="100%">
+</p>
 
 | Level | YoE | Salary Range (VND/month) | Note |
 |---|---|---|---|
@@ -242,10 +267,22 @@
 | Fresher | 0-1 | 8-15 million | Entry-level |
 | Junior | 1-2 | 12-22 million | Has a portfolio |
 | Mid | 2-4 | 20-40 million | Independent delivery |
-| Senior | 4-7+ | 35-70 million | Leads initiatives |
+| Senior | 4-7+ | 28-55 million | Leads initiatives |
 | Lead/Principal | 7+ | 50-100+ million | Strategy + team |
 
 > *Salary depends heavily on industry (fintech/banking > retail), company size, and region (HCMC > Hanoi > others). But remember: salary is only one part — learning opportunity, team culture, and growth potential are sometimes worth more than 5 million/month.*
+
+### Market cross-check (checked Jan 2027)
+
+| Source | Comparison group | Published range (million VND/month) |
+|---|---|---|
+| TopCV 2025–2026, via [TechData](https://techdata.ai/muc-luong-data-analyst-2026-va-du-bao-2027-ai-dang-thay-doi-gia-tri-cua-nghe-phan-tich-du-lieu/) | Data Analyst: under 1 yr / 1–3 yrs / 3–5 yrs / 5+ yrs | 9.7–14.4 / 12.6–23.4 / 15.8–28.1 / 21–36.5 |
+| [CareerLink 2026](https://www.careerlink.vn/cam-nang-luong/muc-luong-data-analyst/) | Fresher / 1–3 yrs / Senior / Lead | 10–15 / 15–25 / 25–40 / 40–60 |
+| [Talent Hunter](https://talenthunter.asia/blog/salary-insights/luong-data-analyst-va-data-scientist-tai-viet-nam) | Junior 1–2 yrs / Mid 2–4 yrs | 15–25 / 25–40 |
+| ITviec 2025–2026, via [TechData](https://techdata.ai/muc-luong-data-analyst-2026-va-du-bao-2027-ai-dang-thay-doi-gia-tri-cua-nghe-phan-tich-du-lieu/) | Median of a combined DA, Data Scientist and BI group: 1–2 yrs / 5–8 yrs | 23.8 / 42.5 |
+| [2026 job ads](../research/README.en.md#10-advertised-salaries) (my own collection) | Combined DA + BI: Junior / Mid / Senior, median floor to 75th-percentile ceiling | 12–30 / 17–43 / 30–65 |
+
+> **How to read this:** Fresher and Junior match the market. Mid matches too, though TopCV sits in the lower half. Senior was lowered from 35–70 to 28–55 million (Jan 2027) because the two general-market sources stop at around 36–40 million. Expect the part above 40 million only at tech, fintech or foreign companies. Lead/Principal is unchanged, but CareerLink lists only 40–60 million for Lead. The 2026 job ads tell the same story: the median Senior ceiling for DA/BI is 40 million (19 offers).
 
 ---
 
@@ -265,7 +302,7 @@ DA Senior ─┬─→ Analytics Manager → Head of Analytics
 
 ## 9. Day-in-the-Life Stories
 
-> Anyone can write a nice-sounding JD — but what does an actual workday look like? Below are 3 real stories from 3 different levels. So you can picture not just "what to learn" but also "what life is like" at each stage.
+> Anyone can write a nice-sounding JD — but what does an actual workday look like? Below are 3 illustrative workdays at 3 different levels. So you can picture not just "what to learn" but also "what life is like" at each stage.
 
 ### Intern DA — Banking sector
 
@@ -323,13 +360,25 @@ DA Senior ─┬─→ Analytics Manager → Head of Analytics
 
 ## 10. Vietnam Job Market Analysis
 
-> The VN market is in a "golden era" for data. Demand is rising, salaries are rising, but expectations are rising too. Understanding the market helps you know what to learn to "match" what companies are looking for — instead of learning blindly and being disappointed when you go to interviews.
+> The market is splitting: demand for data keeps growing, but the door for newcomers is narrower than a few years ago and expectations are much higher. Understanding the market helps you know what to learn to "match" what companies are looking for — instead of learning blindly and being disappointed when you go to interviews.
 
-### Market Overview (2025-2026)
+### Market Overview (early 2027)
 
-- **Data/AI/ML demand in VN is up 64%** compared to the same period last year ([ITViec Q2/2025](https://itviec.com/blog/vietnam-it-job-market-q2-2025-python-ai-see-strong-growth/))
-- Python-related jobs are up 70% YoY
-- DA is the most common entry point into a data career
+- **Demand is still growing:** Data/AI/ML postings rose 42.1% and Python 36.1% year over year ([ITviec Q3/2025](https://itviec.com/blog/vietnam-it-job-market-q3-2025-shifting-skill-requirements/)). The Q2/2025 figure was 64%
+- **The entry door is narrower:** A survey published on December 24, 2026 found that **57.9%** of IT companies plan to scale back hiring of people with 0–2 years of experience, 17.6% are keeping numbers but making AI proficiency mandatory, and only 5.4% are hiring more ([VietnamNet](https://vietnamnet.vn/en/ai-pushes-nearly-60-of-vietnam-s-it-firms-to-cut-entry-level-hiring-2588045.html)). This covers IT as a whole, not data roles specifically.
+- **What it means for you:** DA is still a familiar way into data, but "I know SQL and can build a dashboard" is no longer enough. A fresher portfolio should have 1–2 projects where you defined the problem yourself, and show how you verify what AI writes
+
+### What the 2026 job ads say
+
+<p align="center">
+  <img src="../research/images/en/05-roadmap-skills.svg" alt="Top skills in DA, BI, BI Engineer and AE ads" width="100%">
+</p>
+
+- **1,149 Data Analyst ads**, third after AI Engineer and Data Engineer. HCMC 53%, Hanoi 40%.
+- **Most requested skills:** SQL 76%, Power BI 63%, Python 58%, statistics 45%, Tableau 41%, Excel 38%. GenAI appears in only 11% of ads.
+- **Entry level:** 20% of ads take an Intern, Fresher or Junior, the widest door among the data roles I counted. But across the whole dataset, 82% of ads tagged "Fresher" ask for 2 or more years, so read the requirements instead of filtering by tag.
+
+> I collected these ads myself and extracted the numbers automatically. 93% come from LinkedIn, so treat them as a reference. Method, charts and limits are in the [market report](../research/README.en.md).
 
 ### Top Companies Hiring DAs in VN
 
@@ -337,9 +386,9 @@ DA Senior ─┬─→ Analytics Manager → Head of Analytics
 |---|---|---|
 | Banking/Finance | VPBank, Techcombank, MBBank, TPBank, VIB, MSB | High salary, stable, SQL-heavy |
 | Fintech | MoMo, ZaloPay, VNPay, Timo | Fast-paced, product analytics |
-| E-commerce | Shopee, Lazada, Tiki, Sendo | Large data, A/B testing |
-| Tech/Product | VNG, FPT, Grab, Gojek | Modern stack, Python-heavy |
-| Consulting | BCG Gamma, McKinsey Analytics | Prestige, broad exposure |
+| E-commerce | Shopee, Lazada, Tiki | Large data, A/B testing |
+| Tech/Product | VNG, FPT, Grab | Modern stack, Python-heavy |
+| Consulting | BCG X, McKinsey (QuantumBlack) | Prestige, broad exposure |
 | Foreign MNCs | Unilever, Nestlé, P&G | Structured, global standards |
 
 ### Job Search Channels
@@ -378,12 +427,13 @@ Benefits:
 - Annual training budget
 ```
 
-### Hiring Trends 2025-2026
+### Hiring Trends 2026-2027
 
 | Trend | Impact for DA |
 |---|---|
-| AI/GenAI adoption at 73% of companies | DA needs to know prompt engineering, AI tools |
-| Python demand +70% | Python is no longer "nice to have" but a "must" |
+| AI can write basic queries and charts | Value shifts to asking the right question, verifying numbers, understanding the business |
+| Python demand up 36.1% (Q3/2025) | Have Python by Junior level |
+| Personal data has its own law since Jan 2026 | Know how to classify and mask customer data before analysis or before giving it to AI. |
 | Data quality focus | DA expected to contribute to DQ monitoring |
 | Self-service analytics | DA shifts from "report maker" → "enabler" |
 | Headcount tightening | Need to be multi-skilled (SQL + Python + BI + Stats) |

@@ -1,0 +1,6 @@
+level,offers,companies,ceil_p25,ceil_median,ceil_p75,both_ends,both_floor_median,both_ceil_median
+intern,4,4,5.8,8.0,20.0,3,6.0,10.0
+junior,99,73,18.0,25.0,30.0,52,13.0,20.4
+mid,299,164,30.0,40.0,50.0,119,20.0,30.0
+senior,156,96,40.0,60.0,72.8,52,35.0,50.0
+lead,32,27,40.0,47.5,78.5,12,30.0,42.5
