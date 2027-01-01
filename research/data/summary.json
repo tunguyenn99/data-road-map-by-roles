@@ -1,0 +1,52 @@
+{
+  "steps": [
+    [
+      "raw",
+      10352
+    ],
+    [
+      "not_hidden",
+      9236
+    ],
+    [
+      "vietnam",
+      9205
+    ],
+    [
+      "work_in_vietnam",
+      9108
+    ],
+    [
+      "dedup",
+      7140
+    ]
+  ],
+  "all_jobs": 7140,
+  "data_jobs": 6673,
+  "companies": 1562,
+  "crawled_from": "2026-03-29",
+  "crawled_to": "2027-01-01",
+  "usd_vnd": 26000,
+  "min_cell": 15,
+  "with_description": 6632,
+  "level_known": 5866,
+  "level_from_title": 3018,
+  "years_known": 5174,
+  "years_median": 3.0,
+  "level_share_pct": {
+    "intern": 2.9,
+    "junior": 10.6,
+    "mid": 38.6,
+    "senior": 39.8,
+    "lead": 8.0
+  },
+  "ads_with_salary": 833,
+  "unique_offers": 590,
+  "offer_companies": 283,
+  "salary_source": {
+    "description": 466,
+    "title": 250,
+    "column": 117
+  },
+  "genai_pct": 34.3
+}
